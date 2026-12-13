@@ -1,0 +1,12 @@
+#### 2E88E0:000 @2E8848 term=FC
+Please connect a GBA link cable.
+Press B to cancel.
+#### 2E88E0:001 @2E8871 term=FC
+Please connect a GBA link cable.
+B: Cancel   A: Start link
+#### 2E88E0:002 @2E88AA term=FF
+<CMD 0A> was moved from
+the graveyard to the shields.
+#### 2E88E0:003 @2E88C5 term=FC
+Link error.
+Turn the power off and on again.

@@ -1,0 +1,98 @@
+#### 2E73CC:000 @2E71C4 term=FC
+King Aquakamui
+#### 2E73CC:001 @2E71D0 term=FC
+Astral Reef
+#### 2E73CC:002 @2E71DA term=FC
+Smile Angler
+#### 2E73CC:003 @2E71E6 term=FC
+　　　 Aquan
+#### 2E73CC:004 @2E71EE term=FC
+Hydro Hurricane
+#### 2E73CC:005 @2E71FA term=FC
+Hunter Cluster
+#### 2E73CC:006 @2E7205 term=FC
+　 Sunlit Keeper
+#### 2E73CC:007 @2E7210 term=FC
+Aqua Jolter
+#### 2E73CC:008 @2E721C term=FC
+　 Marine Flower
+#### 2E73CC:009 @2E7226 term=FC
+Clone Factory
+#### 2E73CC:010 @2E7231 term=FC
+　　　 Ballom
+#### 2E73CC:011 @2E7239 term=FC
+　　　  Trox
+#### 2E73CC:012 @2E7241 term=FC
+　　  Gregoria
+#### 2E73CC:013 @2E724B term=FC
+　　 Photocide
+#### 2E73CC:014 @2E7256 term=FC
+Chains of Sacrifice
+#### 2E73CC:015 @2E7260 term=FC
+　 Volcano Smog
+#### 2E73CC:016 @2E7269 term=FC
+　  Mongrel Man
+#### 2E73CC:017 @2E7271 term=FC
+　  Locomotiver
+#### 2E73CC:018 @2E727A term=FC
+　　Gigabolver
+#### 2E73CC:019 @2E7284 term=FC
+　　 Soul Gulp
+#### 2E73CC:020 @2E728E term=FC
+Gregorian Worm
+#### 2E73CC:021 @2E729A term=FC
+　 Shadow Moon
+#### 2E73CC:022 @2E72A5 term=FC
+Skeleton Thief
+#### 2E73CC:023 @2E72AF term=FC
+　Purple Piercer
+#### 2E73CC:024 @2E72BC term=FC
+　　 Darkpact
+#### 2E73CC:025 @2E72C6 term=FC
+Galklife Dragon
+#### 2E73CC:026 @2E72D3 term=FC
+　  Doboulgyser
+#### 2E73CC:027 @2E72DF term=FC
+Chaotic Skyterror
+#### 2E73CC:028 @2E72E9 term=FC
+　　 Magmarex
+#### 2E73CC:029 @2E72F4 term=FC
+  Mega Detonator
+#### 2E73CC:030 @2E72FF term=FC
+　　Missile Boy
+#### 2E73CC:031 @2E7309 term=FC
+ Malevolent Sword
+#### 2E73CC:032 @2E7315 term=FC
+　 Pippie Kuppie
+#### 2E73CC:033 @2E7322 term=FC
+Blasto
+#### 2E73CC:034 @2E732E term=FC
+　　 Kamikaze
+#### 2E73CC:035 @2E7337 term=FC
+　　　 Niofa
+#### 2E73CC:036 @2E733F term=FC
+Supporting Tulip
+#### 2E73CC:037 @2E734B term=FC
+　 Ancient Giant
+#### 2E73CC:038 @2E7355 term=FC
+Mystic Inscription
+#### 2E73CC:039 @2E7360 term=FC
+Benevolent Sword
+#### 2E73CC:040 @2E736B term=FC
+3-Eyed Dragonfly
+#### 2E73CC:041 @2E7376 term=FC
+　Dew Mushroom
+#### 2E73CC:042 @2E737F term=FC
+　 Cannon Shell
+#### 2E73CC:043 @2E7389 term=FC
+ Exploding Cactus
+#### 2E73CC:044 @2E7394 term=FC
+Torcon
+#### 2E73CC:045 @2E739F term=FC
+　　　Valborg
+#### 2E73CC:046 @2E73AB term=FC
+　  Your shields
+#### 2E73CC:047 @2E73B6 term=FC
+Opponent's shields
+#### 2E73CC:048 @2E73C1 term=FC
+ Opponent's hand

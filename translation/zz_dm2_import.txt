@@ -1,0 +1,4202 @@
+# Imported from the Duel Masters 2 translation by tools/import_dm2.py (do not edit; override in other files)
+#### 2DADB0:000
+Is <CMD 0A> OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2DADB0:002
+<CMD 09> and <CMD 0A>: battle start!
+#### 2DADB0:003
+<CMD 09> took <CMD 07> damage.
+#### 2DADB0:004
+Transfer done. Checking...
+#### 2DADB0:005
+Rules Guide
+#### 2DADB0:006
+{^144}Getting ready to send...
+#### 2DBB7C:001
+Hanusa<nl2>Radiance Elemental
+#### 2DBB7C:002
+Urth<nl2>Purifying Elemental
+#### 2DBB7C:003
+Gran Gure<nl2>Space Guardian
+#### 2DBB7C:004
+Rayla<nl2>Truth Enforcer
+#### 2DBB7C:005
+Szubs Kin<nl2>Twilight Guardian
+#### 2DBB7C:006
+Lah<nl2>Purification Enforcer
+#### 2DBB7C:007
+Dia Nork<nl2>Moonlight Guardian
+#### 2DBB7C:008
+Chilias<nl2>the Oracle
+#### 2DBB7C:009
+Holy Awe
+#### 2DBB7C:010
+Laser Wing
+#### 2DBB7C:011
+Toel<nl2>Vizier of Hope
+#### 2DBB7C:012
+Lok<nl2>Vizier of Hunting
+#### 2DBB7C:013
+Frei<nl2>Vizier of Air
+#### 2DBB7C:014
+Ruby Grass
+#### 2DBB7C:015
+Iocant<nl2>the Oracle
+#### 2DBB7C:016
+Moonlight Flash
+#### 2DBB7C:017
+Senatine Jade Tree
+#### 2DBB7C:018
+Iere<nl2>Vizier of Bullets
+#### 2DBB7C:019
+Miele<nl2>Vizier of Lightning
+#### 2DBB7C:020
+Emerald Grass
+#### 2DBB7C:021
+Reusol<nl2>the Oracle
+#### 2DBB7C:022
+La Ura Giga<nl2>Sky Guardian
+#### 2DBB7C:023
+Sonic Wing
+#### 2DBB7C:024
+Solar Ray
+#### 2DBB7C:025
+Aqua Sniper
+#### 2DBB7C:026
+King Depthcon
+#### 2DBB7C:027
+King Ripped-Hide
+#### 2DBB7C:028
+Seamine
+#### 2DBB7C:029
+Aqua Knight
+#### 2DBB7C:030
+Saucer-Head Shark
+#### 2DBB7C:031
+Tropico
+#### 2DBB7C:032
+Unicorn Fish
+#### 2DBB7C:033
+Teleportation
+#### 2DBB7C:034
+Crystal Memory
+#### 2DBB7C:035
+Illusionary Merfolk
+#### 2DBB7C:036
+Revolver Fish
+#### 2DBB7C:037
+Faerie Child
+#### 2DBB7C:038
+Aqua Soldier
+#### 2DBB7C:039
+King Coral
+#### 2DBB7C:040
+Cyber Brain
+#### 2DBB7C:041
+Phantom Fish
+#### 2DBB7C:042
+Aqua Hulcus
+#### 2DBB7C:043
+Candy Drop
+#### 2DBB7C:044
+Hunter Fish
+#### 2DBB7C:045
+Aqua Vehicle
+#### 2DBB7C:046
+Aqua Guard
+#### 2DBB7C:047
+Virtual Tripwire
+#### 2DBB7C:048
+Spiral Gate
+#### 2DBB7C:049
+Deathliger<nl2>Lion of Chaos
+#### 2DBB7C:050
+Zagaan<nl2>Knight of Darkness
+#### 2DBB7C:051
+Vampire Silphy
+#### 2DBB7C:052
+Gigargon
+#### 2DBB7C:053
+Night Master<nl2>Shadow of Decay
+#### 2DBB7C:054
+Gigaberos
+#### 2DBB7C:055
+Gigagiele
+#### 2DBB7C:056
+Dark Clown
+#### 2DBB7C:057
+Terror Pit
+#### 2DBB7C:058
+Creeping Plague
+#### 2DBB7C:059
+Swamp Worm
+#### 2DBB7C:060
+Masked Horror<nl2>Shadow of Scorn
+#### 2DBB7C:061
+Dark Raven<nl2>Shadow of Grief
+#### 2DBB7C:062
+Bone Spider
+#### 2DBB7C:063
+Stinger Worm
+#### 2DBB7C:064
+Dark Reversal
+#### 2DBB7C:065
+Skeleton Soldier<nl2>the Defiled
+#### 2DBB7C:066
+Bone Assassin<nl2>the Ripper
+#### 2DBB7C:067
+Bloody Squito
+#### 2DBB7C:068
+Writhing Bone Ghoul
+#### 2DBB7C:069
+Wandering Braineater
+#### 2DBB7C:070
+Black Feather<nl2>Shadow of Rage
+#### 2DBB7C:071
+Death Smoke
+#### 2DBB7C:072
+Ghost Touch
+#### 2DBB7C:073
+Scarlet Skyterror
+#### 2DBB7C:074
+Astrocomet Dragon
+#### 2DBB7C:075
+Gatling Skyterror
+#### 2DBB7C:076
+Bolshack Dragon
+#### 2DBB7C:077
+Explosive Fighter Ucarn
+#### 2DBB7C:078
+Draglide
+#### 2DBB7C:079
+Nomad Hero Gigio
+#### 2DBB7C:080
+Rothus<nl2>the Traveler
+#### 2DBB7C:081
+Magma Gazer
+#### 2DBB7C:082
+Chaos Strike
+#### 2DBB7C:083
+Stonesaur
+#### 2DBB7C:084
+Meteosaur
+#### 2DBB7C:085
+Armored Walker Urherion
+#### 2DBB7C:086
+Super Explosive Volcanodon
+#### 2DBB7C:087
+Onslaughter Triceps
+#### 2DBB7C:088
+Tornado Flame
+#### 2DBB7C:089
+Fire Sweeper Burning Hellion
+#### 2DBB7C:090
+Fatal Attacker Horvath
+#### 2DBB7C:091
+Immortal Baron<nl2>Vorg
+#### 2DBB7C:092
+Brawler Zyler
+#### 2DBB7C:093
+Artisan Picora
+#### 2DBB7C:094
+Deadly Fighter Braid Claw
+#### 2DBB7C:095
+Crimson Hammer
+#### 2DBB7C:096
+Burning Power
+#### 2DBB7C:097
+Roaring Great-Horn
+#### 2DBB7C:098
+Deathblade Beetle
+#### 2DBB7C:099
+Tower Shell
+#### 2DBB7C:100
+Thorny Mandra
+#### 2DBB7C:101
+Storm Shell
+#### 2DBB7C:102
+Tri-horn Shepherd
+#### 2DBB7C:103
+Red-Eye Scorpion
+#### 2DBB7C:104
+Stampeding Longhorn
+#### 2DBB7C:105
+Natural Snare
+#### 2DBB7C:106
+Aura Blast
+#### 2DBB7C:107
+Poisonous Dahlia
+#### 2DBB7C:108
+Forest Hornet
+#### 2DBB7C:109
+Coiling Vines
+#### 2DBB7C:110
+Dome Shell
+#### 2DBB7C:111
+Poisonous Mushroom
+#### 2DBB7C:112
+Pangaea's Song
+#### 2DBB7C:113
+Fear Fang
+#### 2DBB7C:114
+Golden Wing Striker
+#### 2DBB7C:115
+Mighty Shouter
+#### 2DBB7C:116
+Bronze-Arm Tribe
+#### 2DBB7C:117
+Steel Smasher
+#### 2DBB7C:118
+Burning Mane
+#### 2DBB7C:119
+Ultimate Force
+#### 2DBB7C:120
+Dimension Gate
+#### 2DBB7C:121
+Ladia Bale<nl2>the Inspirational
+#### 2DBB7C:122
+Ethel<nl2>Star Sea Elemental
+#### 2DBB7C:123
+Phal Eega<nl2>Dawn Guardian
+#### 2DBB7C:124
+Laguna<nl2>Lightning Enforcer
+#### 2DBB7C:125
+Spiral Grass
+#### 2DBB7C:126
+Larba Geer<nl2>the Immaculate
+#### 2DBB7C:127
+Wyn<nl2>the Oracle
+#### 2DBB7C:128
+Diamond Cutter
+#### 2DBB7C:129
+Magris<nl2>Vizier of Magnetism
+#### 2DBB7C:130
+Fonch<nl2>the Oracle
+#### 2DBB7C:131
+Reso Pacos<nl2>Clear Sky Guardian
+#### 2DBB7C:132
+Logic Cube
+#### 2DBB7C:133
+Crystal Paladin
+#### 2DBB7C:134
+Plasma Chaser
+#### 2DBB7C:135
+King Nautilus
+#### 2DBB7C:136
+Aqua Bouncer
+#### 2DBB7C:137
+Hypersquid Walter
+#### 2DBB7C:138
+Crystal Lancer
+#### 2DBB7C:139
+Stained Glass
+#### 2DBB7C:140
+Deep Operation
+#### 2DBB7C:141
+Corile
+#### 2DBB7C:142
+Scissor Eye
+#### 2DBB7C:143
+Aqua Shooter
+#### 2DBB7C:144
+Recon Operation
+#### 2DBB7C:145
+Ultracide Worm
+#### 2DBB7C:146
+Dark Titan Maginn
+#### 2DBB7C:147
+General Dark Fiend
+#### 2DBB7C:148
+Poison Worm
+#### 2DBB7C:149
+Amber Piercer
+#### 2DBB7C:150
+Chaos Worm
+#### 2DBB7C:151
+Gray Balloon<nl2>Shadow of Greed
+#### 2DBB7C:152
+Lost Soul
+#### 2DBB7C:153
+Gigastand
+#### 2DBB7C:154
+Horrid Worm
+#### 2DBB7C:155
+Marrow Ooze<nl2>the Twister
+#### 2DBB7C:156
+Critical Blade
+#### 2DBB7C:157
+Armored Blaster Valdios
+#### 2DBB7C:158
+Bolzard Dragon
+#### 2DBB7C:159
+Metalwing Skyterror
+#### 2DBB7C:160
+Bombersaur
+#### 2DBB7C:161
+Dogarn<nl2>the Marauder
+#### 2DBB7C:162
+Armored Cannon Balbaro
+#### 2DBB7C:163
+Cavalry General Curatops
+#### 2DBB7C:164
+Burst Shot
+#### 2DBB7C:165
+Galsaur
+#### 2DBB7C:166
+Mini Titan Gett
+#### 2DBB7C:167
+Engineer Kipo
+#### 2DBB7C:168
+Rumble Gate
+#### 2DBB7C:169
+Fighter Dual Fang
+#### 2DBB7C:170
+Xeno Mantis
+#### 2DBB7C:171
+Fortress Shell
+#### 2DBB7C:172
+Rumbling Terahorn
+#### 2DBB7C:173
+Elf-X
+#### 2DBB7C:174
+Barkwhip<nl2>the Smasher
+#### 2DBB7C:175
+Silver Fist
+#### 2DBB7C:176
+Mana Crisis
+#### 2DBB7C:177
+Leaping Tornado Horn
+#### 2DBB7C:178
+Silver Axe
+#### 2DBB7C:179
+Essence Elf
+#### 2DBB7C:180
+Rainbow Stone
+#### 2DBB7C:181
+Miar<nl2>Comet Elemental
+#### 2DBB7C:182
+Sieg Balicula<nl2>the Intense
+#### 2DBB7C:183
+Raza Vega<nl2>Thunder Guardian
+#### 2DBB7C:184
+Alek<nl2>Solidity Enforcer
+#### 2DBB7C:185
+Logic Sphere
+#### 2DBB7C:186
+Ra Vu<nl2>Seeker of Lightning
+#### 2DBB7C:187
+Sparkle Flower
+#### 2DBB7C:188
+Boomerang Comet
+#### 2DBB7C:189
+Aless<nl2>the Oracle
+#### 2DBB7C:190
+Ur Pale<nl2>Seeker of Sunlight
+#### 2DBB7C:191
+Lena<nl2>Vizier of Brilliance
+#### 2DBB7C:192
+Sundrop Armor
+#### 2DBB7C:193
+Chaos Fish
+#### 2DBB7C:194
+Legendary Bynor
+#### 2DBB7C:195
+Aqua Deformer
+#### 2DBB7C:196
+King Neptas
+#### 2DBB7C:197
+Streaming Shaper
+#### 2DBB7C:198
+King Ponitas
+#### 2DBB7C:199
+Stinger Ball
+#### 2DBB7C:200
+Flood Valve
+#### 2DBB7C:201
+Shtra
+#### 2DBB7C:202
+Angler Cluster
+#### 2DBB7C:203
+Emeral
+#### 2DBB7C:204
+Liquid Scope
+#### 2DBB7C:205
+Giriel<nl2>Ghastly Warrior
+#### 2DBB7C:206
+Jack Viper<nl2>Shadow of Doom
+#### 2DBB7C:207
+Gamil<nl2>Knight of Hatred
+#### 2DBB7C:208
+Scratchclaw
+#### 2DBB7C:209
+Ghastly Drain
+#### 2DBB7C:210
+Hang Worm<nl2>Fetid Larva
+#### 2DBB7C:211
+Baraga<nl2>Blade of Gloom
+#### 2DBB7C:212
+Eldritch Poison
+#### 2DBB7C:213
+Mudman
+#### 2DBB7C:214
+Wailing Shadow Belbetphlo
+#### 2DBB7C:215
+Bone Piercer
+#### 2DBB7C:216
+Snake Attack
+#### 2DBB7C:217
+Garkago Dragon
+#### 2DBB7C:218
+Überdragon Jabaha
+#### 2DBB7C:219
+Boltail Dragon
+#### 2DBB7C:220
+Flametropus
+#### 2DBB7C:221
+Blaze Cannon
+#### 2DBB7C:222
+Muramasa<nl2>Duke of Blades
+#### 2DBB7C:223
+Armored Warrior Quelos
+#### 2DBB7C:224
+Searing Wave
+#### 2DBB7C:225
+Explosive Dude Joe
+#### 2DBB7C:226
+Baby Zoppe
+#### 2DBB7C:227
+Snip Striker Bullraizer
+#### 2DBB7C:228
+Volcanic Arrows
+#### 2DBB7C:229
+Earthstomp Giant
+#### 2DBB7C:230
+Gigamantis
+#### 2DBB7C:231
+Dawn Giant
+#### 2DBB7C:232
+Psyshroom
+#### 2DBB7C:233
+Aurora of Reversal
+#### 2DBB7C:234
+Masked Pomegranate
+#### 2DBB7C:235
+Pouch Shell
+#### 2DBB7C:236
+Mana Nexus
+#### 2DBB7C:237
+Raging Dash-Horn
+#### 2DBB7C:238
+Sword Butterfly
+#### 2DBB7C:239
+Sniper Mosquito
+#### 2DBB7C:240
+Roar of the Earth
+#### 2DBB7C:241
+Rimuel<nl2>Cloudbreak Elemental
+#### 2DBB7C:242
+Alcadeias<nl2>Lord of Spirits
+#### 2DBB7C:243
+Aeris<nl2>Flight Elemental
+#### 2DBB7C:244
+Ouks<nl2>Vizier of Restoration
+#### 2DBB7C:245
+Full Defensor
+#### 2DBB7C:246
+Re Bil<nl2>Seeker of Archery
+#### 2DBB7C:247
+Fu Reil<nl2>Seeker of Storms
+#### 2DBB7C:248
+Milieus<nl2>the Daystretcher
+#### 2DBB7C:249
+Mist Rias<nl2>Sonic Guardian
+#### 2DBB7C:250
+Screaming Sunburst
+#### 2DBB7C:251
+Amber Grass
+#### 2DBB7C:252
+Kolon<nl2>the Oracle
+#### 2DBB7C:253
+Gulan Rias<nl2>Speed Guardian
+#### 2DBB7C:254
+Sarius<nl2>Vizier of Suppression
+#### 2DBB7C:255
+Whisking Whirlwind
+#### 2DC1C8:000
+King Aquakamui
+#### 2DC1C8:001
+Astral Reef
+#### 2DC1C8:002
+Smile Angler
+#### 2DC1C8:003
+Aquan
+#### 2DC1C8:004
+Hydro Hurricane
+#### 2DC1C8:005
+Hunter Cluster
+#### 2DC1C8:006
+Keeper of the Sunlit Abyss
+#### 2DC1C8:007
+Aqua Jolter
+#### 2DC1C8:008
+Marine Flower
+#### 2DC1C8:009
+Clone Factory
+#### 2DC1C8:010
+Ballom<nl2>Master of Death
+#### 2DC1C8:011
+Trox<nl2>General of Destruction
+#### 2DC1C8:012
+Gregoria<nl2>Princess of War
+#### 2DC1C8:013
+Photocide<nl2>Lord of the Wastes
+#### 2DC1C8:014
+Chains of Sacrifice
+#### 2DC1C8:015
+Volcano Smog<nl2>Deceptive Shade
+#### 2DC1C8:016
+Mongrel Man
+#### 2DC1C8:017
+Locomotiver
+#### 2DC1C8:018
+Gigabolver
+#### 2DC1C8:019
+Soul Gulp
+#### 2DC1C8:020
+Gregorian Worm
+#### 2DC1C8:021
+Shadow Moon<nl2>Cursed Shade
+#### 2DC1C8:022
+Skeleton Thief<nl2>the Revealer
+#### 2DC1C8:023
+Purple Piercer
+#### 2DC1C8:024
+Darkpact
+#### 2DC1C8:025
+Galklife Dragon
+#### 2DC1C8:026
+Doboulgyser<nl2>Giant Rock Beast
+#### 2DC1C8:027
+Chaotic Skyterror
+#### 2DC1C8:028
+Magmarex
+#### 2DC1C8:029
+Mega Detonator
+#### 2DC1C8:030
+Missile Boy
+#### 2DC1C8:031
+Sword of Malevolent Death
+#### 2DC1C8:032
+Pippie Kuppie
+#### 2DC1C8:033
+Blasto<nl2>Explosive Soldier
+#### 2DC1C8:034
+Kamikaze<nl2>Chainsaw Warrior
+#### 2DC1C8:035
+Niofa<nl2>Horned Protector
+#### 2DC1C8:036
+Supporting Tulip
+#### 2DC1C8:037
+Ancient Giant
+#### 2DC1C8:038
+Mystic Inscription
+#### 2DC1C8:039
+Sword of Benevolent Life
+#### 2DC1C8:040
+Three-Eyed Dragonfly
+#### 2DC1C8:041
+Dew Mushroom
+#### 2DC1C8:042
+Cannon Shell
+#### 2DC1C8:043
+Exploding Cactus
+#### 2DC1C8:044
+Torcon
+#### 2DC1C8:045
+Syrius<nl2>Firmament Elemental
+#### 2DCBB8:001
+Hanusa
+#### 2DCBB8:002
+Urth
+#### 2DCBB8:003
+Gran Gure
+#### 2DCBB8:004
+Rayla
+#### 2DCBB8:005
+Szubs Kin
+#### 2DCBB8:006
+Lah
+#### 2DCBB8:007
+Dia Nork
+#### 2DCBB8:008
+Chilias
+#### 2DCBB8:009
+Holy Awe
+#### 2DCBB8:010
+Laser Wing
+#### 2DCBB8:011
+Toel
+#### 2DCBB8:012
+Lok
+#### 2DCBB8:013
+Frei
+#### 2DCBB8:014
+Ruby Grass
+#### 2DCBB8:015
+Iocant
+#### 2DCBB8:016
+Moonlight Flash
+#### 2DCBB8:017
+Senatine J. Tree
+#### 2DCBB8:018
+Iere
+#### 2DCBB8:019
+Miele
+#### 2DCBB8:020
+Emerald Grass
+#### 2DCBB8:021
+Reusol
+#### 2DCBB8:022
+La Ura Giga
+#### 2DCBB8:023
+Sonic Wing
+#### 2DCBB8:024
+Solar Ray
+#### 2DCBB8:025
+Aqua Sniper
+#### 2DCBB8:026
+King Depthcon
+#### 2DCBB8:027
+King Ripped-Hide
+#### 2DCBB8:028
+Seamine
+#### 2DCBB8:029
+Aqua Knight
+#### 2DCBB8:030
+Saucer-H. Shark
+#### 2DCBB8:031
+Tropico
+#### 2DCBB8:032
+Unicorn Fish
+#### 2DCBB8:033
+Teleportation
+#### 2DCBB8:034
+Crystal Memory
+#### 2DCBB8:035
+Illusionary Merfolk
+#### 2DCBB8:036
+Revolver Fish
+#### 2DCBB8:037
+Faerie Child
+#### 2DCBB8:038
+Aqua Soldier
+#### 2DCBB8:039
+King Coral
+#### 2DCBB8:040
+Cyber Brain
+#### 2DCBB8:041
+Phantom Fish
+#### 2DCBB8:042
+Aqua Hulcus
+#### 2DCBB8:043
+Candy Drop
+#### 2DCBB8:044
+Hunter Fish
+#### 2DCBB8:045
+Aqua Vehicle
+#### 2DCBB8:046
+Aqua Guard
+#### 2DCBB8:047
+Virtual Tripwire
+#### 2DCBB8:048
+Spiral Gate
+#### 2DCBB8:049
+Deathliger
+#### 2DCBB8:050
+Zagaan
+#### 2DCBB8:051
+Vampire Silphy
+#### 2DCBB8:052
+Gigargon
+#### 2DCBB8:053
+Night Master
+#### 2DCBB8:054
+Gigaberos
+#### 2DCBB8:055
+Gigagiele
+#### 2DCBB8:056
+Dark Clown
+#### 2DCBB8:057
+Terror Pit
+#### 2DCBB8:058
+Creeping Plague
+#### 2DCBB8:059
+Swamp Worm
+#### 2DCBB8:060
+Masked Horror
+#### 2DCBB8:061
+Dark Raven
+#### 2DCBB8:062
+Bone Spider
+#### 2DCBB8:063
+Stinger Worm
+#### 2DCBB8:064
+Dark Reversal
+#### 2DCBB8:065
+Skeleton Soldier
+#### 2DCBB8:066
+Bone Assassin
+#### 2DCBB8:067
+Bloody Squito
+#### 2DCBB8:068
+Bone Ghoul
+#### 2DCBB8:069
+Braineater
+#### 2DCBB8:070
+Black Feather
+#### 2DCBB8:071
+Death Smoke
+#### 2DCBB8:072
+Ghost Touch
+#### 2DCBB8:073
+Scarlet Skyterror
+#### 2DCBB8:074
+Astrocomet Dragon
+#### 2DCBB8:075
+Gatling Skyterror
+#### 2DCBB8:076
+Bolshack Dragon
+#### 2DCBB8:077
+Ucarn
+#### 2DCBB8:078
+Draglide
+#### 2DCBB8:079
+Gigio
+#### 2DCBB8:080
+Rothus
+#### 2DCBB8:081
+Magma Gazer
+#### 2DCBB8:082
+Chaos Strike
+#### 2DCBB8:083
+Stonesaur
+#### 2DCBB8:084
+Meteosaur
+#### 2DCBB8:085
+Urherion
+#### 2DCBB8:086
+Volcanodon
+#### 2DCBB8:087
+Onslaught. Triceps
+#### 2DCBB8:088
+Tornado Flame
+#### 2DCBB8:089
+Burning Hellion
+#### 2DCBB8:090
+Horvath
+#### 2DCBB8:091
+Vorg
+#### 2DCBB8:092
+Zyler
+#### 2DCBB8:093
+Picora
+#### 2DCBB8:094
+Braid Claw
+#### 2DCBB8:095
+Crimson Hammer
+#### 2DCBB8:096
+Burning Power
+#### 2DCBB8:097
+Great-Horn
+#### 2DCBB8:098
+Deathblade Beetle
+#### 2DCBB8:099
+Tower Shell
+#### 2DCBB8:100
+Thorny Mandra
+#### 2DCBB8:101
+Storm Shell
+#### 2DCBB8:102
+Tri-horn Shepherd
+#### 2DCBB8:103
+Red-Eye Scorpion
+#### 2DCBB8:104
+Longhorn
+#### 2DCBB8:105
+Natural Snare
+#### 2DCBB8:106
+Aura Blast
+#### 2DCBB8:107
+Poisonous Dahlia
+#### 2DCBB8:108
+Forest Hornet
+#### 2DCBB8:109
+Coiling Vines
+#### 2DCBB8:110
+Dome Shell
+#### 2DCBB8:111
+Poisonous Mushroom
+#### 2DCBB8:112
+Pangaea's Song
+#### 2DCBB8:113
+Fear Fang
+#### 2DCBB8:114
+Golden W. Striker
+#### 2DCBB8:115
+Mighty Shouter
+#### 2DCBB8:116
+Bronze-Arm Tribe
+#### 2DCBB8:117
+Steel Smasher
+#### 2DCBB8:118
+Burning Mane
+#### 2DCBB8:119
+Ultimate Force
+#### 2DCBB8:120
+Dimension Gate
+#### 2DCBB8:121
+Ladia Bale
+#### 2DCBB8:122
+Ethel
+#### 2DCBB8:123
+Phal Eega
+#### 2DCBB8:124
+Laguna
+#### 2DCBB8:125
+Spiral Grass
+#### 2DCBB8:126
+Larba Geer
+#### 2DCBB8:127
+Wyn
+#### 2DCBB8:128
+Diamond Cutter
+#### 2DCBB8:129
+Magris
+#### 2DCBB8:130
+Fonch
+#### 2DCBB8:131
+Reso Pacos
+#### 2DCBB8:132
+Logic Cube
+#### 2DCBB8:133
+Crystal Paladin
+#### 2DCBB8:134
+Plasma Chaser
+#### 2DCBB8:135
+King Nautilus
+#### 2DCBB8:136
+Aqua Bouncer
+#### 2DCBB8:137
+Hypersquid Walter
+#### 2DCBB8:138
+Crystal Lancer
+#### 2DCBB8:139
+Stained Glass
+#### 2DCBB8:140
+Deep Operation
+#### 2DCBB8:141
+Corile
+#### 2DCBB8:142
+Scissor Eye
+#### 2DCBB8:143
+Aqua Shooter
+#### 2DCBB8:144
+Recon Operation
+#### 2DCBB8:145
+Ultracide Worm
+#### 2DCBB8:146
+Maginn
+#### 2DCBB8:147
+Dark Fiend
+#### 2DCBB8:148
+Poison Worm
+#### 2DCBB8:149
+Amber Piercer
+#### 2DCBB8:150
+Chaos Worm
+#### 2DCBB8:151
+Gray Balloon
+#### 2DCBB8:152
+Lost Soul
+#### 2DCBB8:153
+Gigastand
+#### 2DCBB8:154
+Horrid Worm
+#### 2DCBB8:155
+Marrow Ooze
+#### 2DCBB8:156
+Critical Blade
+#### 2DCBB8:157
+Valdios
+#### 2DCBB8:158
+Bolzard Dragon
+#### 2DCBB8:159
+Metalwing Skyt.
+#### 2DCBB8:160
+Bombersaur
+#### 2DCBB8:161
+Dogarn
+#### 2DCBB8:162
+Balbaro
+#### 2DCBB8:163
+Curatops
+#### 2DCBB8:164
+Burst Shot
+#### 2DCBB8:165
+Galsaur
+#### 2DCBB8:166
+Gett
+#### 2DCBB8:167
+Kipo
+#### 2DCBB8:168
+Rumble Gate
+#### 2DCBB8:169
+Dual Fang
+#### 2DCBB8:170
+Xeno Mantis
+#### 2DCBB8:171
+Fortress Shell
+#### 2DCBB8:172
+Rumbling Terahorn
+#### 2DCBB8:173
+Elf-X
+#### 2DCBB8:174
+Barkwhip
+#### 2DCBB8:175
+Silver Fist
+#### 2DCBB8:176
+Mana Crisis
+#### 2DCBB8:177
+Tornado Horn
+#### 2DCBB8:178
+Silver Axe
+#### 2DCBB8:179
+Essence Elf
+#### 2DCBB8:180
+Rainbow Stone
+#### 2DCBB8:181
+Miar
+#### 2DCBB8:182
+Sieg Balicula
+#### 2DCBB8:183
+Raza Vega
+#### 2DCBB8:184
+Alek
+#### 2DCBB8:185
+Logic Sphere
+#### 2DCBB8:186
+Ra Vu
+#### 2DCBB8:187
+Sparkle Flower
+#### 2DCBB8:188
+Boomerang Comet
+#### 2DCBB8:189
+Aless
+#### 2DCBB8:190
+Ur Pale
+#### 2DCBB8:191
+Lena
+#### 2DCBB8:192
+Sundrop Armor
+#### 2DCBB8:193
+Chaos Fish
+#### 2DCBB8:194
+Legendary Bynor
+#### 2DCBB8:195
+Aqua Deformer
+#### 2DCBB8:196
+King Neptas
+#### 2DCBB8:197
+Streaming Shaper
+#### 2DCBB8:198
+King Ponitas
+#### 2DCBB8:199
+Stinger Ball
+#### 2DCBB8:200
+Flood Valve
+#### 2DCBB8:201
+Shtra
+#### 2DCBB8:202
+Angler Cluster
+#### 2DCBB8:203
+Emeral
+#### 2DCBB8:204
+Liquid Scope
+#### 2DCBB8:205
+Giriel
+#### 2DCBB8:206
+Jack Viper
+#### 2DCBB8:207
+Gamil
+#### 2DCBB8:208
+Scratchclaw
+#### 2DCBB8:209
+Ghastly Drain
+#### 2DCBB8:210
+Hang Worm
+#### 2DCBB8:211
+Baraga
+#### 2DCBB8:212
+Eldritch Poison
+#### 2DCBB8:213
+Mudman
+#### 2DCBB8:214
+Belbetphlo
+#### 2DCBB8:215
+Bone Piercer
+#### 2DCBB8:216
+Snake Attack
+#### 2DCBB8:217
+Garkago Dragon
+#### 2DCBB8:218
+Jabaha
+#### 2DCBB8:219
+Boltail Dragon
+#### 2DCBB8:220
+Flametropus
+#### 2DCBB8:221
+Blaze Cannon
+#### 2DCBB8:222
+Muramasa
+#### 2DCBB8:223
+Quelos
+#### 2DCBB8:224
+Searing Wave
+#### 2DCBB8:225
+Joe
+#### 2DCBB8:226
+Baby Zoppe
+#### 2DCBB8:227
+Bullraizer
+#### 2DCBB8:228
+Volcanic Arrows
+#### 2DCBB8:229
+Earthstomp Giant
+#### 2DCBB8:230
+Gigamantis
+#### 2DCBB8:231
+Dawn Giant
+#### 2DCBB8:232
+Psyshroom
+#### 2DCBB8:233
+Aurora of Reversal
+#### 2DCBB8:234
+Pomegranate
+#### 2DCBB8:235
+Pouch Shell
+#### 2DCBB8:236
+Mana Nexus
+#### 2DCBB8:237
+Dash-Horn
+#### 2DCBB8:238
+Sword Butterfly
+#### 2DCBB8:239
+Sniper Mosquito
+#### 2DCBB8:240
+Roar of the Earth
+#### 2DCBB8:241
+Rimuel
+#### 2DCBB8:242
+Alcadeias
+#### 2DCBB8:243
+Aeris
+#### 2DCBB8:244
+Ouks
+#### 2DCBB8:245
+Full Defensor
+#### 2DCBB8:246
+Re Bil
+#### 2DCBB8:247
+Fu Reil
+#### 2DCBB8:248
+Milieus
+#### 2DCBB8:249
+Mist Rias
+#### 2DCBB8:250
+Screaming Sunburst
+#### 2DCBB8:251
+Amber Grass
+#### 2DCBB8:252
+Kolon
+#### 2DCBB8:253
+Gulan Rias
+#### 2DCBB8:254
+Sarius
+#### 2DCBB8:255
+Whisking Whirlwind
+#### 2DD194:000
+King Aquakamui
+#### 2DD194:001
+Astral Reef
+#### 2DD194:002
+Smile Angler
+#### 2DD194:003
+Aquan
+#### 2DD194:004
+Hydro Hurricane
+#### 2DD194:005
+Hunter Cluster
+#### 2DD194:006
+Keeper of the Sunlit Abyss
+#### 2DD194:007
+Aqua Jolter
+#### 2DD194:008
+Marine Flower
+#### 2DD194:009
+Clone Factory
+#### 2DD194:010
+Ballom
+#### 2DD194:011
+Trox
+#### 2DD194:012
+Gregoria
+#### 2DD194:013
+Photocide
+#### 2DD194:014
+Chains of Sacrifice
+#### 2DD194:015
+Volcano Smog
+#### 2DD194:016
+Mongrel Man
+#### 2DD194:017
+Locomotiver
+#### 2DD194:018
+Gigabolver
+#### 2DD194:019
+Soul Gulp
+#### 2DD194:020
+Gregorian Worm
+#### 2DD194:021
+Shadow Moon
+#### 2DD194:022
+Skeleton Thief
+#### 2DD194:023
+Purple Piercer
+#### 2DD194:024
+Darkpact
+#### 2DD194:025
+Galklife Dragon
+#### 2DD194:026
+Doboulgyser
+#### 2DD194:027
+Chaotic Skyterror
+#### 2DD194:028
+Magmarex
+#### 2DD194:029
+Mega Detonator
+#### 2DD194:030
+Missile Boy
+#### 2DD194:031
+Sword of Malevolent Death
+#### 2DD194:032
+Pippie Kuppie
+#### 2DD194:033
+Blasto
+#### 2DD194:034
+Kamikaze
+#### 2DD194:035
+Niofa
+#### 2DD194:036
+Supporting Tulip
+#### 2DD194:037
+Ancient Giant
+#### 2DD194:038
+Mystic Inscription
+#### 2DD194:039
+Sword of Benevolent Life
+#### 2DD194:040
+3-Eyed Dragonfly
+#### 2DD194:041
+Dew Mushroom
+#### 2DD194:042
+Cannon Shell
+#### 2DD194:043
+Exploding Cactus
+#### 2DD194:044
+Torcon
+#### 2DD194:045
+Valborg
+#### 2DD194:046
+Your shields
+#### 2DD194:047
+Opponent's shields
+#### 2DD194:048
+Opponent's hand
+#### 2DD194:049
+You
+#### 2DD194:050
+Opponent
+#### 2E0D14:001
+・Double breaker
+#### 2E0D14:002
+・Double breaker
+・At the end of each of your turns,
+　you may untap this creature.
+#### 2E0D14:003
+・Blocker
+・This creature can't attack
+　players.
+#### 2E0D14:004
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take a spell from
+　your deck, show that spell to
+　your opponent, and put it into
+　your hand. Then shuffle your
+　deck.
+#### 2E0D14:005
+・Blocker
+・This creature can't attack
+　players.
+#### 2E0D14:007
+・Blocker
+・This creature can't attack
+　players.
+#### 2E0D14:008
+・When this creature would be
+　destroyed, put it into your hand
+　instead.
+#### 2E0D14:009
+・Shield trigger
+・Tap all your opponent's
+　creatures in the battle zone.
+#### 2E0D14:010
+・Choose up to 2 of your
+　creatures in the battle zone.
+　They can't be blocked this turn.
+#### 2E0D14:011
+・At the end of each of your turns,
+　you may untap all your creatures
+　in the battle zone.
+#### 2E0D14:013
+・At the end of each of your turns,
+　you may untap this creature.
+#### 2E0D14:014
+・Blocker
+・This creature can't attack
+　players.
+・At the end of each of your turns,
+　you may untap this creature.
+#### 2E0D14:015
+・Blocker
+・This creature can't attack
+　players.
+・While you have at least 1 Angel
+　Command in the battle zone, this
+　creature gets +2000 power.
+#### 2E0D14:016
+・Choose up to 2 of your
+　opponent's creatures in the
+　battle zone and tap them.
+#### 2E0D14:017
+・Blocker
+・This creature can't attack
+　players.
+#### 2E0D14:019
+・When you put this creature into
+　the battle zone, you may choose
+　one of your opponent's creatures
+　in the battle zone and tap it.
+#### 2E0D14:020
+・Blocker
+・This creature can't attack
+　players.
+#### 2E0D14:022
+・Blocker
+・This creature can't attack
+　players.
+#### 2E0D14:023
+・Choose one of your creatures in
+　the battle zone. It can't be
+　blocked this turn.
+#### 2E0D14:024
+・Shield trigger
+・Choose one of your opponent's
+　creatures in the battle zone and
+　tap it.
+#### 2E0D14:025
+・When you put this creature into
+　the battle zone, choose up to 2
+　creatures in the battle zone and
+　return them to their owners'
+　hands.
+#### 2E0D14:026
+・Double breaker
+・This creature can't be blocked.
+#### 2E0D14:027
+・When you put this creature into
+　the battle zone, draw up to 2
+　cards.
+#### 2E0D14:028
+・Blocker
+#### 2E0D14:029
+・When this creature would be
+　destroyed, put it into your hand
+　instead.
+#### 2E0D14:030
+・When you put this creature into
+　the battle zone, return all
+　creatures in the battle zone that
+　have power 2000 or less to its
+　owner's hand.
+#### 2E0D14:031
+・This creature can't be blocked
+　while you have at least 2 other
+　creatures in the battle zone.
+#### 2E0D14:032
+・When you put this creature into
+　the battle zone, you may choose 1
+　creature in the battle zone and
+　return it to its owner's hand.
+#### 2E0D14:033
+・Choose up to 2 creatures in the
+　battle zone and return them to
+　their owners' hands.
+#### 2E0D14:034
+・Shield trigger
+・Search your deck. You may take
+　a card from your deck and put it
+　into your hand. Then shuffle
+　your deck.
+#### 2E0D14:035
+・When you put this creature into
+　the battle zone, if you have a
+　Cyber Lord in the battle zone,
+　draw up to 3 cards.
+#### 2E0D14:036
+・Blocker
+・This creature can't attack.
+#### 2E0D14:037
+・This creature can't be blocked.
+#### 2E0D14:038
+・When this creature would be
+　destroyed, put it into your hand
+　instead.
+#### 2E0D14:039
+・Blocker
+#### 2E0D14:040
+・Shield trigger
+・Draw up to 3 cards.
+#### 2E0D14:041
+・Blocker
+・This creature can't attack.
+#### 2E0D14:042
+・When you put this creature into
+　the battle zone, you may draw a
+　card.
+#### 2E0D14:043
+・This creature can't be blocked.
+#### 2E0D14:044
+・Blocker
+・This creature can't attack.
+#### 2E0D14:046
+・Blocker
+・This creature can't attack.
+#### 2E0D14:047
+・Choose one of your opponent's
+　creatures in the battle zone and
+　tap it.
+#### 2E0D14:048
+・Shield trigger
+・Choose a creature in the battle
+　zone and return it to its owner's
+　hand.
+#### 2E0D14:049
+・Double breaker
+#### 2E0D14:050
+・Double breaker
+#### 2E0D14:051
+・When you put this creature into
+　the battle zone, destroy all
+　creatures that have power
+　3000 or less.
+#### 2E0D14:052
+・When you put this creature into
+　the battle zone, return up to 2
+　creatures from your graveyard
+　to your hand.
+#### 2E0D14:053
+・Blocker
+#### 2E0D14:054
+・Double breaker
+・When you put this creature into
+　the battle zone, destroy 2 of
+　your other creatures or destroy
+　this creature.
+#### 2E0D14:055
+・Slayer
+#### 2E0D14:056
+・Blocker
+・This creature can't attack.
+・When this creature wins a battle,
+　destroy it.
+#### 2E0D14:057
+・Shield trigger
+・Destroy one of your opponent's
+　creatures.
+#### 2E0D14:058
+・Whenever any of your creatures
+　becomes blocked this turn, it
+　gets "slayer" until the end of the
+　turn.
+#### 2E0D14:059
+・When you put this creature into
+　the battle zone, your opponent
+　chooses one of his creatures and
+　destroys it.
+#### 2E0D14:060
+・When you put this creature into
+　the battle zone, your opponent
+　discards a card at random from
+　his hand.
+#### 2E0D14:061
+・Blocker
+#### 2E0D14:062
+・When this creature wins a battle,
+　destroy it.
+#### 2E0D14:063
+・When you put this creature into
+　the battle zone, destroy one of
+　your creatures.
+#### 2E0D14:064
+・Shield trigger
+・Return a creature from your
+　graveyard to your hand.
+#### 2E0D14:066
+・Slayer
+#### 2E0D14:067
+・Blocker
+・This creature can't attack.
+・When this creature wins a battle,
+　destroy it.
+#### 2E0D14:069
+・Blocker
+・This creature can't attack.
+#### 2E0D14:070
+・When you put this creature into
+　the battle zone, destroy one of
+　your creatures.
+#### 2E0D14:071
+・Destroy one of your opponent's
+　untapped creatures.
+#### 2E0D14:072
+・Shield trigger
+・Your opponent discards a card at
+　random from his hand.
+#### 2E0D14:073
+・When you put this creature into
+　the battle zone, destroy all
+　creatures that have "blocker".
+#### 2E0D14:074
+・Double breaker
+・Power attacker +4000
+#### 2E0D14:075
+・Double breaker
+・This creature can attack
+　untapped creatures.
+#### 2E0D14:076
+・Double breaker
+・While attacking, this creature
+　gets +1000 power for each fire
+　card in your graveyard.
+#### 2E0D14:077
+・Double breaker
+・When you put this creature into
+　the battle zone, put 2 cards
+　from your mana zone into your
+　graveyard.
+#### 2E0D14:078
+・This creature attacks each turn
+　if able.
+#### 2E0D14:079
+・This creature can attack
+　untapped creatures.
+#### 2E0D14:080
+・When you put this creature into
+　the battle zone, destroy one of
+　your creatures. Then your
+　opponent chooses one of his
+　creatures and destroys it.
+#### 2E0D14:081
+・One of your creatures gets
+　"power attacker +4000" and
+　"double breaker" until the end of
+　the turn.
+#### 2E0D14:082
+・Choose 1 of your opponent's
+　untapped creatures in the battle
+　zone. Your creatures can attack
+　it this turn as though it were
+　tapped.
+#### 2E0D14:083
+・Power attacker +2000
+#### 2E0D14:084
+・When you put this creature into
+　the battle zone, you may destroy
+　1 of your opponent's creatures
+　that has power 2000 or less.
+#### 2E0D14:085
+・While you have at least 1 Human
+　in the battle zone, this creature
+　gets +2000 power during its
+　attacks.
+#### 2E0D14:086
+・Power attacker +4000
+#### 2E0D14:087
+・When you put this creature into
+　the battle zone, put 1 card from
+　your mana zone into your
+　graveyard.
+#### 2E0D14:088
+・Shield trigger
+・Destroy one of your opponent's
+　creatures that has power 4000
+　or less.
+#### 2E0D14:089
+・Power attacker +2000
+#### 2E0D14:090
+・While you have at least 1
+　Armorloid in the battle zone, this
+　creature gets +2000 power
+　during its attacks.
+#### 2E0D14:092
+・Power attacker +2000
+#### 2E0D14:093
+・When you put this creature into
+　the battle zone, put 1 card from
+　your mana zone into your
+　graveyard.
+#### 2E0D14:094
+・This creature attacks each turn
+　if able.
+#### 2E0D14:095
+・Destroy 1 of your opponent's
+　creatures that has power 2000
+　or less.
+#### 2E0D14:096
+・One of your creatures gets
+　"power attacker +2000" until
+　the end of the turn.
+#### 2E0D14:097
+・Double breaker
+・Power attacker +2000
+#### 2E0D14:098
+・Double breaker
+・Power attacker +4000
+#### 2E0D14:099
+・This creature can't be blocked by
+　any creature that has power
+　4000 or less.
+#### 2E0D14:100
+・When you put this creature into
+　the battle zone, you may put 1
+　creature from your graveyard
+　into your mana zone.
+#### 2E0D14:101
+・When you put this creature into
+　the battle zone, your opponent
+　chooses one of his creatures in
+　the battle zone and puts it into
+　his mana zone.
+#### 2E0D14:103
+・When this creature would be
+　destroyed, put it into your mana
+　zone instead.
+#### 2E0D14:104
+・This creature can't be blocked by
+　any creature that has power
+　3000 or less.
+#### 2E0D14:105
+・Shield trigger
+・Choose one of your opponent's
+　creatures in the battle zone and
+　put it into his mana zone.
+#### 2E0D14:106
+・Each of your creatures in the
+　battle zone gets "power attacker
+　+2000" until the end of the
+　turn.
+#### 2E0D14:107
+・This creature can't attack
+　players.
+#### 2E0D14:109
+・When this creature would be
+　destroyed, put it into your mana
+　zone instead.
+#### 2E0D14:110
+・Power attacker +2000
+#### 2E0D14:111
+・When you put this creature into
+　the battle zone, you may put 1
+　card from your hand into your
+　mana zone.
+#### 2E0D14:112
+・Put 1 of your creatures from the
+　battle zone into your mana zone.
+#### 2E0D14:114
+・Power attacker +2000
+#### 2E0D14:115
+・When this creature would be
+　destroyed, put it into your mana
+　zone instead.
+#### 2E0D14:116
+・When you put this creature into
+　the battle zone, put the top card
+　of your deck into your mana zone.
+#### 2E0D14:117
+・This creature can't attack
+　players.
+#### 2E0D14:119
+・Put the top 2 cards of your deck
+　into your mana zone.
+#### 2E0D14:120
+・Shield trigger
+・Search your deck. You may take
+　a creature from your deck, show
+　that creature to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
+#### 2E0D14:121
+・Evolution: Put on one of your
+　Guardians.
+・Double breaker
+・Blocker
+#### 2E0D14:122
+・This creature can't be blocked.
+#### 2E0D14:123
+・When you put this creature into
+　the battle zone, you may return a
+　spell from your graveyard to
+　your hand.
+#### 2E0D14:124
+・Whenever this creature attacks,
+　search your deck. You may take a
+　spell from your deck, show that
+　spell to your opponent, and put it
+　into your hand. Then shuffle
+　your deck.
+#### 2E0D14:125
+・Blocker
+・Whenever this creature blocks,
+　untap it after it battles.
+#### 2E0D14:126
+・Evolution: Put on one of your
+　Guardians.
+・When you put this creature into
+　the battle zone, tap all your
+　opponent's creatures in the
+　battle zone that have "blocker".
+#### 2E0D14:127
+・Whenever this creature attacks,
+　you may look at one of your
+　opponent's shields. Then put it
+　back where it was.
+#### 2E0D14:128
+・This turn, ignore any effects
+　that would prevent your
+　creatures from attacking your
+　opponent.
+#### 2E0D14:129
+・When you put this creature into
+　the battle zone, you may draw a
+　card.
+#### 2E0D14:130
+・When you put this creature into
+　the battle zone, you may choose
+　one of your opponent's creatures
+　in the battle zone and tap it.
+#### 2E0D14:132
+・Shield trigger
+・Search your deck. You may take
+　a spell from your deck, show that
+　spell to your opponent, and put it
+　into your hand. Then shuffle
+　your deck.
+#### 2E0D14:133
+・Evolution: Put on one of your
+　Liquid People.
+・When you put this creature into
+　the battle zone, return all
+　creatures in the battle zone that
+　have "blocker" to their owners'
+　hands.
+#### 2E0D14:134
+・Whenever this creature attacks,
+　you may draw a number of cards
+　equal to the number of creatures
+　your opponent has in the battle
+　zone.
+#### 2E0D14:135
+・Double breaker
+・Liquid People can't be blocked.
+#### 2E0D14:136
+・Blocker
+・When you put this creature into
+　the battle zone, you may choose
+　a creature in the battle zone and
+　return it to its owner's hand.
+#### 2E0D14:137
+・Whenever this creature attacks,
+　you may draw a card.
+#### 2E0D14:138
+・Evolution: Put on one of your
+　Liquid People.
+・Double breaker
+・This creature can't be blocked.
+#### 2E0D14:139
+・Whenever this creature attacks,
+　you may choose one of your
+　opponent's fire or nature
+　creatures in the battle zone and
+　return it to its owner's hand.
+#### 2E0D14:140
+・Shield trigger
+・Draw a card for each of your
+　opponent's creatures in the
+　battle zone.
+#### 2E0D14:141
+・When you put this creature into
+　the battle zone, choose one of
+　your opponent's creatures in the
+　battle zone and put it on top of
+　his deck.
+#### 2E0D14:143
+・Blocker
+#### 2E0D14:144
+・Look at up to 3 of your
+　opponent's shields. Then put
+　them back where they were.
+#### 2E0D14:145
+・Evolution: Put on one of your
+　Parasite Worms.
+・Double breaker
+#### 2E0D14:146
+・Whenever this creature attacks,
+　your opponent discards a card at
+　random from his hand.
+#### 2E0D14:147
+・Double breaker
+・Whenever this creature attacks,
+　choose one of your shields
+　without looking and put it into
+　your graveyard. You can't use
+　the "shield trigger" ability of that
+　shield.
+#### 2E0D14:148
+・When you put this creature into
+　the battle zone, destroy one of
+　your creatures that has power
+　3000 or less.
+#### 2E0D14:149
+・Whenever this creature attacks,
+　you may return a creature from
+　your graveyard to your hand.
+#### 2E0D14:150
+・Evolution: Put on one of your
+　Parasite Worms.
+・When you put this creature into
+　the battle zone, you may destroy
+　one of your opponent's
+　creatures.
+#### 2E0D14:151
+・Blocker
+・This creature can't attack
+　players.
+#### 2E0D14:152
+・Your opponent discards all cards
+　from his hand.
+#### 2E0D14:153
+・When this creature would be put
+　into your graveyard from the
+　battle zone, you may return it to
+　your hand instead. If you do,
+　discard a card from your hand.
+#### 2E0D14:154
+・Whenever this creature attacks,
+　your opponent discards a card at
+　random from his hand.
+#### 2E0D14:155
+・Blocker
+・When this creature attacks a
+　player, destroy it after the
+　attack.
+#### 2E0D14:156
+・Shield trigger
+・Destroy one of your opponent's
+　creatures that has "blocker".
+#### 2E0D14:157
+・Evolution: Put on one of your
+　Humans.
+・Double breaker
+・Each of your other Humans in
+　the battle zone gets +1000
+　power.
+#### 2E0D14:158
+・Whenever this creature attacks,
+　choose a card in your opponent's
+　mana zone and put it into his
+　graveyard.
+#### 2E0D14:159
+・Double breaker
+・Whenever this creature attacks,
+　you may choose a creature in the
+　battle zone that has "blocker"
+　and destroy it.
+#### 2E0D14:160
+・When this creature is destroyed,
+　each player chooses 2 cards in
+　his mana zone and puts them into
+　his graveyard.
+#### 2E0D14:161
+・While attacking, this creature
+　gets +2000 power for each
+　other tapped creature you have
+　in the battle zone.
+#### 2E0D14:162
+・Evolution: Put on one of your
+　Humans.
+・While attacking, this creature
+　gets +2000 power for each
+　other Human in the battle zone.
+#### 2E0D14:163
+・This creature can attack
+　untapped creatures.
+#### 2E0D14:164
+・Shield trigger
+・Destroy all creatures that have
+　power 2000 or less.
+#### 2E0D14:165
+・While you have no other
+　creatures in the battle zone, this
+　creature gets "power attacker
+　+4000" and "double breaker".
+#### 2E0D14:166
+・Power attacker +1000
+・This creature attacks each turn
+　if able.
+#### 2E0D14:167
+・When this creature is destroyed,
+　each player chooses a card in his
+　mana zone and puts it into his
+　graveyard.
+#### 2E0D14:168
+・Each of your creatures in the
+　battle zone gets +1000 power
+　and can attack untapped
+　creatures this turn.
+#### 2E0D14:169
+・Evolution: Put on one of your
+　Beast Folk.
+・Double breaker
+・When you put this creature into
+　the battle zone, put the top 2
+　cards of your deck into your
+　mana zone.
+#### 2E0D14:170
+・Double breaker
+・This creature can't be blocked by
+　any creature that has power
+　5000 or less.
+#### 2E0D14:171
+・When you put this creature into
+　the battle zone, choose up to 2
+　cards in your opponent's mana
+　zone and put it into his
+　graveyard.
+#### 2E0D14:172
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take a creature
+　from your deck, show that
+　creature to your opponent, and
+　put it into your hand. Then
+　shuffle your deck.
+#### 2E0D14:173
+・Your creatures each cost 1 less
+　to summon. They can't cost less
+　than 1.
+#### 2E0D14:174
+・Evolution: Put on one of your
+　Beast Folk.
+・While this creature is tapped,
+　each of your other Beast Folk in
+　the battle zone gets +2000
+　power.
+#### 2E0D14:175
+・Power attacker +2000
+#### 2E0D14:176
+・Shield trigger
+・Choose a card in your opponent's
+　mana zone and put it into his
+　graveyard.
+#### 2E0D14:177
+・While attacking, this creature
+　gets +1000 power for each
+　other creature you have in the
+　battle zone.
+#### 2E0D14:178
+・Whenever this creature attacks,
+　you may put the top card of your
+　deck into your mana zone.
+#### 2E0D14:179
+・Your spells each cost 1 less to
+　cast. They can't cost less than
+　1.
+#### 2E0D14:180
+・Search your deck. You may take
+　a card from your deck and put it
+　into your mana zone. Then
+　shuffle your deck.
+#### 2E0D14:181
+・Double breaker
+#### 2E0D14:182
+・Evolution: Put on one of your
+　Initiates.
+・Each of your other light
+　creatures in the battle zone has
+　"blocker".
+#### 2E0D14:183
+・Blocker
+・When this creature would be put
+　into your graveyard from the
+　battle zone, add it to your
+　shields face down instead.
+#### 2E0D14:184
+・Blocker
+・This creature gets +1000 power
+　for each other light creature you
+　have in the battle zone.
+#### 2E0D14:185
+・Shield trigger
+・Return a spell from your mana
+　zone to your hand.
+#### 2E0D14:186
+・Whenever this creature attacks,
+　you may return a light spell from
+　your graveyard to your hand.
+#### 2E0D14:187
+・While all the cards in your mana
+　zone are light cards, this
+　creature has "Blocker"
+#### 2E0D14:188
+・Shield trigger
+・Put this spell into your mana
+　zone instead of your graveyard.
+　Then return a card from your
+　mana zone to your hand.
+#### 2E0D14:189
+・When this creature would be put
+　into your graveyard from the
+　battle zone, add it to your
+　shields face down instead.
+#### 2E0D14:190
+・While all the cards in your mana
+　zone are light cards, this
+　creature gets +2000 power.
+#### 2E0D14:191
+・When you put this creature into
+　the battle zone, you may return a
+　spell from your mana zone to
+　your hand.
+#### 2E0D14:192
+・Add a card from your hand to
+　your shields face down.
+#### 2E0D14:193
+・This creature gets +1000 power
+　for each other water creature
+　you have in the battle zone.
+・Whenever this creature attacks,
+　you may draw a card for each of
+　your other water creatures in
+　the battle zone.
+#### 2E0D14:194
+・Evolution: Put on one of your
+　Leviathans.
+・Double breaker
+・Your other water creatures in
+　the battle zone can't be blocked.
+#### 2E0D14:195
+・When you put this creature into
+　the battle zone, return 2 cards
+　from your mana zone to your
+　hand. Then your opponent
+　chooses 2 cards in his mana zone
+　and returns them to his hand.
+#### 2E0D14:196
+・Whenever this creature attacks,
+　you may choose a creature in the
+　battle zone that has power
+　2000 or less and return it to its
+　owner's hand.
+#### 2E0D14:197
+・Reveal the top 4 cards of your
+　deck. Put all water cards from
+　among them into your hand and
+　the rest into your graveyard.
+#### 2E0D14:198
+・Whenever this creature attacks,
+　search your deck. You may take a
+　water card from your deck, show
+　that card to your opponent, and
+　put it into your hand. Then
+　shuffle your deck.
+#### 2E0D14:199
+・Whenever this creature attacks,
+　you may look at one of your
+　opponent's shields. Then put it
+　back where it was.
+#### 2E0D14:200
+・Shield trigger
+・Return a card from your mana
+　zone to your hand.
+#### 2E0D14:201
+・When you put this creature into
+　the battle zone, return a card
+　from your mana zone to your
+　hand. Then your opponent
+　chooses a card in his mana zone
+　and returns it to his hand.
+#### 2E0D14:202
+・Blocker
+・This creature can't attack.
+・While all the cards in your mana
+　zone are water cards, this
+　creature gets +3000 power.
+#### 2E0D14:203
+・When you put this creature into
+　the battle zone, you may add a
+　card from your hand to your
+　shields face down. If you do,
+　choose one of your shields and
+　put it into your hand. You can't
+　use the "shield trigger" ability of
+　that shield.
+#### 2E0D14:204
+・Shield trigger
+・Look at your opponent's hand and
+　shields. Then put the shields
+　back where they were.
+#### 2E0D14:205
+・Double breaker
+#### 2E0D14:206
+・Evolution: Put on one of your
+　Ghosts.
+・Whenever another of your
+　darkness creatures would be put
+　into your graveyard from the
+　battle zone, you may return it to
+　your hand instead.
+#### 2E0D14:207
+・Whenever this creature attacks,
+　you may return a darkness
+　creature from your graveyard to
+　your hand.
+#### 2E0D14:208
+・Slayer
+・This creature gets +1000 power
+　for each other darkness creature
+　you have in the battle zone.
+#### 2E0D14:209
+・Choose any number of your
+　shields and put them into your
+　hand. You can't use the "shield
+　trigger" abilities of those shields.
+#### 2E0D14:211
+・When you put this creature into
+　the battle zone, choose one of
+　your shields and return it to your
+　hand. You can't use the "shield
+　trigger" ability of that shield.
+#### 2E0D14:212
+・Shield trigger
+・You can't cast this spell unless
+　you destroy one of your darkness
+　creatures in the battle zone.
+・Return a creature from your
+　mana zone to your hand.
+#### 2E0D14:213
+・While all the cards in your mana
+　zone are darkness cards, this
+　creature gets +2000 power.
+#### 2E0D14:214
+・Slayer
+#### 2E0D14:215
+・When this creature is put into
+　your graveyard from the battle
+　zone, you may return a creature
+　from your mana zone to your
+　hand.
+#### 2E0D14:216
+・Each of your creatures in the
+　battle zone gets "double breaker"
+　until the end of the turn.
+・Choose one of your shields and
+　put it into your graveyard.
+#### 2E0D14:217
+・Double breaker
+・This creature gets +1000 power
+　for each other fire creature you
+　have in the battle zone.
+・This creature can attack
+　untapped creatures.
+#### 2E0D14:218
+・Evolution: Put on one of your
+　Armored Dragons.
+・Double breaker
+・Each of your other fire
+　creatures has "power attacker
+　+2000".
+#### 2E0D14:219
+・Double breaker
+#### 2E0D14:220
+・Whenever this creature attacks,
+　you may put a card from your
+　mana zone into your graveyard. If
+　you do, this creature gets "power
+　attacker +3000" and "double
+　breaker" until the end of the
+　turn.
+#### 2E0D14:221
+・If all the cards in your mana zone
+　are fire cards, each of your
+　creatures in the battle zone gets
+　"double breaker" and "power
+　attacker +4000" until the end
+　of the turn.
+#### 2E0D14:222
+・Whenever this creature attacks,
+　you may destroy one of your
+　opponent's creatures that has
+　power 2000 or less.
+#### 2E0D14:223
+・Whenever this creature attacks,
+　put a non-fire card from your
+　mana zone into your graveyard.
+　Then your opponent chooses a
+　non-fire card in his mana zone
+　and puts it into his graveyard.
+#### 2E0D14:224
+・Destroy all your opponent's
+　creatures that have power
+　3000 or less.
+・Choose one of your shields and
+　put it into your graveyard.
+#### 2E0D14:226
+・While all the cards in your mana
+　zone are fire cards, this creature
+　gets +2000 power.
+#### 2E0D14:227
+・This creature can't attack while
+　your opponent has more
+　creatures in the battle zone than
+　you do.
+#### 2E0D14:228
+・Shield trigger
+・Destroy a creature that has
+　power 6000 or less.
+・Choose one of your shields and
+　put it into your graveyard.
+#### 2E0D14:229
+・Double breaker
+・Whenever this creature attacks,
+　return all creatures from your
+　mana zone to your hand.
+#### 2E0D14:230
+・Evolution: Put on one of your
+　Giant Insects.
+・Whenever another of your nature
+　creatures would be put into your
+　graveyard from the battle zone,
+　put it into your mana zone
+　instead.
+#### 2E0D14:231
+・Double breaker
+・This creature can't attack
+　creatures.
+#### 2E0D14:232
+・Whenever this creature attacks,
+　you may put a nature card from
+　your graveyard into your mana
+　zone.
+#### 2E0D14:233
+・Choose any number of your
+　shields and put them into your
+　mana zone.
+#### 2E0D14:234
+・This creature gets +1000 power
+　for each of your other nature
+　creatures in the battle zone.
+・This creature can't be blocked by
+　any creature that has power
+　4000 or less.
+#### 2E0D14:235
+・When you put this creature into
+　the battle zone, you may choose
+　one of your opponent's evolution
+　creatures in the battle zone and
+　put the top card of that creature
+　into your opponent's graveyard.
+#### 2E0D14:236
+・Shield trigger
+・Add a card from your mana zone
+　to your shields face down.
+#### 2E0D14:237
+・While all the cards in your mana
+　zone are nature cards, this
+　creature gets +3000 power and
+　has "Double breaker."
+#### 2E0D14:238
+・Power attacker +3000
+#### 2E0D14:239
+・Whenever this creature attacks,
+　return a card from your mana
+　zone to your hand.
+#### 2E0D14:240
+・Shield trigger
+・Return a creature that costs 6
+　or more from your mana zone to
+　your hand.
+#### 2E0D14:241
+・Double breaker
+・When you put this creature into
+　the battle zone, tap one of your
+　opponent's creatures in the
+　battle zone for each untapped
+　light card in your mana zone.
+#### 2E0D14:242
+・Evolution: Put on one of your
+　Angel Commands.
+・Double breaker
+・Players can't cast spells other
+　than light spells.
+#### 2E0D14:243
+・This creature can attack
+　untapped darkness creatures.
+・This creature can't attack
+　players.
+#### 2E0D14:244
+・When this creature would be
+　destroyed, add it to your shields
+　face down instead.
+#### 2E0D14:245
+・Shield trigger
+・Until the start of your next turn,
+　each of your creatures in the
+　battle zone gets "Blocker"
+#### 2E0D14:246
+・Double breaker
+・Each other light creature in the
+　battle zone gets +2000 power.
+#### 2E0D14:247
+・Players can't use the "shield
+　trigger" abilities of darkness
+　cards.
+#### 2E0D14:248
+・Blocker
+・Each darkness creature costs 2
+　more to summon, and each
+　darkness spell costs 2 more to
+　cast.
+#### 2E0D14:249
+・Whenever another creature is
+　put into the battle zone, you may
+　draw a card.
+#### 2E0D14:250
+・Tap all creatures in the battle
+　zone except light creatures.
+#### 2E0D14:251
+・Shield trigger
+#### 2E0D14:252
+・Shield trigger
+・When you put this creature into
+　the battle zone, you may choose
+　one of your opponent's creatures
+　in the battle zone and tap it.
+#### 2E0D14:253
+・This creature can't be attacked
+　or blocked by darkness
+　creatures.
+#### 2E0D14:254
+・Blocker
+・This creature can't attack
+　players.
+#### 2E0D14:255
+・At the end of the turn, untap all
+　your creatures in the battle
+　zone.
+#### 2E1EAC:000
+・When you put this creature into
+　the battle zone, you may return
+　all Angel Commands and all
+　Demon Commands from your
+　graveyard to your hand.
+・Angel Commands and Demon
+　Commands in the battle zone
+　each get +2000 power.
+#### 2E1EAC:001
+・Evolution: Put on one of your
+　Cyber Virus creatures.
+・When you put this creature into
+　the battle zone, you may draw 3
+　cards.
+#### 2E1EAC:002
+・Whenever this creature attacks,
+　you may choose a card in your
+　opponent's mana zone and return
+　it to his hand.
+#### 2E1EAC:003
+・When you put this creature into
+　the battle zone, you may reveal
+　the top 5 cards of your deck.
+　Put all light and darkness cards
+　from among them into your hand,
+　and put the rest into your
+　graveyard.
+#### 2E1EAC:004
+・For each darkness creature you
+　have in the battle zone, you may
+　choose one of your opponent's
+　creatures and return it to his
+　hand.
+・For each light creature you have
+　in the battle zone, you may
+　choose a card in your opponent's
+　mana zone and return it to his
+　hand.
+#### 2E1EAC:005
+・Shield trigger
+・Blocker
+#### 2E1EAC:006
+・Light and darkness creatures in
+　the battle zone each get +1000
+　power.
+#### 2E1EAC:007
+・Shield trigger
+#### 2E1EAC:008
+・Blocker
+・This creature can't attack.
+#### 2E1EAC:009
+・Return up to 2 cards from your
+　mana zone to your hand.
+#### 2E1EAC:010
+・Evolution: Put on one of your
+　Demon Commands.
+・Double breaker
+・When you put this creature into
+　the battle zone, destroy all
+　creatures except darkness
+　creatures.
+#### 2E1EAC:011
+・Double breaker
+・When you put this creature into
+　the battle zone, your opponent
+　discards a card at random from
+　his hand for each other darkness
+　creature you have in the battle
+　zone.
+#### 2E1EAC:012
+・Each Demon Command in the
+　battle zone gets +2000 power
+　and has "blocker".
+#### 2E1EAC:013
+・This creature can attack
+　untapped light creatures.
+・This creature can't attack
+　players.
+#### 2E1EAC:014
+・Destroy up to 2 of your
+　opponent's creatures.
+・Destroy one of your creatures.
+#### 2E1EAC:015
+・Each light creature costs 2
+　more to summon and each light
+　spell costs 2 more to cast.
+#### 2E1EAC:016
+・Whenever another creature is
+　destroyed, you may draw a card.
+#### 2E1EAC:017
+・Shield trigger
+・When you put this creature into
+　the battle zone, your opponent
+　discards a card at random from
+　his hand.
+#### 2E1EAC:018
+・Players can't use the "shield
+　trigger" abilities of light cards.
+#### 2E1EAC:019
+・Your opponent chooses and
+　discards a card from his hand for
+　each light creature he has in the
+　battle zone.
+#### 2E1EAC:020
+・Shield trigger
+#### 2E1EAC:021
+・Each other darkness creature in
+　the battle zone gets +2000
+　power.
+#### 2E1EAC:022
+・When you put this creature into
+　the battle zone, you may return a
+　Living Dead from your graveyard
+　to your hand.
+#### 2E1EAC:023
+・This creature can't be attacked
+　or blocked by light creatures.
+#### 2E1EAC:024
+・Put any number of cards from
+　your mana zone into your
+　graveyard. Then draw that many
+　cards.
+#### 2E1EAC:025
+・Double breaker
+・When you put this creature into
+　the battle zone, destroy all light
+　creatures that have power
+　4000 or less.
+#### 2E1EAC:026
+・Evolution: Put on one of your
+　Rock Beasts.
+・Double breaker
+・When you put this creature into
+　the battle zone, you may destroy
+　one of your opponent's creatures
+　that has power 3000 or less.
+#### 2E1EAC:027
+・Each Demon Command in the
+　battle zone has "power attacker
+　+4000" and "double breaker."
+#### 2E1EAC:028
+・Shield trigger
+・When you put this creature into
+　the battle zone, destroy all
+　creatures that have power
+　1000.
+#### 2E1EAC:029
+・Discard any number of cards
+　from your hand. Then choose the
+　same number of your creatures in
+　the battle zone. Each of those
+　creatures gets "double breaker"
+　until the end of the turn.
+#### 2E1EAC:030
+・Each light creature costs 1 more
+　to summon and each light spell
+　costs 1 more to cast.
+#### 2E1EAC:031
+・Until the end of the turn, each of
+　your creatures in the battle zone
+　gets "While attacking, this
+　creature gets +1000 power for
+　each darkness card in your mana
+　zone."
+#### 2E1EAC:032
+・Each Armored Dragon in the
+　battle zone gets +1000 power.
+#### 2E1EAC:033
+・While you have a darkness
+　creature in the battle zone, this
+　creature gets +2000 power.
+#### 2E1EAC:034
+・Shield trigger
+#### 2E1EAC:035
+・Evolution: Put on one of your
+　Horned Beasts.
+{K279} Double breaker
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take a nature
+　creature from your deck, show
+　that creature to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
+#### 2E1EAC:036
+・Each Angel Command in the
+　battle zone gets "power attacker
+　+4000."
+#### 2E1EAC:037
+・Double breaker
+・This creature can't be blocked by
+　darkness creatures.
+#### 2E1EAC:038
+・Add the top card of your deck to
+　your shields face down.
+#### 2E1EAC:039
+・Each of your creatures in the
+　battle zone gets +1000 power
+　until the end of the turn for each
+　light creature you have in the
+　battle zone.
+#### 2E1EAC:040
+・Whenever this creature attacks,
+　you may destroy one of your
+　other creatures. If you do, this
+　creature gets +2000 power and
+　"double breaker" until the end of
+　the turn.
+#### 2E1EAC:041
+・Each darkness creature costs 1
+　more to summon and each
+　darkness spell costs 1 more to
+　cast.
+#### 2E1EAC:042
+・Shield trigger
+・This creature gets +1000 power
+　for each shield you have.
+#### 2E1EAC:043
+・While you have a light creature in
+　the battle zone, this creature
+　gets +2000 power.
+#### 2E1EAC:044
+・Shield trigger
+#### 2E1EAC:045
+・Evolution: Put on one of your
+　Humans.
+・Double breaker
+・While attacking, this creature
+　gets +1000 power for each
+　other fire creature in the battle
+　zone.
+#### 2E3DE4:000
+<CMD 0A>'s house.
+Tune your decks or save here.
+#### 2E3DE4:001
+A tournament is being held!
+Win 5 rounds and take the title!
+#### 2E3DE4:002
+Booster packs on sale!
+You can also pick opponents to duel.
+#### 2E3DE4:003
+Link battles, link trades
+and option settings.
+#### 2E3DE4:004
+Tune your decks.
+#### 2E3DE4:005
+Check your duel record
+so far.
+#### 2E3DE4:006
+Overwrite your save
+with the current data.
+#### 2E3DE4:007
+Back to the main menu.
+#### 2E3DE4:008
+Overwrite your data. Is that OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:009
+Want to enter the tournament?
+The entry fee is 300 DP.
+#### 2E3DE4:010
+Back to the main menu.
+#### 2E3DE4:011
+Taking on the tournament?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:012
+Sorry, you don't have enough DP.
+Go earn some DP in free duels!
+#### 2E3DE4:013
+Welcome! Want to buy
+booster packs with DP?
+#### 2E3DE4:014
+Duel anyone you like in
+the shop's duel space!
+#### 2E3DE4:015
+Back to the main menu.
+#### 2E3DE4:018
+Check how to play
+or change the options.
+#### 2E3DE4:019
+Back to the main menu.
+#### 2E3DE4:020
+Choose what L Button shows first.
+Now: <CMD 0C> first
+#### 2E3DE4:021
+See the basic rules of
+how to play Duel Masters.
+#### 2E3DE4:022
+Read deck-building hints.
+#### 2E3DE4:023
+Choose the computer's speed.
+{@32}Fast{@80}Normal{@128}Slow
+#### 2E3DE4:024
+A deck has exactly 40 cards.
+No more, no less!<wait>
+You can put up to 4 copies
+of the same card in one deck.<wait>
+Try to keep your deck to
+3 civilizations or fewer.<wait>
+With too many civilizations,
+you might not get to use<wait>
+the cards you need
+when you need them!<wait>
+Creatures are the stars of a duel!
+Don't put in too many spells.<wait>
+Spells are powerful, but without
+creatures you can't win a duel!<wait>
+Mix cheap and expensive cards
+in a good balance.<wait>
+With only cheap cards, you'll
+run out of steam late in a duel!<wait>
+With only expensive cards, you'll
+be overrun before you can move!<wait>
+Once you beat a rival, you can
+see their deck when tuning yours.<wait>
+Study the decks your rivals
+use and learn from them!
+#### 2E3DE4:025
+Duel Masters
+#### 2E3DE4:026
+Duel Masters Set 1.
+Full of the basic cards!
+#### 2E3DE4:027
+Master of Evolution
+#### 2E3DE4:028
+Evolution creatures arrive!
+Duels get faster than ever!
+#### 2E3DE4:029
+Master of Destruction
+#### 2E3DE4:030
+Mono-color decks power up!
+Turn the tables with shield tricks!
+#### 2E3DE4:031
+Challenge of Black Shadow
+#### 2E3DE4:032
+Light vs. Darkness, a fierce battle!
+Shield Trigger creatures arrive!
+#### 2E3DE4:033
+Buy this pack?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:034
+Sorry, looks like you don't have
+enough DP. Win duels to earn DP!
+#### 2E3DE4:035
+Choose your opponent.
+A: confirm  B: back to the shop
+#### 2E3DE4:036
+{^64}Shobu
+#### 2E3DE4:037
+{^64}Hakuoh
+#### 2E3DE4:038
+{^64}Kokujo
+#### 2E3DE4:039
+{^64}Mimi
+#### 2E3DE4:040
+{^64}Saionji
+#### 2E3DE4:041
+{^64}Saruyama
+#### 2E3DE4:042
+{^64}Toru
+#### 2E3DE4:043
+{^64}Jamira
+#### 2E3DE4:044
+{^64}Rekuta
+#### 2E3DE4:045
+{^64}Knight
+#### 2E3DE4:046
+Heh heh, let's have a hot duel!
+#### 2E3DE4:047
+Not bad at all!
+But I won't go down easy either!
+#### 2E3DE4:048
+Alright! I'm on a roll!
+Just one more point!
+#### 2E3DE4:049
+Whoa! You're really strong!
+I'll win next time. Duel me again!
+#### 2E3DE4:050
+Heh heh, I win after all!
+That was fun! Let's duel again!
+#### 2E3DE4:051
+Will you manage to entertain
+me at least a little?
+#### 2E3DE4:052
+Not bad...
+Perhaps I can expect something.
+#### 2E3DE4:053
+Try not to disappoint me too much.
+#### 2E3DE4:054
+Not bad... Next time, I'll show
+a little more of my true skill.
+#### 2E3DE4:055
+To me, you were nothing more
+than a stepping stone...
+#### 2E3DE4:056
+I'll show you hell!!
+#### 2E3DE4:057
+You... You've made me angry.
+Better brace yourself...
+#### 2E3DE4:058
+Hyahahahaha!
+I'll crush you just like this!
+#### 2E3DE4:059
+Ngh! I let my guard down...
+#### 2E3DE4:060
+Well, for small fry like you,
+you did pretty well.
+#### 2E3DE4:062
+Hey, kid...
+You'd better be ready for this...
+#### 2E3DE4:063
+Just one more point!
+Fight, Mimi!
+#### 2E3DE4:065
+Yaaay, Mimi won!
+You were pretty strong too!
+#### 2E3DE4:066
+Nobody can beat my deck!
+#### 2E3DE4:067
+Damn! That was just luck!
+#### 2E3DE4:068
+Hahaha! Too easy, too easy!
+One more point and I win!
+#### 2E3DE4:069
+Ngh! No good...
+I need a stronger deck to win!
+#### 2E3DE4:070
+Heh heh... I won! I won!
+This deck really is strong!
+#### 2E3DE4:071
+I'll show you I'm no monkey!
+Kikki-kiiiih!
+#### 2E3DE4:072
+Mukkiiih!
+It's not over yet!
+#### 2E3DE4:073
+Kikikiki!
+One more point and I win!
+#### 2E3DE4:074
+Mukikikikiii!
+You're strong!
+#### 2E3DE4:075
+Ukikii!
+See how strong my Nature deck is!
+#### 2E3DE4:076
+Hmph. Let's see what
+you're made of...
+#### 2E3DE4:077
+Hmph. You don't really think
+you can win like this, do you?
+#### 2E3DE4:078
+What's wrong? Come at me for real!
+#### 2E3DE4:079
+Ngh... I can't believe I lost!
+#### 2E3DE4:080
+Well, that's about what I expected.
+#### 2E3DE4:081
+Nyoro! You can never beat me!
+I'll prove it to you right now!
+#### 2E3DE4:082
+Hmph, enjoy it while you can.
+#### 2E3DE4:083
+Heh heh, give up while you can.
+You've got no chance left!
+#### 2E3DE4:084
+You won today, but next time
+I'll beat you for sure!
+#### 2E3DE4:085
+See? Just like I said!
+You can't beat me! Nyoro~
+#### 2E3DE4:086
+I'm not so confident, but I'll try!
+Please go easy on me!
+#### 2E3DE4:087
+Whoa, you really are strong...
+I can't let you push me over!
+#### 2E3DE4:088
+Phew, that was close!
+I managed to get a point!
+#### 2E3DE4:089
+Aww, I couldn't win after all...
+#### 2E3DE4:090
+Huh? I won!?
+Yaaay, I did it!
+#### 2E3DE4:091
+Let me see just how strong
+the tournament champion is!
+#### 2E3DE4:092
+Not bad at all!
+#### 2E3DE4:093
+What's wrong?
+Is that all a champion's got?
+#### 2E3DE4:094
+To defeat me...
+That's a champion for you.
+#### 2E3DE4:095
+...I'm disappointed. Your
+tournament win was just a fluke.
+#### 2E3DE4:096
+You won the free duel!
+<CMD 0A> got 200 DP!
+#### 2E3DE4:097
+You won the free duel!
+<CMD 0A> got 100 DP!
+#### 2E3DE4:098
+Round 1: Start!
+#### 2E3DE4:099
+On to Round 2!
+#### 2E3DE4:100
+On to Round 3!
+#### 2E3DE4:101
+Tournament semifinal!
+#### 2E3DE4:102
+Tournament final!
+#### 2E3DE4:103
+Knocked out in round 1.
+Too bad. Try harder next time!<wait>
+<CMD 0A> got 250 DP
+in prize money!
+#### 2E3DE4:104
+Knocked out in round 2.
+Too bad. Try harder next time!<wait>
+<CMD 0A> got 500 DP
+in prize money!
+#### 2E3DE4:105
+Knocked out in round 3.
+Too bad. Try harder next time!<wait>
+<CMD 0A> got 750 DP
+in prize money!
+#### 2E3DE4:106
+Knocked out in the semifinal.
+So close! Almost there!<wait>
+<CMD 0A> got 1000 DP
+in prize money!
+#### 2E3DE4:107
+Knocked out in the final.
+Just one step from champion!<wait>
+<CMD 0A> got 1250 DP
+in prize money!
+#### 2E3DE4:108
+Tournament champion!
+Congratulations!<wait>
+<CMD 0A> got 3000 DP
+in prize money!
+#### 2E3DE4:110
+You won the tournament!
+You're the champion!!<wait>
+Set 3, Master of Destruction,
+is now in the card shops!<wait>
+Control the shield zone
+and seize victory!!
+#### 2E3DE4:111
+You won the tournament!
+You're the champion!!<wait>
+You got Valborg as a prize
+for winning the tournament!
+#### 2E3DE4:112
+You won the tournament!
+You're the champion!!<wait>
+A new duelist, Rekuta, appears!
+Duel him in the shop's free duels!
+#### 2E3DE4:113
+You won the tournament!
+You're the champion!!<wait>
+A new duelist, Knight, appears!
+Duel him in the shop's free duels!
+#### 2E3DE4:115
+Is this OK?
+{@32}Yes{@80}No<CMD 17 03 02 09 02>
+#### 2E3DE4:116
+<CMD 0A> also got
+2 booster packs!
+#### 2E3DE4:117
+Nature & Fire Super Rush deck
+Attack fast and hard!
+#### 2E3DE4:118
+Fire & Darkness: wrecking deck!
+I'll wipe out every enemy creature!
+#### 2E3DE4:119
+Water & Darkness: hand control!
+You won't get your way with me!
+#### 2E3DE4:120
+Light & Water: super-defense deck!
+I'll control the field and grind!
+#### 2E3DE4:121
+Nature & Light Big Creature deck
+Finish 'em with one big blast!
+#### 2E3DE4:122
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:123
+Finish tuning your deck?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:124
+Your deck must have 40 cards.<wait>
+Restore the deck and go back?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:125
+{^64}Victory
+#### 2E3DE4:126
+How many <CMD 0A> will you give?
+{@16}0{@40}1{@64}2{@88}3{@112}4
+#### 2E3DE4:127
+Is this card OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:128
+Cancel the trade?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:129
+Waiting for the other player...
+#### 2E3DE4:130
+The trade was canceled.
+Press A to return to DM Center.
+#### 2E3DE4:131
+Is this trade OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:132
+The trade was canceled.
+Press A to return to card select.
+#### 2E3DE4:133
+Trading...
+#### 2E3DE4:134
+Trade complete!
+Data saved.<wait>
+Trade again?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:136
+Choose your opponent.
+#### 2E3DE4:137
+So you're <CMD 0A>!
+I'm looking forward to your duel!
+#### 2E3DE4:138
+Hahaha! A wonderful attack!
+I haven't been this excited in ages!
+#### 2E3DE4:139
+What's wrong, what's wrong?
+Surely that's not all you've got?
+#### 2E3DE4:140
+Wonderful! That was a great duel!
+My Shobu had better watch out!
+#### 2E3DE4:141
+That was a pretty good duel!
+My Shobu had better watch out!
+#### 2E3DE4:142
+Build this deck?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:143
+Which slot gets this deck?
+{@}1{@}2{@}3<CMD 06 03 02 08 02 0D 02>
+#### 2E3DE4:144
+Built the <CMD 0A> deck
+in deck slot <CMD 0B>.
+#### 2E3DE4:145
+Make this card your trump card?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:146
+Unset this card as your trump card?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:147
+Bolshack Go
+#### 2E3DE4:148
+Red Guided
+#### 2E3DE4:149
+{^64}Mono Red
+#### 2E3DE4:150
+{^64}Shobu SP
+#### 2E3DE4:151
+White Out
+#### 2E3DE4:152
+{^64}Diamond
+#### 2E3DE4:153
+{^64}Beat Melon
+#### 2E3DE4:154
+{^64}Turbo Melon
+#### 2E3DE4:155
+{^64}Dark Clan
+#### 2E3DE4:156
+Amber Prison
+#### 2E3DE4:157
+Black Out
+#### 2E3DE4:158
+{^64}The Abyss
+#### 2E3DE4:159
+Super Pretty
+#### 2E3DE4:160
+Hyper Pretty
+#### 2E3DE4:161
+{^64}Mega Pretty
+#### 2E3DE4:162
+{^64}Giga Pretty
+#### 2E3DE4:163
+{^64}Ion Surge
+#### 2E3DE4:164
+Spell Chaser
+#### 2E3DE4:165
+White Fire
+#### 2E3DE4:166
+{^64}Psion G
+#### 2E3DE4:167
+Monkey Mountain
+#### 2E3DE4:168
+{^64}Gorilla Mtn.
+#### 2E3DE4:169
+Baboon Mountain
+#### 2E3DE4:170
+Humbaba Mountain
+#### 2E3DE4:171
+Magma Drop
+#### 2E3DE4:172
+{^64}The Bouncer
+#### 2E3DE4:173
+Shaper Blue
+#### 2E3DE4:174
+Bounce Beat
+#### 2E3DE4:175
+Jamila Poison
+#### 2E3DE4:176
+Jamila Viper
+#### 2E3DE4:177
+Jamila Venom
+#### 2E3DE4:178
+Jamila Nox
+#### 2E3DE4:179
+{^64}Black Dot
+#### 2E3DE4:180
+{^64}Diamond
+#### 2E3DE4:181
+{^64}Sparkle
+#### 2E3DE4:182
+{^64}Gomoku
+#### 2E3DE4:183
+{^64}Aqua Borg
+#### 2E3DE4:184
+{^64}Darkness
+#### 2E3DE4:185
+{^64}Draw Beat
+#### 2E3DE4:186
+{^64}The Deck
+#### 2E3DE4:187
+Go! Bolshack Dragon!
+#### 2E3DE4:188
+Go! Valborg!
+#### 2E3DE4:189
+Go! Valborg!
+#### 2E3DE4:190
+Go! Valborg!
+#### 2E3DE4:191
+This... is the power of light.
+#### 2E3DE4:192
+This... is the end.
+#### 2E3DE4:193
+Can you withstand this attack...?
+#### 2E3DE4:194
+Go, Alcadeias.
+#### 2E3DE4:195
+My servants rise again and again!
+#### 2E3DE4:196
+I'll show you hell!!
+#### 2E3DE4:197
+It's showtime!
+#### 2E3DE4:198
+Hyahahahaha! I'll crush you!
+#### 2E3DE4:199
+King Depthcon will squish you flat!
+#### 2E3DE4:200
+Be a good kid and get stomped!
+#### 2E3DE4:201
+I'm counting on you, Dual Fang!
+#### 2E3DE4:202
+I'm counting on you, Dual Fang!
+#### 2E3DE4:203
+Hahahaha! That settles it!
+#### 2E3DE4:204
+This is the finishing blow!
+#### 2E3DE4:205
+Ahahaha! Small fry, wiped out!
+#### 2E3DE4:206
+With this, it's game set!
+#### 2E3DE4:207
+Ukikikikikikikikikiiiiiiiii!
+#### 2E3DE4:208
+Ukikikii! See the power of Nature!
+#### 2E3DE4:209
+Mukiki! Fear the mono-color deck!
+#### 2E3DE4:210
+Can you keep up with Dash-Horn?
+#### 2E3DE4:211
+This is speed! This is power!
+#### 2E3DE4:212
+Time for me to finish this!
+#### 2E3DE4:213
+Behold my razor-sharp attack!
+#### 2E3DE4:214
+This finishes you!
+#### 2E3DE4:215
+Guhehe... I'll squeeze you
+nice and slow, nyoro~
+#### 2E3DE4:216
+Hee hee... This is how snakes do it!
+#### 2E3DE4:217
+Heh heh... I just love
+getting in people's way.
+#### 2E3DE4:218
+Come on, come on! Suffer! Suffer!
+#### 2E3DE4:219
+Umm... This one... maybe?
+#### 2E3DE4:220
+I can do it too!
+#### 2E3DE4:221
+This should be right... I think!
+#### 2E3DE4:222
+Crystal Paladi... Huh? Lancer?
+#### 2E3DE4:223
+Heh heh. This is how
+you use a trump card.
+#### 2E3DE4:224
+You know how scary this one is...?
+#### 2E3DE4:225
+Pesky blockers, kindly leave.
+#### 2E3DE4:226
+Now, it's game over. Holy Awe!
+#### 2E3DE4:227
+Now, Valborg takes the stage!
+What will you do?
+#### 2E3DE4:228
+Well, time for me to finish this.
+#### 2E3DE4:229
+A card's strength isn't just power.
+#### 2E3DE4:230
+This is my trump card!
+#### 2E3DE4:231
+Data saved.
+#### 2E3DE4:233
+Is this name OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E3DE4:234
+Tune a deck with the cards
+in your file.
+#### 2E3DE4:235
+Build a new deck with
+the cards in your file.
+#### 2E3DE4:236
+Change the deck's name.
+#### 2E3DE4:237
+Choose 1 card in the deck
+as your trump card.
+#### 2E3DE4:238
+Set the message shown when
+you use your trump card.
+#### 2E3DE4:239
+Change the tag color.
+#### 2E3DE4:240
+Choose the tag color with the
++Pad, then confirm with A.
+#### 2E3DE4:241
+Clear this deck. A cleared
+deck can't be restored.
+#### 2E3DE4:242
+Clear this deck?
+{@}Yes{@}No<CMD 18 03 02 09 02>
+#### 2E3DE4:243
+Check the cards
+you've collected.
+#### 2E3DE4:244
+Check your rivals' decks.
+#### 2E3DE4:245
+Read deck-building hints.
+#### 2E3DE4:246
+A deck has exactly 40 cards.
+No more, no less!<wait>
+Try to keep your deck to
+3 civilizations or fewer.<wait>
+With more civilizations,
+you might not get to use<wait>
+the cards you need
+when you need them!<wait>
+Creatures are the stars of a duel!
+Don't put in too many spells.<wait>
+Spells are powerful, but without
+creatures you can't win!<wait>
+Mix cheap and expensive cards
+in a good balance.<wait>
+With only cheap cards, you'll
+run out of steam late in a duel,<wait>
+and with only expensive cards,
+you'll be overrun before you move!<wait>
+Win a tournament and you can
+see your rivals' deck recipes!<wait>
+Study the decks your rivals
+use and learn from them!
+#### 2E3DE4:247
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:248
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:249
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:250
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:251
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:252
+Which screen shows first?
+{@}Card Art{@}Card Data<CMD 17 03 02 0E 02>
+#### 2E3DE4:253
+Card Art
+#### 2E3DE4:254
+Card Data
+#### 2E3DE4:255
+This is my trump card!
+#### 2E5F60:001
+Is this card OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:006
+<CMD 0A>
+used <CMD 0B>!
+#### 2E5F60:038
+<CMD 0A> was moved from
+the graveyard to the shields.
+#### 2E6DC4:001
+{^80}Hanusa
+#### 2E6DC4:002
+{^80}Urth
+#### 2E6DC4:003
+{^80}Gran Gure
+#### 2E6DC4:004
+{^80}Rayla
+#### 2E6DC4:005
+{^80}Szubs Kin
+#### 2E6DC4:006
+{^80}Lah
+#### 2E6DC4:007
+{^80}Dia Nork
+#### 2E6DC4:008
+{^80}Chilias
+#### 2E6DC4:009
+Holy Awe
+#### 2E6DC4:010
+Laser Wing
+#### 2E6DC4:011
+{^80}Toel
+#### 2E6DC4:012
+{^80}Lok
+#### 2E6DC4:013
+{^80}Frei
+#### 2E6DC4:014
+{^80}Ruby Grass
+#### 2E6DC4:015
+{^80}Iocant
+#### 2E6DC4:016
+{^80}Moonlight Flash
+#### 2E6DC4:017
+{^80}Senatine J. Tree
+#### 2E6DC4:018
+{^80}Iere
+#### 2E6DC4:019
+{^80}Miele
+#### 2E6DC4:020
+Emerald Grass
+#### 2E6DC4:021
+{^80}Reusol
+#### 2E6DC4:022
+{^80}La Ura Giga
+#### 2E6DC4:023
+Sonic Wing
+#### 2E6DC4:024
+{^80}Solar Ray
+#### 2E6DC4:025
+Aqua Sniper
+#### 2E6DC4:026
+{^80}King Depthcon
+#### 2E6DC4:027
+King Ripped-Hide
+#### 2E6DC4:028
+{^80}Seamine
+#### 2E6DC4:029
+{^80}Aqua Knight
+#### 2E6DC4:030
+Saucer-H. Shark
+#### 2E6DC4:031
+{^80}Tropico
+#### 2E6DC4:032
+Unicorn Fish
+#### 2E6DC4:033
+Teleportation
+#### 2E6DC4:034
+Crystal Memory
+#### 2E6DC4:035
+Illusionary Merfolk
+#### 2E6DC4:036
+Revolver Fish
+#### 2E6DC4:037
+Faerie Child
+#### 2E6DC4:038
+Aqua Soldier
+#### 2E6DC4:039
+King Coral
+#### 2E6DC4:040
+Cyber Brain
+#### 2E6DC4:041
+Phantom Fish
+#### 2E6DC4:042
+{^80}Aqua Hulcus
+#### 2E6DC4:043
+Candy Drop
+#### 2E6DC4:044
+Hunter Fish
+#### 2E6DC4:045
+{^80}Aqua Vehicle
+#### 2E6DC4:046
+{^80}Aqua Guard
+#### 2E6DC4:047
+Virtual Tripwire
+#### 2E6DC4:048
+Spiral Gate
+#### 2E6DC4:049
+{^80}Deathliger
+#### 2E6DC4:050
+{^80}Zagaan
+#### 2E6DC4:051
+{^80}Vampire Silphy
+#### 2E6DC4:052
+{^80}Gigargon
+#### 2E6DC4:053
+{^80}Night Master
+#### 2E6DC4:054
+{^80}Gigaberos
+#### 2E6DC4:055
+{^80}Gigagiele
+#### 2E6DC4:056
+{^80}Dark Clown
+#### 2E6DC4:057
+{^80}Terror Pit
+#### 2E6DC4:058
+Creeping Plague
+#### 2E6DC4:059
+{^80}Swamp Worm
+#### 2E6DC4:060
+{^80}Masked Horror
+#### 2E6DC4:061
+{^80}Dark Raven
+#### 2E6DC4:062
+Bone Spider
+#### 2E6DC4:063
+Stinger Worm
+#### 2E6DC4:064
+{^80}Dark Reversal
+#### 2E6DC4:065
+Skeleton Soldier
+#### 2E6DC4:066
+{^80}Bone Assassin
+#### 2E6DC4:067
+Bloody Squito
+#### 2E6DC4:068
+{^80}Bone Ghoul
+#### 2E6DC4:069
+Braineater
+#### 2E6DC4:070
+Black Feather
+#### 2E6DC4:071
+{^80}Death Smoke
+#### 2E6DC4:072
+{^80}Ghost Touch
+#### 2E6DC4:073
+{^80}Scarlet Skyterror
+#### 2E6DC4:074
+{^80}Astrocomet Drgn
+#### 2E6DC4:075
+{^80}Gatling Skyterror
+#### 2E6DC4:076
+Bolshack Dragon
+#### 2E6DC4:077
+{^80}Ucarn
+#### 2E6DC4:078
+{^80}Draglide
+#### 2E6DC4:079
+{^80}Gigio
+#### 2E6DC4:080
+{^80}Rothus
+#### 2E6DC4:081
+{^80}Magma Gazer
+#### 2E6DC4:082
+Chaos Strike
+#### 2E6DC4:083
+{^80}Stonesaur
+#### 2E6DC4:084
+{^80}Meteosaur
+#### 2E6DC4:085
+{^80}Urherion
+#### 2E6DC4:086
+{^80}Volcanodon
+#### 2E6DC4:087
+{^80}Onslaught. Triceps
+#### 2E6DC4:088
+Tornado Flame
+#### 2E6DC4:089
+{^80}Burning Hellion
+#### 2E6DC4:090
+{^80}Horvath
+#### 2E6DC4:091
+{^80}Vorg
+#### 2E6DC4:092
+{^80}Zyler
+#### 2E6DC4:093
+{^80}Picora
+#### 2E6DC4:094
+{^80}Braid Claw
+#### 2E6DC4:095
+Crimson Hammer
+#### 2E6DC4:096
+Burning Power
+#### 2E6DC4:097
+{^80}Great-Horn
+#### 2E6DC4:098
+Deathblade Beetle
+#### 2E6DC4:099
+{^80}Tower Shell
+#### 2E6DC4:100
+{^80}Thorny Mandra
+#### 2E6DC4:101
+{^80}Storm Shell
+#### 2E6DC4:102
+{^80}Tri-horn Shepherd
+#### 2E6DC4:103
+{^80}Red-Eye Scorpion
+#### 2E6DC4:104
+{^80}Longhorn
+#### 2E6DC4:105
+Natural Snare
+#### 2E6DC4:106
+Aura Blast
+#### 2E6DC4:107
+{^80}Poisonous Dahlia
+#### 2E6DC4:108
+Forest Hornet
+#### 2E6DC4:109
+{^80}Coiling Vines
+#### 2E6DC4:110
+{^80}Dome Shell
+#### 2E6DC4:111
+{^80}Poison. Mushroom
+#### 2E6DC4:112
+{^80}Pangaea's Song
+#### 2E6DC4:113
+Fear Fang
+#### 2E6DC4:114
+Golden W. Striker
+#### 2E6DC4:115
+Mighty Shouter
+#### 2E6DC4:116
+{^80}Bronze-Arm Tribe
+#### 2E6DC4:117
+Steel Smasher
+#### 2E6DC4:118
+Burning Mane
+#### 2E6DC4:119
+Ultimate Force
+#### 2E6DC4:120
+Dimension Gate
+#### 2E6DC4:121
+{^80}Ladia Bale
+#### 2E6DC4:122
+{^80}Ethel
+#### 2E6DC4:123
+{^80}Phal Eega
+#### 2E6DC4:124
+{^80}Laguna
+#### 2E6DC4:125
+Spiral Grass
+#### 2E6DC4:126
+{^80}Larba Geer
+#### 2E6DC4:127
+{^80}Wyn
+#### 2E6DC4:128
+Diamond Cutter
+#### 2E6DC4:129
+{^80}Magris
+#### 2E6DC4:130
+{^80}Fonch
+#### 2E6DC4:131
+{^80}Reso Pacos
+#### 2E6DC4:132
+Logic Cube
+#### 2E6DC4:133
+Crystal Paladin
+#### 2E6DC4:134
+Plasma Chaser
+#### 2E6DC4:135
+King Nautilus
+#### 2E6DC4:136
+Aqua Bouncer
+#### 2E6DC4:137
+{^80}Walter
+#### 2E6DC4:138
+Crystal Lancer
+#### 2E6DC4:139
+{^80}Stained Glass
+#### 2E6DC4:140
+Deep Operation
+#### 2E6DC4:141
+{^80}Corile
+#### 2E6DC4:142
+{^80}Scissor Eye
+#### 2E6DC4:143
+Aqua Shooter
+#### 2E6DC4:144
+{^80}Recon Operation
+#### 2E6DC4:145
+Ultracide Worm
+#### 2E6DC4:146
+{^80}Maginn
+#### 2E6DC4:147
+{^80}Dark Fiend
+#### 2E6DC4:148
+{^80}Poison Worm
+#### 2E6DC4:149
+{^80}Amber Piercer
+#### 2E6DC4:150
+{^80}Chaos Worm
+#### 2E6DC4:151
+{^80}Gray Balloon
+#### 2E6DC4:152
+{^80}Lost Soul
+#### 2E6DC4:153
+{^80}Gigastand
+#### 2E6DC4:154
+{^80}Horrid Worm
+#### 2E6DC4:155
+{^80}Marrow Ooze
+#### 2E6DC4:156
+Critical Blade
+#### 2E6DC4:157
+{^80}Valdios
+#### 2E6DC4:158
+Bolzard Dragon
+#### 2E6DC4:159
+Metalwing Skyt.
+#### 2E6DC4:160
+{^80}Bombersaur
+#### 2E6DC4:161
+{^80}Dogarn
+#### 2E6DC4:162
+{^80}Balbaro
+#### 2E6DC4:163
+{^80}Curatops
+#### 2E6DC4:164
+Burst Shot
+#### 2E6DC4:165
+{^80}Galsaur
+#### 2E6DC4:166
+{^80}Gett
+#### 2E6DC4:167
+{^80}Kipo
+#### 2E6DC4:168
+{^80}Rumble Gate
+#### 2E6DC4:169
+Dual Fang
+#### 2E6DC4:170
+{^80}Xeno Mantis
+#### 2E6DC4:171
+Fortress Shell
+#### 2E6DC4:172
+{^80}Rumbling Terahorn
+#### 2E6DC4:173
+Elf-X
+#### 2E6DC4:174
+Barkwhip
+#### 2E6DC4:175
+Silver Fist
+#### 2E6DC4:176
+{^80}Mana Crisis
+#### 2E6DC4:177
+Tornado Horn
+#### 2E6DC4:178
+Silver Axe
+#### 2E6DC4:179
+{^80}Essence Elf
+#### 2E6DC4:180
+Rainbow Stone
+#### 2E6DC4:181
+{^80}Miar
+#### 2E6DC4:182
+Sieg Balicula
+#### 2E6DC4:183
+{^80}Raza Vega
+#### 2E6DC4:184
+{^80}Alek
+#### 2E6DC4:185
+Logic Sphere
+#### 2E6DC4:186
+{^80}Ra Vu
+#### 2E6DC4:187
+Sparkle Flower
+#### 2E6DC4:188
+Boomerang Comet
+#### 2E6DC4:189
+{^80}Aless
+#### 2E6DC4:190
+{^80}Ur Pale
+#### 2E6DC4:191
+{^80}Lena
+#### 2E6DC4:192
+{^80}Sundrop Armor
+#### 2E6DC4:193
+Chaos Fish
+#### 2E6DC4:194
+{^80}Legendary Bynor
+#### 2E6DC4:195
+Aqua Deformer
+#### 2E6DC4:196
+{^80}King Neptas
+#### 2E6DC4:197
+{^80}Streaming Shaper
+#### 2E6DC4:198
+King Ponitas
+#### 2E6DC4:199
+Stinger Ball
+#### 2E6DC4:200
+Flood Valve
+#### 2E6DC4:201
+{^80}Shtra
+#### 2E6DC4:202
+Angler Cluster
+#### 2E6DC4:203
+{^80}Emeral
+#### 2E6DC4:204
+Liquid Scope
+#### 2E6DC4:205
+{^80}Giriel
+#### 2E6DC4:206
+{^80}Jack Viper
+#### 2E6DC4:207
+{^80}Gamil
+#### 2E6DC4:208
+{^80}Scratchclaw
+#### 2E6DC4:209
+{^80}Ghastly Drain
+#### 2E6DC4:210
+{^80}Hang Worm
+#### 2E6DC4:211
+{^80}Baraga
+#### 2E6DC4:212
+{^80}Eldritch Poison
+#### 2E6DC4:213
+{^80}Mudman
+#### 2E6DC4:214
+{^80}Belbetphlo
+#### 2E6DC4:215
+{^80}Bone Piercer
+#### 2E6DC4:216
+{^80}Snake Attack
+#### 2E6DC4:217
+Garkago Dragon
+#### 2E6DC4:218
+{^80}Jabaha
+#### 2E6DC4:219
+Boltail Dragon
+#### 2E6DC4:220
+{^80}Flametropus
+#### 2E6DC4:221
+Blaze Cannon
+#### 2E6DC4:222
+{^80}Muramasa
+#### 2E6DC4:223
+{^80}Quelos
+#### 2E6DC4:224
+{^80}Searing Wave
+#### 2E6DC4:225
+{^80}Joe
+#### 2E6DC4:226
+{^80}Baby Zoppe
+#### 2E6DC4:227
+{^80}Bullraizer
+#### 2E6DC4:228
+Volcanic Arrows
+#### 2E6DC4:229
+{^80}Earthstomp Giant
+#### 2E6DC4:230
+{^80}Gigamantis
+#### 2E6DC4:231
+{^80}Dawn Giant
+#### 2E6DC4:232
+{^80}Psyshroom
+#### 2E6DC4:233
+Aurora of Reversal
+#### 2E6DC4:234
+{^80}Pomegranate
+#### 2E6DC4:235
+{^80}Pouch Shell
+#### 2E6DC4:236
+Mana Nexus
+#### 2E6DC4:237
+{^80}Dash-Horn
+#### 2E6DC4:238
+Sword Butterfly
+#### 2E6DC4:239
+Sniper Mosquito
+#### 2E6DC4:240
+{^80}Roar of the Earth
+#### 2E6DC4:241
+{^80}Rimuel
+#### 2E6DC4:242
+{^80}Alcadeias
+#### 2E6DC4:243
+{^80}Aeris
+#### 2E6DC4:244
+{^80}Ouks
+#### 2E6DC4:245
+Full Defensor
+#### 2E6DC4:246
+{^80}Re Bil
+#### 2E6DC4:247
+{^80}Fu Reil
+#### 2E6DC4:248
+{^80}Milieus
+#### 2E6DC4:249
+{^80}Mist Rias
+#### 2E6DC4:250
+Screaming Sunburst
+#### 2E6DC4:251
+{^80}Amber Grass
+#### 2E6DC4:252
+{^80}Kolon
+#### 2E6DC4:253
+{^80}Gulan Rias
+#### 2E6DC4:254
+{^80}Sarius
+#### 2E6DC4:255
+Whisking Whirlwind
+#### 2E73CC:000
+King Aquakamui
+#### 2E73CC:001
+Astral Reef
+#### 2E73CC:002
+Smile Angler
+#### 2E73CC:003
+{^80}Aquan
+#### 2E73CC:004
+Hydro Hurricane
+#### 2E73CC:005
+Hunter Cluster
+#### 2E73CC:006
+{^80}Sunlit Keeper
+#### 2E73CC:007
+Aqua Jolter
+#### 2E73CC:008
+{^80}Marine Flower
+#### 2E73CC:009
+Clone Factory
+#### 2E73CC:010
+{^80}Ballom
+#### 2E73CC:011
+{^80}Trox
+#### 2E73CC:012
+{^80}Gregoria
+#### 2E73CC:013
+{^80}Photocide
+#### 2E73CC:014
+{^80}Chains of Sacrifice
+#### 2E73CC:015
+{^80}Volcano Smog
+#### 2E73CC:016
+{^80}Mongrel Man
+#### 2E73CC:017
+{^80}Locomotiver
+#### 2E73CC:018
+{^80}Gigabolver
+#### 2E73CC:019
+{^80}Soul Gulp
+#### 2E73CC:020
+Gregorian Worm
+#### 2E73CC:021
+{^80}Shadow Moon
+#### 2E73CC:022
+Skeleton Thief
+#### 2E73CC:023
+{^80}Purple Piercer
+#### 2E73CC:024
+{^80}Darkpact
+#### 2E73CC:025
+Galklife Dragon
+#### 2E73CC:026
+{^80}Doboulgyser
+#### 2E73CC:027
+{^80}Chaotic Skyterror
+#### 2E73CC:028
+{^80}Magmarex
+#### 2E73CC:029
+{^80}Mega Detonator
+#### 2E73CC:030
+{^80}Missile Boy
+#### 2E73CC:031
+{^80}Malevolent Sword
+#### 2E73CC:032
+{^80}Pippie Kuppie
+#### 2E73CC:033
+Blasto
+#### 2E73CC:034
+{^80}Kamikaze
+#### 2E73CC:035
+{^80}Niofa
+#### 2E73CC:036
+Supporting Tulip
+#### 2E73CC:037
+{^80}Ancient Giant
+#### 2E73CC:038
+Mystic Inscription
+#### 2E73CC:039
+{^80}Benevolent Sword
+#### 2E73CC:040
+3-Eyed Dragonfly
+#### 2E73CC:041
+{^80}Dew Mushroom
+#### 2E73CC:042
+{^80}Cannon Shell
+#### 2E73CC:043
+{^80}Exploding Cactus
+#### 2E73CC:044
+Torcon
+#### 2E73CC:045
+{^80}Valborg
+#### 2E73CC:046
+{^80}Your shields
+#### 2E73CC:047
+{^80}Opponent's shields
+#### 2E73CC:048
+{^80}Opponent's hand
+#### 2E8448:000
+What kind of game is Duel Masters?
+The basics of the game.
+#### 2E8448:001
+The basic controls
+during a duel.
+#### 2E8448:002
+Untap and draw:
+the start-of-turn step.
+#### 2E8448:003
+About the charge step.
+#### 2E8448:004
+Creatures and spells:
+the main step.
+#### 2E8448:005
+About battles between
+creatures.
+#### 2E8448:006
+About Double Breaker.
+#### 2E8448:007
+About Blocker.
+#### 2E8448:008
+About Power Attacker.
+#### 2E8448:009
+About Shield Trigger.
+#### 2E8448:010
+About Slayer.
+#### 2E8448:011
+About evolution creatures.
+#### 2E8448:012
+Duel Masters is a card game for
+two players, each bringing<wait>
+a 40-card deck to battle.<wait>
+You summon monsters
+called creatures,<wait>
+attack your opponent,
+destroy all their shields,<wait>
+and the player who lands a
+direct attack on them wins!
+#### 2E8448:013
+Move the cursor with the +Pad
+and choose cards with A.<wait>
+To choose several cards, mark
+each one you want with A,<wait>
+then press START
+to confirm.<wait>
+To advance steps and turns,
+press START.<wait>
+Press L to see the details
+of the card under the cursor.<wait>
+Press R to see an explanation
+of what's happening now.<wait>
+Cards left in your deck and your
+graveyard are on the sub-screen.<wait>
+Press SELECT to show
+the sub-screen.
+#### 2E8448:014
+When this creature
+attacks your opponent's shields,<wait>
+it can break 2 shields
+at once.<wait>
+If your opponent has only 1 shield,
+only that last shield breaks,<wait>
+so you can't break shields and
+finish them in the same attack.
+#### 2E8448:015
+When an enemy creature attacks,
+tap a creature with Blocker<wait>
+to stop that attack.
+Then those creatures battle.<wait>
+Even with summoning sickness,
+a creature can block.
+#### 2E8448:016
+While attacking, this creature
+gets stronger by the given amount.<wait>
+After the attack, its power
+returns to normal.
+#### 2E8448:017
+If a broken shield is
+a Shield Trigger card,<wait>
+you can use it at once
+without paying its mana cost.<wait>
+Spells you normally can only use
+on your turn work on theirs,<wait>
+so you can aim for a big comeback!<wait>
+You can also put it into your
+hand instead of using it.
+#### 2E8448:018
+An opponent that battles this
+creature goes to the graveyard,<wait>
+even if it wins. An ability that
+always takes its foe down with it.
+#### 2E8448:019
+Put an evolution creature on top
+of a creature of the given race.<wait>
+Without a creature to use
+as its base, you can't summon it.<wait>
+Evolution creatures also don't
+get summoning sickness,<wait>
+so they can attack the turn
+they come into play.
+#### 2E8448:020
+At the start of your turn,
+untap all your cards.
+#### 2E8448:021
+In the draw step, draw
+1 card from your deck.
+#### 2E8448:022
+If your deck runs out, you lose
+right then, so be careful.<wait>
+These steps happen automatically,
+so you don't need to do anything.
+#### 2E8448:023
+In this step, you can put 1 card
+from your hand in your mana zone.
+#### 2E8448:024
+Cards in your mana zone pay
+the mana when you use cards.<wait>
+You can charge up to 1 card a turn.
+You don't have to if you don't want.
+#### 2E8448:025
+In this step, you can
+use cards from your hand.<wait>
+Cards are creatures or spells.
+Pay their mana to use them.<wait>
+Creatures go into the battle zone
+and fight as long as they stay.<wait>
+Spells go to the graveyard
+after their effect. One use only.<wait>
+As long as you have mana and cards,
+you can use as many as you like.
+#### 2E8448:026
+Choose 1 card you want
+to use from your hand.
+#### 2E8448:027
+Once you've chosen a card,
+pay its mana cost.
+#### 2E8448:028
+In this step, your creatures
+attack your opponent.<wait>
+Destroy all their shields and land
+a direct attack to win!
+#### 2E8448:029
+First, choose 1 creature
+to take part in the attack.
+#### 2E8448:030
+Next, choose the target
+of the attack.<wait>
+You can attack the opponent
+or their tapped creatures.
+#### 2E8448:031
+Destroyed shields go into
+their owner's hand.
+#### 2E8448:032
+As long as you have creatures that
+can attack, you can keep attacking.
+#### 2E8448:033
+When you're attacked, if you have
+a creature with Blocker,<wait>
+you can use that creature
+to block the attack.
+#### 2E8448:034
+In a battle between creatures,
+the one with more power wins.<wait>
+If their power is equal, both lose
+and go to the graveyard.<wait>
+Destroy all their shields and land
+a direct attack to win!
+#### 2E8448:035
+<CMD 0A>
+summoned Forest Hornet!
+#### 2E8448:036
+Once you've chosen a card,
+pay its mana cost.
+#### 2E8448:037
+Here's how to play
+Duel Masters.<wait>
+Press START to skip.<wait>
+At the start of your turn,
+untap all your cards.
+#### 2E8448:038
+Save failed.
+#### 2E8448:039
+Load failed.
+#### 2E8448:040
+Data saved.
+#### 2E8448:041
+Bolshack Go
+#### 2E8448:042
+Red Guided
+#### 2E8448:043
+ Mono Red
+#### 2E8448:044
+ Shobu SP
+#### 2E8448:045
+White Out
+#### 2E8448:046
+ Diamond
+#### 2E8448:047
+Beat Melon
+#### 2E8448:048
+Turbo Melon
+#### 2E8448:049
+Dark Clan
+#### 2E8448:050
+Amber Prison
+#### 2E8448:051
+Black Out
+#### 2E8448:052
+ The Abyss
+#### 2E8448:053
+Super Pretty
+#### 2E8448:054
+Hyper Pretty
+#### 2E8448:055
+Mega Pretty
+#### 2E8448:056
+Giga Pretty
+#### 2E8448:057
+Ion Surge
+#### 2E8448:058
+Spell Chaser
+#### 2E8448:059
+White Fire
+#### 2E8448:060
+ Psion G
+#### 2E8448:061
+Monkey Mountain
+#### 2E8448:062
+Gorilla Mountain
+#### 2E8448:063
+Baboon Mountain
+#### 2E8448:064
+Humbaba Mountain
+#### 2E8448:065
+Magma Drop
+#### 2E8448:066
+The Bouncer
+#### 2E8448:067
+Shaper Blue
+#### 2E8448:068
+Bounce Beat
+#### 2E8448:069
+Jamila Poison
+#### 2E8448:070
+Jamila Viper
+#### 2E8448:071
+Jamila Venom
+#### 2E8448:072
+Jamila Nox
+#### 2E8448:073
+  Black Dot
+#### 2E8448:074
+  Diamond
+#### 2E8448:075
+  Sparkle
+#### 2E8448:076
+  Gomoku
+#### 2E8448:077
+Aqua Borg
+#### 2E8448:078
+ Darkness
+#### 2E8448:079
+ Draw Beat
+#### 2E8448:080
+ The Deck
+#### 2E8448:081
+Save the current state?
+{@32}Yes{@80}No<CMD 17 03 02 09 02>
+#### 2E8448:082
+Slot <CMD 0B> already has a deck.
+Please choose an empty deck slot.
+#### 2E8448:083
+<CMD 0A> vs <CMD 0B>
+Duel start!
+#### 2E8448:084
+<CMD 0A> gets 1 point!
+#### 2E8448:085
+<CMD 0A> wins!
+#### 2E8448:086
+Duel again?
+{@32}Yes{@80}No<CMD 17 03 02 09 02>
+#### 2E8448:087
+Press A to return to DM Center.
+#### 2E8448:088
+Sending deck data...
+#### 2E8448:089
+Is this OK?
+{@32}Yes{@80}No<CMD 17 03 02 09 02>
+#### 2E8448:090
+Is this OK?
+{@32}Yes{@80}No<CMD 17 03 02 09 02>
+#### 2E8448:091
+Continuing will overwrite your save.
+{@32}Yes{@80}No<CMD 18 03 02 09 02>
+#### 2E8448:092
+How many <CMD 0A> will you give?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E8448:093
+How many <CMD 0A> will you give?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E8448:094
+How many <CMD 0A> will you give?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E8448:095
+How many <CMD 0A> will you give?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E8448:096
+How many <CMD 0A> will you give?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E8448:097
+Set 4, Challenge of Black Shadow,
+is now in the card shops!<wait>
+The fated clash of ゔ and _
+draws everyone in... It begins now!!
+#### 2E8448:098
+Returning to the DM Center.
+#### 2E8448:099
+Choose your opponent.
+L/R Buttons change their deck.
+#### 2E8448:100
+Tournament champion!
+Congratulations!<wait>
+<CMD 0A> got 3500 DP
+in prize money!
+#### 2E8448:101
+Tournament champion!
+Congratulations!<wait>
+<CMD 0A> got 4000 DP
+in prize money!
+#### 2E8448:102
+<CMD 0A> won a free duel
+and got 500 DP!
+#### 2E88E0:000
+Please connect a GBA link cable.
+Press B to cancel.
+#### 2E88E0:001
+Please connect a GBA link cable.
+B: Cancel   A: Start link
+#### 2E88E0:002
+<CMD 0A> was moved from
+the graveyard to the shields.
+#### 2E88E0:003
+Link error.
+Turn the power off and on again.

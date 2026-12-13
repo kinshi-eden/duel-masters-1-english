@@ -1,0 +1,15 @@
+#### 2DADB0:000 @2DAD3C term=FD
+Is <CMD 0A> OK?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2DADB0:001 @2DAD5A term=FF
+
+#### 2DADB0:002 @2DAD5B term=FF
+<CMD 09> and <CMD 0A>: battle start!
+#### 2DADB0:003 @2DAD6A term=FF
+<CMD 09> took <CMD 07> damage.
+#### 2DADB0:004 @2DAD7B term=FF
+Transfer done. Checking...
+#### 2DADB0:005 @2DAD91 term=FC
+Rules Guide
+#### 2DADB0:006 @2DAD9A term=FF
+　　  Getting ready to send...

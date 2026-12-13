@@ -1,0 +1,92 @@
+#### 2DC1C8:000 @2DBF7C term=FC
+King Aquakamui
+#### 2DC1C8:001 @2DBF88 term=FC
+Astral Reef
+#### 2DC1C8:002 @2DBF92 term=FC
+Smile Angler
+#### 2DC1C8:003 @2DBF9E term=FC
+Aquan
+#### 2DC1C8:004 @2DBFA3 term=FC
+Hydro Hurricane
+#### 2DC1C8:005 @2DBFAF term=FC
+Hunter Cluster
+#### 2DC1C8:006 @2DBFBA term=FC
+Keeper of the Sunlit Abyss
+#### 2DC1C8:007 @2DBFC4 term=FC
+Aqua Jolter
+#### 2DC1C8:008 @2DBFD0 term=FC
+Marine Flower
+#### 2DC1C8:009 @2DBFD9 term=FC
+Clone Factory
+#### 2DC1C8:010 @2DBFE5 term=FC
+Ballom<nl2>Master of Death
+#### 2DC1C8:011 @2DBFF1 term=FC
+Trox<nl2>General of Destruction
+#### 2DC1C8:012 @2DC001 term=FC
+Gregoria<nl2>Princess of War
+#### 2DC1C8:013 @2DC00E term=FC
+Photocide<nl2>Lord of the Wastes
+#### 2DC1C8:014 @2DC021 term=FC
+Chains of Sacrifice
+#### 2DC1C8:015 @2DC029 term=FC
+Volcano Smog<nl2>Deceptive Shade
+#### 2DC1C8:016 @2DC038 term=FC
+Mongrel Man
+#### 2DC1C8:017 @2DC03D term=FC
+Locomotiver
+#### 2DC1C8:018 @2DC044 term=FC
+Gigabolver
+#### 2DC1C8:019 @2DC04C term=FC
+Soul Gulp
+#### 2DC1C8:020 @2DC055 term=FC
+Gregorian Worm
+#### 2DC1C8:021 @2DC068 term=FC
+Shadow Moon<nl2>Cursed Shade
+#### 2DC1C8:022 @2DC079 term=FC
+Skeleton Thief<nl2>the Revealer
+#### 2DC1C8:023 @2DC08C term=FC
+Purple Piercer
+#### 2DC1C8:024 @2DC098 term=FC
+Darkpact
+#### 2DC1C8:025 @2DC0A2 term=FC
+Galklife Dragon
+#### 2DC1C8:026 @2DC0B0 term=FC
+Doboulgyser<nl2>Giant Rock Beast
+#### 2DC1C8:027 @2DC0C4 term=FC
+Chaotic Skyterror
+#### 2DC1C8:028 @2DC0D2 term=FC
+Magmarex
+#### 2DC1C8:029 @2DC0DC term=FC
+Mega Detonator
+#### 2DC1C8:030 @2DC0E6 term=FC
+Missile Boy
+#### 2DC1C8:031 @2DC0F8 term=FC
+Sword of Malevolent Death
+#### 2DC1C8:032 @2DC103 term=FC
+Pippie Kuppie
+#### 2DC1C8:033 @2DC10F term=FC
+Blasto<nl2>Explosive Soldier
+#### 2DC1C8:034 @2DC122 term=FC
+Kamikaze<nl2>Chainsaw Warrior
+#### 2DC1C8:035 @2DC12F term=FC
+Niofa<nl2>Horned Protector
+#### 2DC1C8:036 @2DC13B term=FC
+Supporting Tulip
+#### 2DC1C8:037 @2DC147 term=FC
+Ancient Giant
+#### 2DC1C8:038 @2DC160 term=FC
+Mystic Inscription
+#### 2DC1C8:039 @2DC16B term=FC
+Sword of Benevolent Life
+#### 2DC1C8:040 @2DC175 term=FC
+Three-Eyed Dragonfly
+#### 2DC1C8:041 @2DC187 term=FC
+Dew Mushroom
+#### 2DC1C8:042 @2DC18E term=FC
+Cannon Shell
+#### 2DC1C8:043 @2DC197 term=FC
+Exploding Cactus
+#### 2DC1C8:044 @2DC1A1 term=FC
+Torcon
+#### 2DC1C8:045 @2DC1B4 term=FC
+Syrius<nl2>Firmament Elemental

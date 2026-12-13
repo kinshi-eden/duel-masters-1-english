@@ -1,0 +1,232 @@
+#### 2E1EAC:000 @2E1114 term=FC
+・When you put this creature into
+　the battle zone, you may return
+　all Angel Commands and all
+　Demon Commands from your
+　graveyard to your hand.
+・Angel Commands and Demon
+　Commands in the battle zone
+　each get +2000 power.
+#### 2E1EAC:001 @2E11C5 term=FC
+・Evolution: Put on one of your
+　Cyber Virus creatures.
+・When you put this creature into
+　the battle zone, you may draw 3
+　cards.
+#### 2E1EAC:002 @2E1200 term=FC
+・Whenever this creature attacks,
+　you may choose a card in your
+　opponent's mana zone and return
+　it to his hand.
+#### 2E1EAC:003 @2E1245 term=FC
+・When you put this creature into
+　the battle zone, you may reveal
+　the top 5 cards of your deck.
+　Put all light and darkness cards
+　from among them into your hand,
+　and put the rest into your
+　graveyard.
+#### 2E1EAC:004 @2E12BD term=FC
+・For each darkness creature you
+　have in the battle zone, you may
+　choose one of your opponent's
+　creatures and return it to his
+　hand.
+・For each light creature you have
+　in the battle zone, you may
+　choose a card in your opponent's
+　mana zone and return it to his
+　hand.
+#### 2E1EAC:005 @2E1366 term=FC
+・Shield trigger
+・Blocker
+#### 2E1EAC:006 @2E1375 term=FC
+・Light and darkness creatures in
+　the battle zone each get +1000
+　power.
+#### 2E1EAC:007 @2E13C2 term=FC
+・Shield trigger
+#### 2E1EAC:008 @2E13C9 term=FC
+・Blocker
+・This creature can't attack.
+#### 2E1EAC:009 @2E13E5 term=FC
+・Return up to 2 cards from your
+　mana zone to your hand.
+#### 2E1EAC:010 @2E1413 term=FC
+・Evolution: Put on one of your
+　Demon Commands.
+・Double breaker
+・When you put this creature into
+　the battle zone, destroy all
+　creatures except darkness
+　creatures.
+#### 2E1EAC:011 @2E1474 term=FC
+・Double breaker
+・When you put this creature into
+　the battle zone, your opponent
+　discards a card at random from
+　his hand for each other darkness
+　creature you have in the battle
+　zone.
+#### 2E1EAC:012 @2E14D7 term=FC
+・Each Demon Command in the
+　battle zone gets +2000 power
+　and has "blocker".
+#### 2E1EAC:013 @2E152C term=FC
+・This creature can attack
+　untapped light creatures.
+・This creature can't attack
+　players.
+#### 2E1EAC:014 @2E1574 term=FC
+・Destroy up to 2 of your
+　opponent's creatures.
+・Destroy one of your creatures.
+#### 2E1EAC:015 @2E15E6 term=FC
+・Each light creature costs 2
+　more to summon and each light
+　spell costs 2 more to cast.
+#### 2E1EAC:016 @2E1630 term=FC
+・Whenever another creature is
+　destroyed, you may draw a card.
+#### 2E1EAC:017 @2E167D term=FC
+・Shield trigger
+・When you put this creature into
+　the battle zone, your opponent
+　discards a card at random from
+　his hand.
+#### 2E1EAC:018 @2E16C5 term=FC
+・Players can't use the "shield
+　trigger" abilities of light cards.
+#### 2E1EAC:019 @2E16F6 term=FC
+・Your opponent chooses and
+　discards a card from his hand for
+　each light creature he has in the
+　battle zone.
+#### 2E1EAC:020 @2E1742 term=FC
+・Shield trigger
+#### 2E1EAC:021 @2E1749 term=FC
+・Each other darkness creature in
+　the battle zone gets +2000
+　power.
+#### 2E1EAC:022 @2E1792 term=FC
+・When you put this creature into
+　the battle zone, you may return a
+　Living Dead from your graveyard
+　to your hand.
+#### 2E1EAC:023 @2E17DF term=FC
+・This creature can't be attacked
+　or blocked by light creatures.
+#### 2E1EAC:024 @2E1807 term=FC
+・Put any number of cards from
+　your mana zone into your
+　graveyard. Then draw that many
+　cards.
+#### 2E1EAC:025 @2E1851 term=FC
+・Double breaker
+・When you put this creature into
+　the battle zone, destroy all light
+　creatures that have power
+　4000 or less.
+#### 2E1EAC:026 @2E18A8 term=FC
+・Evolution: Put on one of your
+　Rock Beasts.
+・Double breaker
+・When you put this creature into
+　the battle zone, you may destroy
+　one of your opponent's creatures
+　that has power 3000 or less.
+#### 2E1EAC:027 @2E1913 term=FC
+・Each Demon Command in the
+　battle zone has "power attacker
+　+4000" and "double breaker."
+#### 2E1EAC:028 @2E1970 term=FC
+・Shield trigger
+・When you put this creature into
+　the battle zone, destroy all
+　creatures that have power
+　1000.
+#### 2E1EAC:029 @2E19C2 term=FC
+・Discard any number of cards
+　from your hand. Then choose the
+　same number of your creatures in
+　the battle zone. Each of those
+　creatures gets "double breaker"
+　until the end of the turn.
+#### 2E1EAC:030 @2E1A38 term=FC
+・Each light creature costs 1 more
+　to summon and each light spell
+　costs 1 more to cast.
+#### 2E1EAC:031 @2E1A83 term=FC
+・Until the end of the turn, each of
+　your creatures in the battle zone
+　gets "While attacking, this
+　creature gets +1000 power for
+　each darkness card in your mana
+　zone."
+#### 2E1EAC:032 @2E1ADE term=FC
+・Each Armored Dragon in the
+　battle zone gets +1000 power.
+#### 2E1EAC:033 @2E1B2A term=FC
+・While you have a darkness
+　creature in the battle zone, this
+　creature gets +2000 power.
+#### 2E1EAC:034 @2E1B64 term=FC
+・Shield trigger
+#### 2E1EAC:035 @2E1B6B term=FC
+・Evolution: Put on one of your
+　Horned Beasts.
+・Double breaker
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take a nature
+　creature from your deck, show
+　that creature to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
+#### 2E1EAC:036 @2E1BF7 term=FC
+・Each Angel Command in the
+　battle zone gets "power attacker
+　+4000."
+#### 2E1EAC:037 @2E1C49 term=FC
+・Double breaker
+・This creature can't be blocked by
+　darkness creatures.
+#### 2E1EAC:038 @2E1C71 term=FC
+・Add the top card of your deck to
+　your shields face down.
+#### 2E1EAC:039 @2E1CA5 term=FC
+・Each of your creatures in the
+　battle zone gets +1000 power
+　until the end of the turn for each
+　light creature you have in the
+　battle zone.
+#### 2E1EAC:040 @2E1CFB term=FC
+・Whenever this creature attacks,
+　you may destroy one of your
+　other creatures. If you do, this
+　creature gets +2000 power and
+　"double breaker" until the end of
+　the turn.
+#### 2E1EAC:041 @2E1D74 term=FC
+・Each darkness creature costs 1
+　more to summon and each
+　darkness spell costs 1 more to
+　cast.
+#### 2E1EAC:042 @2E1DBF term=FC
+・Shield trigger
+・This creature gets +1000 power
+　for each shield you have.
+#### 2E1EAC:043 @2E1E0E term=FC
+・While you have a light creature in
+　the battle zone, this creature
+　gets +2000 power.
+#### 2E1EAC:044 @2E1E48 term=FC
+・Shield trigger
+#### 2E1EAC:045 @2E1E4F term=FC
+・Evolution: Put on one of your
+　Humans.
+・Double breaker
+・While attacking, this creature
+　gets +1000 power for each
+　other fire creature in the battle
+　zone.

@@ -1,0 +1,636 @@
+# Duel Masters 1: battle prompts (bank 2E5F60). Wording follows the DM2 translation's battle prompts (144F7C);
+# civilization icons in the Japanese (ゔ Light, ♪ Water, _ Darkness, ‾ Fire, [1E][1F] Nature) are written as words,
+# as in the imported card texts. Entries 001, 006 and 038 come from zz_dm2_import.txt.
+#### 2E5F60:000
+Choose 1 card from your hand
+to charge as mana.
+#### 2E5F60:002
+Put <CMD 0A> into mana?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:003
+Choose 1 card from your hand
+that you want to use.
+#### 2E5F60:004
+Use <CMD 0A>?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:005
+<CMD 0A>
+summoned <CMD 0B>!
+#### 2E5F60:007
+Choose 1 creature in the battle zone
+to attack with.
+#### 2E5F60:008
+Attack with <CMD 0A>?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:009
+Choose the target
+for <CMD 0A>'s attack.
+#### 2E5F60:010
+Attack this shield?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:011
+Attack <CMD 0A>?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:012
+<CMD 0A> attacked a shield.
+Choose a creature to block with.
+#### 2E5F60:013
+<CMD 0A> attacked <CMD 0B>.
+Choose a creature to block with.
+#### 2E5F60:014
+Block with <CMD 0A>?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:015
+<CMD 0A> went from
+the shields to the hand.
+#### 2E5F60:016
+<CMD 0A> went from
+the shields to the hand.<wait>
+Use <CMD 0A>'s Shield Trigger?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:017
+<CMD 0A>
+Shield Trigger activated!
+#### 2E5F60:018
+End the mana charge step?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:019
+End the main step?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:020
+End your turn?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:021
+Concede this duel?
+{@}Yes{@}No<CMD 18 03 02 09 02>
+#### 2E5F60:022
+Rock-paper-scissors decides who goes first.
+{@}Rock{@}Scissors{@}Paper<CMD 06 02 02 07 02 0D 02>
+#### 2E5F60:023
+Do you want to go first or second?
+{@}First{@}Second<CMD 05 03 02 09 02>
+#### 2E5F60:024
+<CMD 0A> goes first.
+#### 2E5F60:025
+Attack on <CMD 0A>!
+<CMD 0B> wins!
+#### 2E5F60:026
+<CMD 0A>'s deck ran out.
+<CMD 0B> wins!
+#### 2E5F60:027
+Waiting for your opponent.
+#### 2E5F60:028
+Put <CMD 0A> into mana.
+B Button: cancel<F7>Choose the mana to pay the cost.
+A: choose  START: confirm
+#### 2E5F60:029
+Choose the mana to pay the cost.
+A: choose  START: confirm
+#### 2E5F60:030
+Is this mana OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:031
+Choose the <CMD 0A>
+to evolve from.
+#### 2E5F60:032
+You won't block. Is that OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:033
+Untap <CMD 0A>?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:034
+Untap all of your creatures?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:035
+Use <CMD 0A>'s ability?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:036
+<CMD 0A> went from
+the graveyard to the hand.
+#### 2E5F60:037
+<CMD 0A> went from
+the graveyard to the mana zone.
+#### 2E5F60:039
+Discard 1 card from your hand to return
+Gigastand from the graveyard to your hand.
+#### 2E5F60:040
+Discarded <CMD 0A> and returned
+Gigastand to your hand.
+#### 2E5F60:041
+Each player chooses 2 cards in their
+own mana zone and puts them in the graveyard.
+#### 2E5F60:042
+Each player chooses 1 card in their
+own mana zone and puts it in the graveyard.
+#### 2E5F60:043
+Return <CMD 0A> to your hand?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:044
+Jack Viper's ability returned
+<CMD 0A> from the graveyard to the hand.
+#### 2E5F60:045
+Return 1 creature from your
+mana zone to your hand.
+#### 2E5F60:046
+Returned <CMD 0A> from
+the mana zone to the hand.
+#### 2E5F60:047
+Draw a card?  Deck: <CMD 07>
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:048
+Choose how many cards Mongrel Man draws.
+Cards left in deck: <CMD 07>
+#### 2E5F60:049
+Is <CMD 07> OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:050
+Gigamantis's ability put <CMD 0A>
+from the graveyard into the mana zone.
+#### 2E5F60:051
+There are creatures
+that must attack.
+#### 2E5F60:052
+Choose up to 2 of your
+creatures in the battle zone.
+#### 2E5F60:053
+Choose up to 2 of your opponent's
+creatures in the battle zone.
+#### 2E5F60:054
+Choose 1 of your
+creatures in the battle zone.
+#### 2E5F60:055
+Choose 1 of your opponent's creatures
+in the battle zone and tap it.
+#### 2E5F60:056
+Choose up to 2 creatures
+in the battle zone.
+#### 2E5F60:057
+Choose 1 card from your deck
+and put it into your hand.
+#### 2E5F60:058
+Put 1 card from your deck
+into your hand.
+#### 2E5F60:059
+Draw up to 3 cards.
+#### 2E5F60:060
+Choose how many cards to draw.
+Cards left in deck: <CMD 07>
+#### 2E5F60:061
+Drew <CMD 07> card(s).
+#### 2E5F60:062
+Choose 1 creature
+in the battle zone.
+#### 2E5F60:063
+Choose 1 of your opponent's
+creatures in the battle zone.
+#### 2E5F60:064
+Choose 1 creature
+in your graveyard.
+#### 2E5F60:065
+You can check the cards.
+#### 2E5F60:066
+Finish checking?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:067
+Returned <CMD 0A> from
+the graveyard to the hand.
+#### 2E5F60:068
+Choose 1 of your opponent's untapped
+creatures in the battle zone.
+#### 2E5F60:069
+Choose 1 card face down
+from your opponent's hand.
+#### 2E5F60:070
+<CMD 0A> went from
+the hand to the graveyard.
+#### 2E5F60:071
+Choose 1 of your
+creatures in the battle zone.
+#### 2E5F60:072
+Choose 1 of your opponent's
+creatures in the battle zone.
+#### 2E5F60:073
+Choose 1 of your opponent's
+creatures with power 4000 or less.
+#### 2E5F60:074
+Choose 1 of your opponent's creatures
+with power 2000 or less; destroy it.
+#### 2E5F60:075
+Choose 1 of your
+creatures in the battle zone.
+#### 2E5F60:076
+Choose 1 of your opponent's
+creatures in the battle zone.
+#### 2E5F60:077
+Choose 1 of your
+creatures in the battle zone.
+#### 2E5F60:078
+Put <CMD 0A> from the
+battle zone into the mana zone.
+#### 2E5F60:079
+Put the top 2 cards of your deck
+into your mana zone.
+#### 2E5F60:080
+Choose 1 creature from your deck
+and put it into your hand.
+#### 2E5F60:081
+Put <CMD 0A> from
+the deck into the hand.
+#### 2E5F60:082
+Search your deck for 1 spell
+and put it into your hand.
+#### 2E5F60:083
+No card was put into the hand.
+#### 2E5F60:084
+Choose and look at up to 3
+of your opponent's shields.
+#### 2E5F60:085
+Discarded the whole hand.
+#### 2E5F60:086
+Choose 1 of your opponent's creatures
+that has Blocker; destroy it.
+#### 2E5F60:087
+Destroyed all creatures in the
+battle zone with power 2000 or less.
+#### 2E5F60:088
+Choose 1 card in your opponent's mana
+zone and put it into the graveyard.
+#### 2E5F60:089
+Choose 1 card from your deck
+and put it into your mana zone.
+#### 2E5F60:090
+Put <CMD 0A> from
+the deck into the mana zone.
+#### 2E5F60:091
+Choose 1 spell in your mana zone
+and put it into your hand.
+#### 2E5F60:092
+Returned <CMD 0A> from
+the mana zone to the hand.
+#### 2E5F60:093
+Choose 1 card in your mana zone
+and put it into your hand.
+#### 2E5F60:094
+Choose 1 card from your hand
+and put it into your shield zone.
+#### 2E5F60:095
+Put a card from the hand
+into the shield zone.
+#### 2E5F60:096
+Reveal the top 4 cards of your deck;
+put all Water cards into your hand.
+#### 2E5F60:097
+Put the Water cards into the hand.
+#### 2E5F60:098
+Waiting for your opponent.
+#### 2E5F60:099
+Choose any number of cards
+from your shields.
+#### 2E5F60:100
+Is <CMD 07> OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:101
+Put <CMD 07> card(s) from
+the shields into the hand.
+#### 2E5F60:102
+Choose 1 of your Darkness creatures
+in the battle zone to destroy.
+#### 2E5F60:103
+Choose 1 creature in your mana zone
+to return to your hand.
+#### 2E5F60:104
+Put <CMD 0A> from the
+battle zone into the graveyard.
+#### 2E5F60:105
+Returned <CMD 0A> from
+the mana zone to the hand.
+#### 2E5F60:106
+Choose 1 of your shields
+and put it into the graveyard.
+#### 2E5F60:107
+Put 1 shield into the graveyard.
+#### 2E5F60:108
+Destroyed all of your opponent's
+creatures with power 3000 or less.
+#### 2E5F60:109
+Choose 1 creature with power 6000
+or less in the battle zone; destroy it.
+#### 2E5F60:110
+Put <CMD 07> card(s) from
+the shields into the mana zone.
+#### 2E5F60:111
+Choose 1 card in your mana zone
+and put it into your shield zone.
+#### 2E5F60:112
+Put <CMD 0A> from the
+mana zone into the shields.
+#### 2E5F60:113
+Choose 1 creature of cost 6 or more in
+your mana zone; put it into your hand.
+#### 2E5F60:114
+Choose up to <CMD 07> of your opponent's
+creatures in the battle zone.
+#### 2E5F60:115
+Choose up to <CMD 07> cards in
+your opponent's mana zone.
+#### 2E5F60:116
+Returned <CMD 07> opposing creature(s) and
+<CMD 08> mana card(s) to their owner's hand.
+#### 2E5F60:117
+Choose up to 2 cards
+in your mana zone.
+#### 2E5F60:118
+Choose up to 2 of your opponent's
+creatures in the battle zone.
+#### 2E5F60:119
+Choose 1 of your
+creatures in the battle zone.
+#### 2E5F60:120
+Your opponent discards
+their whole hand.
+#### 2E5F60:121
+Your opponent chooses and
+discards <CMD 07> card(s).
+#### 2E5F60:122
+Choose <CMD 07> card(s) from
+your hand to discard.
+#### 2E5F60:123
+Choose any number of cards
+in your mana zone.
+#### 2E5F60:124
+Put <CMD 07> mana card(s) in the
+graveyard and drew <CMD 07> card(s).
+#### 2E5F60:125
+Choose any number of cards
+from your hand to discard.
+#### 2E5F60:126
+Choose one of your creatures
+to give Double Breaker.
+#### 2E5F60:127
+Added the top card of the deck
+to the shields.
+#### 2E5F60:128
+A card was put into the graveyard.
+#### 2E5F60:129
+A card was put on top of the deck.
+#### 2E5F60:130
+Choose a card.
+#### 2E5F60:131
+Choose a creature.
+#### 2E5F60:132
+Choose a spell.
+#### 2E5F60:133
+Choose a Light spell.
+#### 2E5F60:134
+Choose a Water card.
+#### 2E5F60:135
+Choose a Darkness creature.
+#### 2E5F60:136
+Choose a Nature card.
+#### 2E5F60:137
+Choose a Nature creature.
+#### 2E5F60:138
+Choose a Living Dead.
+#### 2E5F60:139
+Search your deck for 1 spell
+and put it into your hand.
+#### 2E5F60:140
+Choose 1 of your opponent's creatures
+in the battle zone and tap it.
+#### 2E5F60:141
+Choose up to 2 creatures in the battle
+zone; return them to their owners' hands.
+#### 2E5F60:142
+Draw <CMD 07> card(s).
+Cards left in deck: <CMD 08>
+#### 2E5F60:143
+Return all creatures with power 2000
+or less to their owners' hands.
+#### 2E5F60:144
+Choose 1 creature in the battle zone;
+return it to its owner's hand.
+#### 2E5F60:145
+Destroy all creatures with
+power 3000 or less.
+#### 2E5F60:146
+Choose up to 2 creatures in your
+graveyard; return them to your hand.
+#### 2E5F60:147
+Returned creature(s) from
+the graveyard to the hand.
+#### 2E5F60:148
+Destroy <CMD 07> of your other
+creatures, or <CMD 0A>.
+#### 2E5F60:149
+Destroy <CMD 0A>?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:150
+Your opponent chooses 1 of their own
+creatures in the battle zone to destroy.
+#### 2E5F60:151
+Choose 1 of your creatures
+in the battle zone to destroy.
+#### 2E5F60:152
+Choose 1 card face down from your
+opponent's hand; discard it.
+#### 2E5F60:153
+Destroy all creatures
+that have Blocker.
+#### 2E5F60:154
+Choose <CMD 07> card(s) in your mana
+zone and put them into the graveyard.
+#### 2E5F60:155
+Each player chooses 1 of their
+own creatures to destroy.
+#### 2E5F60:156
+Choose 1 of your opponent's creatures
+with power 2000 or less; destroy it.
+#### 2E5F60:157
+Choose 1 creature in your graveyard
+and put it into your mana zone.
+#### 2E5F60:158
+Put <CMD 0A> from the
+graveyard into the mana zone.
+#### 2E5F60:159
+Your opponent chooses 1 of their own
+creatures and puts it into the mana zone.
+#### 2E5F60:160
+Choose 1 of your creatures in the
+battle zone; put it into your mana zone.
+#### 2E5F60:161
+Choose 1 card from your hand
+and put it into your mana zone.
+#### 2E5F60:162
+Put the top card of your deck
+into your mana zone.
+#### 2E5F60:163
+Choose 1 spell in your graveyard
+and put it into your hand.
+#### 2E5F60:164
+Tap all of your opponent's
+creatures that have Blocker.
+#### 2E5F60:165
+Return all creatures that have
+Blocker to their owners' hands.
+#### 2E5F60:166
+Choose 1 of your opponent's creatures
+and put it on top of its owner's deck.
+#### 2E5F60:167
+Choose 1 of your creatures with
+power 3000 or less; destroy it.
+#### 2E5F60:168
+Choose 1 of your opponent's creatures
+in the battle zone; destroy it.
+#### 2E5F60:169
+Put the top 2 cards of your deck
+into your mana zone.
+#### 2E5F60:170
+Choose up to 2 cards in your opponent's
+mana zone; put them into the graveyard.
+#### 2E5F60:171
+Search your deck for 1 creature
+and put it into your hand.
+#### 2E5F60:172
+Choose 1 spell in your mana zone
+and put it into your hand.
+#### 2E5F60:173
+Each player chooses <CMD 07> card(s) in their
+own mana zone and returns them to hand.
+#### 2E5F60:174
+Add 1 card from your hand to your shields,
+then put 1 shield into your hand.
+#### 2E5F60:175
+Choose 1 card from your hand
+and add it to your shields.
+#### 2E5F60:176
+Choose 1 of your shields
+and put it into your hand.
+#### 2E5F60:177
+Destroy the top creature of 1 of your
+opponent's evolution creatures.
+#### 2E5F60:178
+Choose up to <CMD 07> of your opponent's
+creatures in the battle zone; tap them.
+#### 2E5F60:179
+Put all Angel Commands and Demon Commands
+from your graveyard into your hand.
+#### 2E5F60:180
+Returned Angel Commands and Demon
+Commands from the graveyard to the hand.
+#### 2E5F60:181
+Reveal the top 5 cards of your deck; put all
+Light and Darkness cards into your hand.
+#### 2E5F60:182
+Put the Light and Darkness
+cards into the hand.
+#### 2E5F60:183
+Destroy all creatures
+except Darkness creatures.
+#### 2E5F60:184
+Choose <CMD 07> card(s) from your
+opponent's hand; discard them.
+#### 2E5F60:185
+Choose 1 Living Dead in your
+graveyard; return it to your hand.
+#### 2E5F60:186
+Destroy all Light creatures
+with power 4000 or less.
+#### 2E5F60:187
+Choose 1 of your opponent's creatures
+with power 3000 or less; destroy it.
+#### 2E5F60:188
+Destroy all creatures
+with power 1000.
+#### 2E5F60:189
+Search your deck for 1 Nature
+creature and put it into your hand.
+#### 2E5F60:190
+No card was chosen.
+#### 2E5F60:191
+<CMD 0A> conceded.
+<CMD 0B> wins!
+#### 2E5F60:192
+Look at 1 of your opponent's shields.
+#### 2E5F60:193
+Choose 1 Fire or Nature creature in the
+battle zone; return it to its owner's hand.
+#### 2E5F60:194
+Choose 1 of your shields
+and put it into the graveyard.
+#### 2E5F60:195
+Put <CMD 0A> from the
+shields into the graveyard.
+#### 2E5F60:196
+Choose 1 creature in your graveyard
+and return it to your hand.
+#### 2E5F60:197
+Put the top card of your deck
+into your mana zone.
+#### 2E5F60:198
+Search your graveyard for 1 Light
+spell and put it into your hand.
+#### 2E5F60:199
+Draw up to <CMD 07> card(s).
+Cards left in deck: <CMD 08>
+#### 2E5F60:200
+Choose 1 creature with power 2000 or
+less; return it to its owner's hand.
+#### 2E5F60:201
+Search your deck for 1 Water card
+and put it into your hand.
+#### 2E5F60:202
+Choose 1 Darkness creature in your
+graveyard; return it to your hand.
+#### 2E5F60:203
+Put 1 card from your mana zone into
+the graveyard to power up Flametropus.
+#### 2E5F60:204
+Flametropus gained Double Breaker
+and Power Attacker +3000.
+#### 2E5F60:205
+Each player chooses 1 non-Fire card in their
+own mana zone and puts it in the graveyard.
+#### 2E5F60:206
+Return all creatures in your
+mana zone to your hand.
+#### 2E5F60:207
+Choose 1 Nature card in your graveyard
+and put it into your mana zone.
+#### 2E5F60:208
+Put <CMD 0A> from the
+graveyard into the mana zone.
+#### 2E5F60:209
+Choose 1 card in your opponent's mana
+zone; return it to its owner's hand.
+#### 2E5F60:210
+Destroy 1 of your creatures
+to power up 3-Eyed Dragonfly.
+#### 2E5F60:211
+3-Eyed Dragonfly gained power +2000
+and Double Breaker.
+#### 2E5F60:212
+No card was drawn.
+#### 2E5F60:213
+Choose how many cards Mist Rias draws.
+Cards left in deck: <CMD 07>
+#### 2E5F60:214
+Check the cards in the graveyard.
+#### 2E5F60:215
+Check the evolution creature.
+#### 2E5F60:216
+Check the cards that were turned face up.
+#### 2E5F60:217
+Decide the order in which the
+creatures go to the graveyard.
+#### 2E5F60:218
+Decide the order in which the
+creatures go on top of the deck.
+#### 2E5F60:219
+Attack your opponent?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:220
+Nothing is selected. Is that OK?
+{@}Yes{@}No<CMD 17 03 02 09 02>
+#### 2E5F60:221
+<CMD 0A> attacked the player.
+Choose a creature to block with.

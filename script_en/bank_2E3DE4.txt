@@ -1,0 +1,710 @@
+#### 2E3DE4:000 @2E1F64 term=FC
+<CMD 0A>'s house.
+Tune your decks or save here.
+#### 2E3DE4:001 @2E1F83 term=FC
+A tournament is being held!
+Win 5 rounds and take the title!
+#### 2E3DE4:002 @2E1FAC term=FC
+Booster packs on sale!
+You can also pick opponents to duel.
+#### 2E3DE4:003 @2E1FD7 term=FC
+Link battles, link trades
+and option settings.
+#### 2E3DE4:004 @2E1FF8 term=FC
+Tune your decks.
+#### 2E3DE4:005 @2E200A term=FC
+Check your duel record
+so far.
+#### 2E3DE4:006 @2E2026 term=FC
+Overwrite your save
+with the current data.
+#### 2E3DE4:007 @2E203E term=FC
+Back to the main menu.
+#### 2E3DE4:008 @2E204D term=FC
+Overwrite your data. Is that OK?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:009 @2E2078 term=FC
+Want to enter the tournament?
+The entry fee is 300 DP.
+#### 2E3DE4:010 @2E209A term=FC
+Back to the main menu.
+#### 2E3DE4:011 @2E20A9 term=FC
+Taking on the tournament?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:012 @2E20D0 term=F8
+Sorry, you don't have enough DP.
+Go earn some DP in free duels!
+#### 2E3DE4:013 @2E20F8 term=FC
+Welcome! Want to buy
+booster packs with DP?
+#### 2E3DE4:014 @2E2115 term=FC
+Duel anyone you like in
+the shop's duel space!
+#### 2E3DE4:015 @2E213A term=FC
+Back to the main menu.
+#### 2E3DE4:016 @2E2148 term=FC
+Use a GBA link cable
+to duel with friends!
+#### 2E3DE4:017 @2E2172 term=FC
+Use a GBA link cable
+to trade cards!
+#### 2E3DE4:018 @2E219D term=FC
+Check how to play
+or change the options.
+#### 2E3DE4:019 @2E21BE term=FC
+Back to the main menu.
+#### 2E3DE4:020 @2E21CD term=FC
+Choose what L Button shows first.
+Now: <CMD 0C> first
+#### 2E3DE4:021 @2E21F8 term=FC
+See the basic rules of
+how to play Duel Masters.
+#### 2E3DE4:022 @2E2217 term=FC
+Read deck-building hints.
+#### 2E3DE4:023 @2E222A term=FC
+Choose the computer's speed.
+　　　　Fast　　　 Normal　　 Slow
+#### 2E3DE4:024 @2E2256 term=FC
+A deck has exactly 40 cards.
+No more, no less!<wait>
+You can put up to 4 copies
+of the same card in one deck.<wait>
+Try to keep your deck to
+3 civilizations or fewer.<wait>
+With too many civilizations,
+you might not get to use<wait>
+the cards you need
+when you need them!<wait>
+Creatures are the stars of a duel!
+Don't put in too many spells.<wait>
+Spells are powerful, but without
+creatures you can't win a duel!<wait>
+Mix cheap and expensive cards
+in a good balance.<wait>
+With only cheap cards, you'll
+run out of steam late in a duel!<wait>
+With only expensive cards, you'll
+be overrun before you can move!<wait>
+Once you beat a rival, you can
+see their deck when tuning yours.<wait>
+Study the decks your rivals
+use and learn from them!
+#### 2E3DE4:025 @2E2426 term=FC
+Duel Masters
+#### 2E3DE4:026 @2E2433 term=FC
+Duel Masters Set 1.
+Full of the basic cards!
+#### 2E3DE4:027 @2E2468 term=FC
+Master of Evolution
+#### 2E3DE4:028 @2E247B term=FC
+Evolution creatures arrive!
+Duels get faster than ever!
+#### 2E3DE4:029 @2E24A3 term=FC
+Master of Destruction
+#### 2E3DE4:030 @2E24B6 term=FC
+Mono-color decks power up!
+Turn the tables with shield tricks!
+#### 2E3DE4:031 @2E24E3 term=FC
+Challenge of Black Shadow
+#### 2E3DE4:032 @2E24F9 term=FC
+Light vs. Darkness, a fierce battle!
+Shield Trigger creatures arrive!
+#### 2E3DE4:033 @2E251F term=FC
+Buy this pack?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:034 @2E2542 term=F8
+Sorry, looks like you don't have
+enough DP. Win duels to earn DP!
+#### 2E3DE4:035 @2E256C term=FC
+Choose your opponent.
+A: confirm  B: back to the shop
+#### 2E3DE4:036 @2E259E term=FC
+　Shobu
+#### 2E3DE4:037 @2E25A7 term=FC
+　Hakuoh
+#### 2E3DE4:038 @2E25B0 term=FC
+　Kokujo
+#### 2E3DE4:039 @2E25B9 term=FC
+　Mimi
+#### 2E3DE4:040 @2E25C2 term=FC
+　Saionji
+#### 2E3DE4:041 @2E25CB term=FC
+Saruyama
+#### 2E3DE4:042 @2E25D4 term=FC
+　Toru
+#### 2E3DE4:043 @2E25DD term=FC
+　Jamira
+#### 2E3DE4:044 @2E25E6 term=FC
+　Rekuta
+#### 2E3DE4:045 @2E25EF term=FC
+　Knight
+#### 2E3DE4:046 @2E25F8 term=FC
+Heh heh, let's have a hot duel!
+#### 2E3DE4:047 @2E260C term=FC
+Not bad at all!
+But I won't go down easy either!
+#### 2E3DE4:048 @2E262F term=FC
+Alright! I'm on a roll!
+Just one more point!
+#### 2E3DE4:049 @2E2646 term=FC
+Whoa! You're really strong!
+I'll win next time. Duel me again!
+#### 2E3DE4:050 @2E266D term=FC
+Heh heh, I win after all!
+That was fun! Let's duel again!
+#### 2E3DE4:051 @2E2695 term=FC
+Will you manage to entertain
+me at least a little?
+#### 2E3DE4:052 @2E26B1 term=FC
+Not bad...
+Perhaps I can expect something.
+#### 2E3DE4:053 @2E26CE term=FC
+Try not to disappoint me too much.
+#### 2E3DE4:054 @2E26E3 term=FC
+Not bad... Next time, I'll show
+a little more of my true skill.
+#### 2E3DE4:055 @2E270B term=FC
+To me, you were nothing more
+than a stepping stone...
+#### 2E3DE4:056 @2E272B term=FC
+I'll show you hell!!
+#### 2E3DE4:057 @2E273B term=FC
+You... You've made me angry.
+Better brace yourself...
+#### 2E3DE4:058 @2E275A term=FC
+Hyahahahaha!
+I'll crush you just like this!
+#### 2E3DE4:059 @2E2774 term=FC
+Ngh! I let my guard down...
+#### 2E3DE4:060 @2E2781 term=FC
+Well, for small fry like you,
+you did pretty well.
+#### 2E3DE4:061 @2E279E term=FC
+Mimi won't lose! My Pretty deck
+will beat you to a pulp♡
+#### 2E3DE4:062 @2E27C4 term=FC
+Hey, kid...
+You'd better be ready for this...
+#### 2E3DE4:063 @2E27E1 term=FC
+Just one more point!
+Fight, Mimi!
+#### 2E3DE4:064 @2E27F8 term=FC
+Nooo, Mimi lost!
+Not bad, <CMD 0A>♡
+#### 2E3DE4:065 @2E2815 term=FC
+Yaaay, Mimi won!
+You were pretty strong too!
+#### 2E3DE4:066 @2E2836 term=FC
+Nobody can beat my deck!
+#### 2E3DE4:067 @2E2851 term=FC
+Damn! That was just luck!
+#### 2E3DE4:068 @2E2862 term=FC
+Hahaha! Too easy, too easy!
+One more point and I win!
+#### 2E3DE4:069 @2E288C term=FC
+Ngh! No good...
+I need a stronger deck to win!
+#### 2E3DE4:070 @2E28AD term=FC
+Heh heh... I won! I won!
+This deck really is strong!
+#### 2E3DE4:071 @2E28D2 term=FC
+I'll show you I'm no monkey!
+Kikki-kiiiih!
+#### 2E3DE4:072 @2E28F4 term=FC
+Mukkiiih!
+It's not over yet!
+#### 2E3DE4:073 @2E290F term=FC
+Kikikiki!
+One more point and I win!
+#### 2E3DE4:074 @2E2930 term=FC
+Mukikikikiii!
+You're strong!
+#### 2E3DE4:075 @2E2942 term=FC
+Ukikii!
+See how strong my Nature deck is!
+#### 2E3DE4:076 @2E295E term=FC
+Hmph. Let's see what
+you're made of...
+#### 2E3DE4:077 @2E2978 term=FC
+Hmph. You don't really think
+you can win like this, do you?
+#### 2E3DE4:078 @2E2997 term=FC
+What's wrong? Come at me for real!
+#### 2E3DE4:079 @2E29A9 term=FC
+Ngh... I can't believe I lost!
+#### 2E3DE4:080 @2E29C1 term=FC
+Well, that's about what I expected.
+#### 2E3DE4:081 @2E29CF term=FC
+Nyoro! You can never beat me!
+I'll prove it to you right now!
+#### 2E3DE4:082 @2E29F8 term=FC
+Hmph, enjoy it while you can.
+#### 2E3DE4:083 @2E2A0B term=FC
+Heh heh, give up while you can.
+You've got no chance left!
+#### 2E3DE4:084 @2E2A34 term=FC
+You won today, but next time
+I'll beat you for sure!
+#### 2E3DE4:085 @2E2A58 term=FC
+See? Just like I said!
+You can't beat me! Nyoro~
+#### 2E3DE4:086 @2E2A79 term=FC
+I'm not so confident, but I'll try!
+Please go easy on me!
+#### 2E3DE4:087 @2E2A9E term=FC
+Whoa, you really are strong...
+I can't let you push me over!
+#### 2E3DE4:088 @2E2AC6 term=FC
+Phew, that was close!
+I managed to get a point!
+#### 2E3DE4:089 @2E2AE1 term=FC
+Aww, I couldn't win after all...
+#### 2E3DE4:090 @2E2AF3 term=FC
+Huh? I won!?
+Yaaay, I did it!
+#### 2E3DE4:091 @2E2B0D term=FC
+Let me see just how strong
+the tournament champion is!
+#### 2E3DE4:092 @2E2B33 term=FC
+Not bad at all!
+#### 2E3DE4:093 @2E2B3D term=FC
+What's wrong?
+Is that all a champion's got?
+#### 2E3DE4:094 @2E2B59 term=FC
+To defeat me...
+That's a champion for you.
+#### 2E3DE4:095 @2E2B73 term=FC
+...I'm disappointed. Your
+tournament win was just a fluke.
+#### 2E3DE4:096 @2E2B97 term=FC
+You won the free duel!
+<CMD 0A> got 200 DP!
+#### 2E3DE4:097 @2E2BB7 term=FC
+You won the free duel!
+<CMD 0A> got 100 DP!
+#### 2E3DE4:098 @2E2BD7 term=FC
+Round 1: Start!
+#### 2E3DE4:099 @2E2BE6 term=FC
+On to Round 2!
+#### 2E3DE4:100 @2E2BF7 term=FC
+On to Round 3!
+#### 2E3DE4:101 @2E2C08 term=FC
+Tournament semifinal!
+#### 2E3DE4:102 @2E2C19 term=FC
+Tournament final!
+#### 2E3DE4:103 @2E2C29 term=FC
+Knocked out in round 1.
+Too bad. Try harder next time!<wait>
+<CMD 0A> got 250 DP
+in prize money!
+#### 2E3DE4:104 @2E2C66 term=FC
+Knocked out in round 2.
+Too bad. Try harder next time!<wait>
+<CMD 0A> got 500 DP
+in prize money!
+#### 2E3DE4:105 @2E2CA3 term=FC
+Knocked out in round 3.
+Too bad. Try harder next time!<wait>
+<CMD 0A> got 750 DP
+in prize money!
+#### 2E3DE4:106 @2E2CE0 term=FC
+Knocked out in the semifinal.
+So close! Almost there!<wait>
+<CMD 0A> got 1000 DP
+in prize money!
+#### 2E3DE4:107 @2E2D18 term=FC
+Knocked out in the final.
+Just one step from champion!<wait>
+<CMD 0A> got 1250 DP
+in prize money!
+#### 2E3DE4:108 @2E2D53 term=FC
+Tournament champion!
+Congratulations!<wait>
+<CMD 0A> got 3000 DP
+in prize money!
+#### 2E3DE4:109 @2E2D8B term=F8
+You won the tournament!
+You're the champion!!<wait>
+Set 2, Master of Evolution,
+is now in the card shops!<wait>
+Vicious evolution creatures
+will speed up your duels!!
+#### 2E3DE4:110 @2E2DFC term=F8
+You won the tournament!
+You're the champion!!<wait>
+Set 3, Master of Destruction,
+is now in the card shops!<wait>
+Control the shield zone
+and seize victory!!
+#### 2E3DE4:111 @2E2E68 term=F8
+You won the tournament!
+You're the champion!!<wait>
+You got Valborg as a prize
+for winning the tournament!
+#### 2E3DE4:112 @2E2EA6 term=F8
+You won the tournament!
+You're the champion!!<wait>
+A new duelist, Rekuta, appears!
+Duel him in the shop's free duels!
+#### 2E3DE4:113 @2E2EFD term=F8
+You won the tournament!
+You're the champion!!<wait>
+A new duelist, Knight, appears!
+Duel him in the shop's free duels!
+#### 2E3DE4:114 @2E2F54 term=F8
+You won the tournament!
+You're the champion!!<wait>
+Polish your deck, then duel
+your friends in link play!!
+#### 2E3DE4:115 @2E2F9C term=FC
+Is this OK?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:116 @2E2FBB term=F8
+<CMD 0A> also got
+2 booster packs!
+#### 2E3DE4:117 @2E2FD8 term=FC
+Nature & Fire Super Rush deck
+Attack fast and hard!
+#### 2E3DE4:118 @2E2FFD term=FC
+Fire & Darkness: wrecking deck!
+I'll wipe out every enemy creature!
+#### 2E3DE4:119 @2E3024 term=FC
+Water & Darkness: hand control!
+You won't get your way with me!
+#### 2E3DE4:120 @2E3050 term=FC
+Light & Water: super-defense deck!
+I'll control the field and grind!
+#### 2E3DE4:121 @2E307C term=FC
+Nature & Light Big Creature deck
+Finish 'em with one big blast!
+#### 2E3DE4:122 @2E30A8 term=FC
+How many <CMD 0A> in your deck?
+　　0　　1　　  2　　3　　 4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:123 @2E30DA term=FC
+Finish tuning your deck?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:124 @2E3101 term=FC
+Your deck must have 40 cards.<wait>
+Restore the deck and go back?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:125 @2E3144 term=FC
+　　Victory
+#### 2E3DE4:126 @2E314D term=FC
+How many <CMD 0A> will you give?
+　　0　　1　　  2　　3　　 4
+#### 2E3DE4:127 @2E316E term=FC
+Is this card OK?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:128 @2E3191 term=FC
+Cancel the trade?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:129 @2E31B8 term=FC
+Waiting for the other player...
+#### 2E3DE4:130 @2E31CA term=FC
+The trade was canceled.
+Press A to return to DM Center.
+#### 2E3DE4:131 @2E31F5 term=FC
+Is this trade OK?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:132 @2E3219 term=FC
+The trade was canceled.
+Press A to return to card select.
+#### 2E3DE4:133 @2E3246 term=FC
+Trading...
+#### 2E3DE4:134 @2E324F term=FC
+Trade complete!
+Data saved.<wait>
+Trade again?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:135 @2E3290 term=FC
+<CMD 0B>
+#### 2E3DE4:136 @2E3293 term=FC
+Choose your opponent.
+#### 2E3DE4:137 @2E32B4 term=FC
+So you're <CMD 0A>!
+I'm looking forward to your duel!
+#### 2E3DE4:138 @2E32D5 term=FC
+Hahaha! A wonderful attack!
+I haven't been this excited in ages!
+#### 2E3DE4:139 @2E32F7 term=FC
+What's wrong, what's wrong?
+Surely that's not all you've got?
+#### 2E3DE4:140 @2E331B term=FC
+Wonderful! That was a great duel!
+My Shobu had better watch out!
+#### 2E3DE4:141 @2E3346 term=FC
+That was a pretty good duel!
+My Shobu had better watch out!
+#### 2E3DE4:142 @2E336F term=FC
+Build this deck?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:143 @2E3392 term=FC
+Which slot gets this deck?
+　　　　1　　　　 2　　　　 3<CMD 06 03 02 08 02 0D 02>
+#### 2E3DE4:144 @2E33BF term=FF
+Built the <CMD 0A> deck
+in deck slot <CMD 0B>.
+#### 2E3DE4:145 @2E33D5 term=FC
+Make this card your trump card?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:146 @2E3401 term=FC
+Unset this card as your trump card?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:147 @2E3431 term=FC
+Bolshack Go
+#### 2E3DE4:148 @2E343C term=FC
+Red Guided
+#### 2E3DE4:149 @2E3448 term=FC
+　 Mono Red
+#### 2E3DE4:150 @2E3452 term=FC
+　 Shobu SP
+#### 2E3DE4:151 @2E345B term=FC
+White Out
+#### 2E3DE4:152 @2E3464 term=FC
+　  Diamond
+#### 2E3DE4:153 @2E346F term=FC
+　Beat Melon
+#### 2E3DE4:154 @2E3479 term=FC
+  Turbo Melon
+#### 2E3DE4:155 @2E3483 term=FC
+　 Dark Clan
+#### 2E3DE4:156 @2E348D term=FC
+Amber Prison
+#### 2E3DE4:157 @2E3499 term=FC
+Black Out
+#### 2E3DE4:158 @2E34A3 term=FC
+　The Abyss
+#### 2E3DE4:159 @2E34AE term=FC
+Super Pretty
+#### 2E3DE4:160 @2E34B9 term=FC
+Hyper Pretty
+#### 2E3DE4:161 @2E34C4 term=FC
+  Mega Pretty
+#### 2E3DE4:162 @2E34CE term=FC
+  Giga Pretty
+#### 2E3DE4:163 @2E34D8 term=FC
+　 Ion Surge
+#### 2E3DE4:164 @2E34E2 term=FC
+Spell Chaser
+#### 2E3DE4:165 @2E34EC term=FC
+White Fire
+#### 2E3DE4:166 @2E34F5 term=FC
+　　Psion G
+#### 2E3DE4:167 @2E34FE term=FC
+Monkey Mountain
+#### 2E3DE4:168 @2E3507 term=FC
+　Gorilla Mtn.
+#### 2E3DE4:169 @2E3511 term=FC
+Baboon Mountain
+#### 2E3DE4:170 @2E351C term=FC
+Humbaba Mountain
+#### 2E3DE4:171 @2E3527 term=FC
+Magma Drop
+#### 2E3DE4:172 @2E3533 term=FC
+ The Bouncer
+#### 2E3DE4:173 @2E353E term=FC
+Shaper Blue
+#### 2E3DE4:174 @2E3549 term=FC
+Bounce Beat
+#### 2E3DE4:175 @2E3554 term=FC
+Jamila Poison
+#### 2E3DE4:176 @2E3560 term=FC
+Jamila Viper
+#### 2E3DE4:177 @2E356C term=FC
+Jamila Venom
+#### 2E3DE4:178 @2E3577 term=FC
+Jamila Nox
+#### 2E3DE4:179 @2E3581 term=FC
+　 Black Dot
+#### 2E3DE4:180 @2E358A term=FC
+　  Diamond
+#### 2E3DE4:181 @2E3593 term=FC
+　　Sparkle
+#### 2E3DE4:182 @2E359C term=FC
+　　Gomoku
+#### 2E3DE4:183 @2E35A5 term=FC
+　Aqua Borg
+#### 2E3DE4:184 @2E35B0 term=FC
+　 Darkness
+#### 2E3DE4:185 @2E35BA term=FC
+　Draw Beat
+#### 2E3DE4:186 @2E35C5 term=FC
+　 The Deck
+#### 2E3DE4:187 @2E35D0 term=FC
+Go! Bolshack Dragon!
+#### 2E3DE4:188 @2E35E5 term=FC
+Go! Valborg!
+#### 2E3DE4:189 @2E35F5 term=FC
+Go! Valborg!
+#### 2E3DE4:190 @2E3605 term=FC
+Go! Valborg!
+#### 2E3DE4:191 @2E3615 term=FC
+This... is the power of light.
+#### 2E3DE4:192 @2E3625 term=FC
+This... is the end.
+#### 2E3DE4:193 @2E3631 term=FC
+Can you withstand this attack...?
+#### 2E3DE4:194 @2E3649 term=FC
+Go, Alcadeias.
+#### 2E3DE4:195 @2E3655 term=FC
+My servants rise again and again!
+#### 2E3DE4:196 @2E366D term=FC
+I'll show you hell!!
+#### 2E3DE4:197 @2E367C term=FC
+It's showtime!
+#### 2E3DE4:198 @2E3689 term=FC
+Hyahahahaha! I'll crush you!
+#### 2E3DE4:199 @2E369E term=FC
+King Depthcon will squish you flat!
+#### 2E3DE4:200 @2E36B5 term=FC
+Be a good kid and get stomped!
+#### 2E3DE4:201 @2E36C6 term=FC
+I'm counting on you, Dual Fang!
+#### 2E3DE4:202 @2E36DE term=FC
+I'm counting on you, Dual Fang!
+#### 2E3DE4:203 @2E36F6 term=FC
+Hahahaha! That settles it!
+#### 2E3DE4:204 @2E3708 term=FC
+This is the finishing blow!
+#### 2E3DE4:205 @2E3712 term=FC
+Ahahaha! Small fry, wiped out!
+#### 2E3DE4:206 @2E3727 term=FC
+With this, it's game set!
+#### 2E3DE4:207 @2E3736 term=FC
+Ukikikikikikikikikiiiiiiiii!
+#### 2E3DE4:208 @2E374F term=FC
+Ukikikii! See the power of Nature!
+#### 2E3DE4:209 @2E3765 term=FC
+Mukiki! Fear the mono-color deck!
+#### 2E3DE4:210 @2E377E term=FC
+Can you keep up with Dash-Horn?
+#### 2E3DE4:211 @2E379A term=FC
+This is speed! This is power!
+#### 2E3DE4:212 @2E37B0 term=FC
+Time for me to finish this!
+#### 2E3DE4:213 @2E37C0 term=FC
+Behold my razor-sharp attack!
+#### 2E3DE4:214 @2E37D4 term=FC
+This finishes you!
+#### 2E3DE4:215 @2E37DF term=FC
+Guhehe... I'll squeeze you
+nice and slow, nyoro~
+#### 2E3DE4:216 @2E37FA term=FC
+Hee hee... This is how snakes do it!
+#### 2E3DE4:217 @2E3810 term=FC
+Heh heh... I just love
+getting in people's way.
+#### 2E3DE4:218 @2E382C term=FC
+Come on, come on! Suffer! Suffer!
+#### 2E3DE4:219 @2E3842 term=FC
+Umm... This one... maybe?
+#### 2E3DE4:220 @2E3851 term=FC
+I can do it too!
+#### 2E3DE4:221 @2E385F term=FC
+This should be right... I think!
+#### 2E3DE4:222 @2E3871 term=FC
+Crystal Paladi... Huh? Lancer?
+#### 2E3DE4:223 @2E388C term=FC
+Heh heh. This is how
+you use a trump card.
+#### 2E3DE4:224 @2E38A4 term=FC
+You know how scary this one is...?
+#### 2E3DE4:225 @2E38BB term=FC
+Pesky blockers, kindly leave.
+#### 2E3DE4:226 @2E38D3 term=FC
+Now, it's game over. Holy Awe!
+#### 2E3DE4:227 @2E38F1 term=FC
+Now, Valborg takes the stage!
+What will you do?
+#### 2E3DE4:228 @2E390F term=FC
+Well, time for me to finish this.
+#### 2E3DE4:229 @2E3921 term=FC
+A card's strength isn't just power.
+#### 2E3DE4:230 @2E393A term=FC
+This is my trump card!
+#### 2E3DE4:231 @2E3949 term=FC
+Data saved.
+#### 2E3DE4:232 @2E3958 term=FC
+????????
+#### 2E3DE4:233 @2E3961 term=FC
+Is this name OK?
+　　　　Yes　　　　No<CMD 17 03 02 09 02>
+#### 2E3DE4:234 @2E3984 term=FC
+Tune a deck with the cards
+in your file.
+#### 2E3DE4:235 @2E39A3 term=FC
+Build a new deck with
+the cards in your file.
+#### 2E3DE4:236 @2E39C3 term=FC
+Change the deck's name.
+#### 2E3DE4:237 @2E39D6 term=FC
+Choose 1 card in the deck
+as your trump card.
+#### 2E3DE4:238 @2E39F9 term=FC
+Set the message shown when
+you use your trump card.
+#### 2E3DE4:239 @2E3A1D term=FC
+Change the tag color.
+#### 2E3DE4:240 @2E3A2E term=FC
+Choose the tag color with the
++Pad, then confirm with A.
+#### 2E3DE4:241 @2E3A55 term=FC
+Clear this deck. A cleared
+deck can't be restored.
+#### 2E3DE4:242 @2E3A82 term=FC
+Clear this deck?
+　　　　Yes　　　　No<CMD 18 03 02 09 02>
+#### 2E3DE4:243 @2E3AA6 term=FC
+Check the cards
+you've collected.
+#### 2E3DE4:244 @2E3AC0 term=FC
+Check your rivals' decks.
+#### 2E3DE4:245 @2E3AD7 term=FC
+Read deck-building hints.
+#### 2E3DE4:246 @2E3AEA term=FC
+A deck has exactly 40 cards.
+No more, no less!<wait>
+Try to keep your deck to
+3 civilizations or fewer.<wait>
+With more civilizations,
+you might not get to use<wait>
+the cards you need
+when you need them!<wait>
+Creatures are the stars of a duel!
+Don't put in too many spells.<wait>
+Spells are powerful, but without
+creatures you can't win!<wait>
+Mix cheap and expensive cards
+in a good balance.<wait>
+With only cheap cards, you'll
+run out of steam late in a duel,<wait>
+and with only expensive cards,
+you'll be overrun before you move!<wait>
+Win a tournament and you can
+see your rivals' deck recipes!<wait>
+Study the decks your rivals
+use and learn from them!
+#### 2E3DE4:247 @2E3C8D term=FC
+How many <CMD 0A> in your deck?
+　　0　　1　　  2　　3　　 4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:248 @2E3CBF term=FC
+How many <CMD 0A> in your deck?
+　　0　　1　　  2　　3　　 4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:249 @2E3CF1 term=FC
+How many <CMD 0A> in your deck?
+　　0　　1　　  2　　3　　 4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:250 @2E3D23 term=FC
+How many <CMD 0A> in your deck?
+　　0　　1　　  2　　3　　 4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:251 @2E3D55 term=FC
+How many <CMD 0A> in your deck?
+　　0　　1　　  2　　3　　 4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:252 @2E3D87 term=FC
+Which screen shows first?
+　　　　Card Art　　　　　　 Card Data<CMD 17 03 02 0E 02>
+#### 2E3DE4:253 @2E3DBF term=FC
+Card Art
+#### 2E3DE4:254 @2E3DC9 term=FC
+Card Data
+#### 2E3DE4:255 @2E3DD3 term=FC
+This is my trump card!

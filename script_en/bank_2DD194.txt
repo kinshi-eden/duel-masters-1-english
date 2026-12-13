@@ -1,0 +1,102 @@
+#### 2DD194:000 @2DCFB8 term=FC
+King Aquakamui
+#### 2DD194:001 @2DCFC4 term=FC
+Astral Reef
+#### 2DD194:002 @2DCFCE term=FC
+Smile Angler
+#### 2DD194:003 @2DCFDA term=FC
+Aquan
+#### 2DD194:004 @2DCFDF term=FC
+Hydro Hurricane
+#### 2DD194:005 @2DCFEB term=FC
+Hunter Cluster
+#### 2DD194:006 @2DCFF6 term=FC
+Keeper of the Sunlit Abyss
+#### 2DD194:007 @2DD000 term=FC
+Aqua Jolter
+#### 2DD194:008 @2DD00C term=FC
+Marine Flower
+#### 2DD194:009 @2DD015 term=FC
+Clone Factory
+#### 2DD194:010 @2DD020 term=FC
+Ballom
+#### 2DD194:011 @2DD025 term=FC
+Trox
+#### 2DD194:012 @2DD02B term=FC
+Gregoria
+#### 2DD194:013 @2DD033 term=FC
+Photocide
+#### 2DD194:014 @2DD03C term=FC
+Chains of Sacrifice
+#### 2DD194:015 @2DD045 term=FC
+Volcano Smog
+#### 2DD194:016 @2DD04D term=FC
+Mongrel Man
+#### 2DD194:017 @2DD053 term=FC
+Locomotiver
+#### 2DD194:018 @2DD05A term=FC
+Gigabolver
+#### 2DD194:019 @2DD062 term=FC
+Soul Gulp
+#### 2DD194:020 @2DD06B term=FC
+Gregorian Worm
+#### 2DD194:021 @2DD077 term=FC
+Shadow Moon
+#### 2DD194:022 @2DD081 term=FC
+Skeleton Thief
+#### 2DD194:023 @2DD08B term=FC
+Purple Piercer
+#### 2DD194:024 @2DD097 term=FC
+Darkpact
+#### 2DD194:025 @2DD0A0 term=FC
+Galklife Dragon
+#### 2DD194:026 @2DD0AD term=FC
+Doboulgyser
+#### 2DD194:027 @2DD0B8 term=FC
+Chaotic Skyterror
+#### 2DD194:028 @2DD0C1 term=FC
+Magmarex
+#### 2DD194:029 @2DD0CB term=FC
+Mega Detonator
+#### 2DD194:030 @2DD0D5 term=FC
+Missile Boy
+#### 2DD194:031 @2DD0DE term=FC
+Sword of Malevolent Death
+#### 2DD194:032 @2DD0E9 term=FC
+Pippie Kuppie
+#### 2DD194:033 @2DD0F5 term=FC
+Blasto
+#### 2DD194:034 @2DD101 term=FC
+Kamikaze
+#### 2DD194:035 @2DD107 term=FC
+Niofa
+#### 2DD194:036 @2DD10C term=FC
+Supporting Tulip
+#### 2DD194:037 @2DD118 term=FC
+Ancient Giant
+#### 2DD194:038 @2DD121 term=FC
+Mystic Inscription
+#### 2DD194:039 @2DD12C term=FC
+Sword of Benevolent Life
+#### 2DD194:040 @2DD136 term=FC
+3-Eyed Dragonfly
+#### 2DD194:041 @2DD141 term=FC
+Dew Mushroom
+#### 2DD194:042 @2DD148 term=FC
+Cannon Shell
+#### 2DD194:043 @2DD151 term=FC
+Exploding Cactus
+#### 2DD194:044 @2DD15B term=FC
+Torcon
+#### 2DD194:045 @2DD166 term=FC
+Valborg
+#### 2DD194:046 @2DD170 term=FC
+Your shields
+#### 2DD194:047 @2DD17A term=FC
+Opponent's shields
+#### 2DD194:048 @2DD184 term=FC
+Opponent's hand
+#### 2DD194:049 @2DD18C term=FC
+You
+#### 2DD194:050 @2DD190 term=FC
+Opponent

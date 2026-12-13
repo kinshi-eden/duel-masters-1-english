@@ -1,0 +1,64 @@
+# Duel Masters 1: menu / rival entries without an exact DM2 match (bank 2E3DE4). Wording from the DM2 translation.
+# Free duel rival names (2E3DE4:036-045, at the end): also read in place at 0x2E259E + 9 * i (8 bytes + FC): at most
+# 8 bytes; a leading full-width space makes list_put centre the name in its field.
+#### 2E3DE4:016
+Use a GBA link cable
+to duel with friends!
+#### 2E3DE4:017
+Use a GBA link cable
+to trade cards!
+#### 2E3DE4:061
+Mimi won't lose! My Pretty deck
+will beat you to a pulp♡
+#### 2E3DE4:064
+Nooo, Mimi lost!
+Not bad, <CMD 0A>♡
+#### 2E3DE4:109
+You won the tournament!
+You're the champion!!<wait>
+Set 2, Master of Evolution,
+is now in the card shops!<wait>
+Vicious evolution creatures
+will speed up your duels!!
+#### 2E3DE4:114
+You won the tournament!
+You're the champion!!<wait>
+Polish your deck, then duel
+your friends in link play!!
+
+#### 2E3DE4:036
+　Shobu
+#### 2E3DE4:037
+　Hakuoh
+#### 2E3DE4:038
+　Kokujo
+#### 2E3DE4:039
+　Mimi
+#### 2E3DE4:040
+　Saionji
+#### 2E3DE4:041
+Saruyama
+#### 2E3DE4:042
+　Toru
+#### 2E3DE4:043
+　Jamira
+#### 2E3DE4:044
+　Rekuta
+#### 2E3DE4:045
+　Knight
+#### 2E8448:097
+Set 4, Challenge of Black Shadow,
+is now in the card shops!<wait>
+The fated clash of Light and Darkness
+draws everyone in... It begins now!!
+#### 2E1EAC:035
+・Evolution: Put on one of your
+　Horned Beasts.
+・Double breaker
+・When you put this creature into
+　the battle zone, search your
+　deck. You may take a nature
+　creature from your deck, show
+　that creature to your opponent,
+　and put it into your hand. Then
+　shuffle your deck.
