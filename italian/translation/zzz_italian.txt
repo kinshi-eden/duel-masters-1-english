@@ -1,0 +1,3781 @@
+#### 2DADB0:000
+Va bene <CMD 0A>?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2DADB0:002
+<CMD 09> e <CMD 0A>: battaglia!
+
+#### 2DADB0:003
+<CMD 09> subisce <CMD 07> danni.
+
+#### 2DADB0:004
+Invio completato. Verifica...
+
+#### 2DADB0:005
+Regole
+
+#### 2DADB0:006
+{^144}Preparazione all'invio...
+
+#### 2E0D14:001
+・Rottura doppia
+
+#### 2E0D14:002
+・Rottura doppia
+・Alla fine di ogni tuo turno, puoi
+　stappare questa creatura.
+
+#### 2E0D14:003
+・Bloccante
+・Questa creatura non pu{
+　attaccare i giocatori.
+
+#### 2E0D14:004
+・Quando metti questa creatura
+　nella zona di battaglia, cerca nel
+　tuo mazzo. Puoi prendere una
+　magia, mostrarla all'avversario e
+　metterla in mano. Poi mischia il tuo
+　mazzo.
+
+#### 2E0D14:005
+・Bloccante
+・Questa creatura non pu{
+　attaccare i giocatori.
+
+#### 2E0D14:007
+・Bloccante
+・Questa creatura non pu{
+　attaccare i giocatori.
+
+#### 2E0D14:008
+・Quando questa creatura sta per
+　essere distrutta, invece mettila in
+　mano.
+
+#### 2E0D14:009
+・Innesco scudo
+・Tappa tutte le creature
+　dell'avversario nella zona di
+　battaglia.
+
+#### 2E0D14:010
+・Scegli fino a 2 tue creature nella
+　zona di battaglia. Non possono
+　essere bloccate in questo turno.
+
+#### 2E0D14:011
+・Alla fine di ogni tuo turno, puoi
+　stappare tutte le tue creature
+　nella zona di battaglia.
+
+#### 2E0D14:013
+・Alla fine di ogni tuo turno, puoi
+　stappare questa creatura.
+
+#### 2E0D14:014
+・Bloccante
+・Questa creatura non pu{
+　attaccare i giocatori.
+・Alla fine di ogni tuo turno, puoi
+　stappare questa creatura.
+
+#### 2E0D14:015
+・Bloccante
+・Questa creatura non pu{
+　attaccare i giocatori.
+・Finch] hai almeno 1 Angel
+　Command nella zona di battaglia,
+　questa creatura ottiene +2000 di
+　potenza.
+
+#### 2E0D14:016
+・Scegli fino a 2 creature
+　dell'avversario nella zona di
+　battaglia e tappale.
+
+#### 2E0D14:017
+・Bloccante
+・Questa creatura non pu{
+　attaccare i giocatori.
+
+#### 2E0D14:019
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　scegliere una creatura
+　dell'avversario nella zona di
+　battaglia e tapparla.
+
+#### 2E0D14:020
+・Bloccante
+・Questa creatura non pu{
+　attaccare i giocatori.
+
+#### 2E0D14:022
+・Bloccante
+・Questa creatura non pu{
+　attaccare i giocatori.
+
+#### 2E0D14:023
+・Scegli una tua creatura nella zona
+　di battaglia. Non pu{ essere
+　bloccata in questo turno.
+
+#### 2E0D14:024
+・Innesco scudo
+・Scegli una creatura dell'avversario
+　nella zona di battaglia e tappala.
+
+#### 2E0D14:025
+・Quando metti questa creatura
+　nella zona di battaglia, scegli fino
+　a 2 creature nella zona di
+　battaglia e falle tornare in mano ai
+　proprietari.
+
+#### 2E0D14:026
+・Rottura doppia
+・Questa creatura non pu{ essere
+　bloccata.
+
+#### 2E0D14:027
+・Quando metti questa creatura
+　nella zona di battaglia, pesca fino
+　a 2 carte.
+
+#### 2E0D14:028
+・Bloccante
+
+#### 2E0D14:029
+・Quando questa creatura sta per
+　essere distrutta, invece mettila in
+　mano.
+
+#### 2E0D14:030
+・Quando metti questa creatura
+　nella zona di battaglia, fai tornare
+　in mano ai proprietari tutte le
+　creature nella zona di battaglia
+　con potenza 2000 o meno.
+
+#### 2E0D14:031
+・Questa creatura non pu{ essere
+　bloccata finch] hai almeno altre 2
+　creature nella zona di battaglia.
+
+#### 2E0D14:032
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　scegliere una creatura nella zona
+　di battaglia e farla tornare in
+　mano al proprietario.
+
+#### 2E0D14:033
+・Scegli fino a 2 creature nella zona
+　di battaglia e falle tornare in mano
+　ai proprietari.
+
+#### 2E0D14:034
+・Innesco scudo
+・Cerca nel tuo mazzo. Puoi
+　prendere una carta e metterla in
+　mano. Poi mischia il tuo mazzo.
+
+#### 2E0D14:035
+・Quando metti questa creatura
+　nella zona di battaglia, se hai un
+　Cyber Lord nella zona di
+　battaglia, pesca fino a 3 carte.
+
+#### 2E0D14:036
+・Bloccante
+・Questa creatura non pu{
+　attaccare.
+
+#### 2E0D14:037
+・Questa creatura non pu{ essere
+　bloccata.
+
+#### 2E0D14:038
+・Quando questa creatura sta per
+　essere distrutta, invece mettila in
+　mano.
+
+#### 2E0D14:039
+・Bloccante
+
+#### 2E0D14:040
+・Innesco scudo
+・Pesca fino a 3 carte.
+
+#### 2E0D14:041
+・Bloccante
+・Questa creatura non pu{
+　attaccare.
+
+#### 2E0D14:042
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　pescare una carta.
+
+#### 2E0D14:043
+・Questa creatura non pu{ essere
+　bloccata.
+
+#### 2E0D14:044
+・Bloccante
+・Questa creatura non pu{
+　attaccare.
+
+#### 2E0D14:046
+・Bloccante
+・Questa creatura non pu{
+　attaccare.
+
+#### 2E0D14:047
+・Scegli una creatura dell'avversario
+　nella zona di battaglia e tappala.
+
+#### 2E0D14:048
+・Innesco scudo
+・Scegli una creatura nella zona di
+　battaglia e falla tornare in mano al
+　proprietario.
+
+#### 2E0D14:049
+・Rottura doppia
+
+#### 2E0D14:050
+・Rottura doppia
+
+#### 2E0D14:051
+・Quando metti questa creatura
+　nella zona di battaglia, distruggi
+　tutte le creature con potenza
+　3000 o meno.
+
+#### 2E0D14:052
+・Quando metti questa creatura
+　nella zona di battaglia, riprendi in
+　mano fino a 2 creature dal tuo
+　cimitero.
+
+#### 2E0D14:053
+・Bloccante
+
+#### 2E0D14:054
+・Rottura doppia
+・Quando metti questa creatura
+　nella zona di battaglia, distruggi 2
+　altre tue creature o distruggi
+　questa creatura.
+
+#### 2E0D14:055
+・Sterminatore
+
+#### 2E0D14:056
+・Bloccante
+・Questa creatura non pu{
+　attaccare.
+・Quando questa creatura vince una
+　battaglia, distruggila.
+
+#### 2E0D14:057
+・Innesco scudo
+・Distruggi una creatura
+　dell'avversario.
+
+#### 2E0D14:058
+・In questo turno, ogni volta che
+　una tua creatura viene bloccata,
+　ottiene "Sterminatore" fino alla
+　fine del turno.
+
+#### 2E0D14:059
+・Quando metti questa creatura
+　nella zona di battaglia, l'avversario
+　sceglie una sua creatura e la
+　distrugge.
+
+#### 2E0D14:060
+・Quando metti questa creatura
+　nella zona di battaglia, l'avversario
+　scarta una carta a caso dalla
+　mano.
+
+#### 2E0D14:061
+・Bloccante
+
+#### 2E0D14:062
+・Quando questa creatura vince una
+　battaglia, distruggila.
+
+#### 2E0D14:063
+・Quando metti questa creatura
+　nella zona di battaglia, distruggi
+　una tua creatura.
+
+#### 2E0D14:064
+・Innesco scudo
+・Riprendi in mano una creatura dal
+　tuo cimitero.
+
+#### 2E0D14:066
+・Sterminatore
+
+#### 2E0D14:067
+・Bloccante
+・Questa creatura non pu{
+　attaccare.
+・Quando questa creatura vince una
+　battaglia, distruggila.
+
+#### 2E0D14:069
+・Bloccante
+・Questa creatura non pu{
+　attaccare.
+
+#### 2E0D14:070
+・Quando metti questa creatura
+　nella zona di battaglia, distruggi
+　una tua creatura.
+
+#### 2E0D14:071
+・Distruggi una creatura stappata
+　dell'avversario.
+
+#### 2E0D14:072
+・Innesco scudo
+・L'avversario scarta una carta a
+　caso dalla mano.
+
+#### 2E0D14:073
+・Quando metti questa creatura
+　nella zona di battaglia, distruggi
+　tutte le creature con "Bloccante".
+
+#### 2E0D14:074
+・Rottura doppia
+・Attaccante potente +4000
+
+#### 2E0D14:075
+・Rottura doppia
+・Questa creatura pu{ attaccare
+　creature stappate.
+
+#### 2E0D14:076
+・Rottura doppia
+・Mentre attacca, questa creatura
+　ottiene +1000 di potenza per ogni
+　carta del Fuoco nel tuo cimitero.
+
+#### 2E0D14:077
+・Rottura doppia
+・Quando metti questa creatura
+　nella zona di battaglia, metti 2
+　carte dalla tua zona del mana nel
+　tuo cimitero.
+
+#### 2E0D14:078
+・Questa creatura attacca ogni
+　turno, se pu{.
+
+#### 2E0D14:079
+・Questa creatura pu{ attaccare
+　creature stappate.
+
+#### 2E0D14:080
+・Quando metti questa creatura
+　nella zona di battaglia, distruggi
+　una tua creatura. Poi l'avversario
+　sceglie una sua creatura e la
+　distrugge.
+
+#### 2E0D14:081
+・Una tua creatura ottiene
+　"Attaccante potente +4000" e
+　"Rottura doppia" fino alla fine del
+　turno.
+
+#### 2E0D14:082
+・Scegli una creatura stappata
+　dell'avversario nella zona di
+　battaglia. In questo turno le tue
+　creature possono attaccarla come
+　se fosse tappata.
+
+#### 2E0D14:083
+・Attaccante potente +2000
+
+#### 2E0D14:084
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　distruggere una creatura
+　dell'avversario con potenza 2000
+　o meno.
+
+#### 2E0D14:085
+・Finch] hai almeno 1 Human nella
+　zona di battaglia, questa creatura
+　ottiene +2000 di potenza durante
+　i suoi attacchi.
+
+#### 2E0D14:086
+・Attaccante potente +4000
+
+#### 2E0D14:087
+・Quando metti questa creatura
+　nella zona di battaglia, metti una
+　carta dalla tua zona del mana nel
+　tuo cimitero.
+
+#### 2E0D14:088
+・Innesco scudo
+・Distruggi una creatura
+　dell'avversario con potenza 4000
+　o meno.
+
+#### 2E0D14:089
+・Attaccante potente +2000
+
+#### 2E0D14:090
+・Finch] hai almeno 1 Armorloid nella
+　zona di battaglia, questa creatura
+　ottiene +2000 di potenza durante
+　i suoi attacchi.
+
+#### 2E0D14:092
+・Attaccante potente +2000
+
+#### 2E0D14:093
+・Quando metti questa creatura
+　nella zona di battaglia, metti una
+　carta dalla tua zona del mana nel
+　tuo cimitero.
+
+#### 2E0D14:094
+・Questa creatura attacca ogni
+　turno, se pu{.
+
+#### 2E0D14:095
+・Distruggi una creatura
+　dell'avversario con potenza 2000
+　o meno.
+
+#### 2E0D14:096
+・Una tua creatura ottiene
+　"Attaccante potente +2000" fino
+　alla fine del turno.
+
+#### 2E0D14:097
+・Rottura doppia
+・Attaccante potente +2000
+
+#### 2E0D14:098
+・Rottura doppia
+・Attaccante potente +4000
+
+#### 2E0D14:099
+・Questa creatura non pu{ essere
+　bloccata da creature con potenza
+　4000 o meno.
+
+#### 2E0D14:100
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　mettere una creatura dal tuo
+　cimitero nella tua zona del mana.
+
+#### 2E0D14:101
+・Quando metti questa creatura
+　nella zona di battaglia, l'avversario
+　sceglie una sua creatura nella
+　zona di battaglia e la mette nella
+　sua zona del mana.
+
+#### 2E0D14:103
+・Quando questa creatura sta per
+　essere distrutta, invece mettila
+　nella tua zona del mana.
+
+#### 2E0D14:104
+・Questa creatura non pu{ essere
+　bloccata da creature con potenza
+　3000 o meno.
+
+#### 2E0D14:105
+・Innesco scudo
+・Scegli una creatura dell'avversario
+　nella zona di battaglia e mettila
+　nella sua zona del mana.
+
+#### 2E0D14:106
+・Ogni tua creatura nella zona di
+　battaglia ottiene "Attaccante
+　potente +2000" fino alla fine del
+　turno.
+
+#### 2E0D14:107
+・Questa creatura non pu{
+　attaccare i giocatori.
+
+#### 2E0D14:109
+・Quando questa creatura sta per
+　essere distrutta, invece mettila
+　nella tua zona del mana.
+
+#### 2E0D14:110
+・Attaccante potente +2000
+
+#### 2E0D14:111
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　mettere una carta dalla mano nella
+　tua zona del mana.
+
+#### 2E0D14:112
+・Metti una tua creatura dalla zona
+　di battaglia nella tua zona del
+　mana.
+
+#### 2E0D14:114
+・Attaccante potente +2000
+
+#### 2E0D14:115
+・Quando questa creatura sta per
+　essere distrutta, invece mettila
+　nella tua zona del mana.
+
+#### 2E0D14:116
+・Quando metti questa creatura
+　nella zona di battaglia, metti la
+　prima carta del tuo mazzo nella
+　tua zona del mana.
+
+#### 2E0D14:117
+・Questa creatura non pu{
+　attaccare i giocatori.
+
+#### 2E0D14:119
+・Metti le prime 2 carte del tuo
+　mazzo nella tua zona del mana.
+
+#### 2E0D14:120
+・Innesco scudo
+・Cerca nel tuo mazzo. Puoi
+　prendere una creatura, mostrarla
+　all'avversario e metterla in mano.
+　Poi mischia il tuo mazzo.
+
+#### 2E0D14:121
+・Evoluzione: mettila su un tuo
+　Guardian.
+・Rottura doppia
+・Bloccante
+
+#### 2E0D14:122
+・Questa creatura non pu{ essere
+　bloccata.
+
+#### 2E0D14:123
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　riprendere in mano una magia dal
+　tuo cimitero.
+
+#### 2E0D14:124
+・Ogni volta che questa creatura
+　attacca, cerca nel tuo mazzo. Puoi
+　prendere una magia, mostrarla
+　all'avversario e metterla in mano.
+　Poi mischia il tuo mazzo.
+
+#### 2E0D14:125
+・Bloccante
+・Ogni volta che questa creatura
+　blocca, stappala dopo la battaglia.
+
+#### 2E0D14:126
+・Evoluzione: mettila su un tuo
+　Guardian.
+・Quando metti questa creatura
+　nella zona di battaglia, tappa
+　tutte le creature dell'avversario
+　nella zona di battaglia con
+　"Bloccante".
+
+#### 2E0D14:127
+・Ogni volta che questa creatura
+　attacca, puoi guardare uno scudo
+　dell'avversario. Poi rimettilo al suo
+　posto.
+
+#### 2E0D14:128
+・In questo turno, ignora gli effetti
+　che impedirebbero alle tue
+　creature di attaccare l'avversario.
+
+#### 2E0D14:129
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　pescare una carta.
+
+#### 2E0D14:130
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　scegliere una creatura
+　dell'avversario nella zona di
+　battaglia e tapparla.
+
+#### 2E0D14:132
+・Innesco scudo
+・Cerca nel tuo mazzo. Puoi
+　prendere una magia, mostrarla
+　all'avversario e metterla in mano.
+　Poi mischia il tuo mazzo.
+
+#### 2E0D14:133
+・Evoluzione: mettila su un tuo
+　Liquid People.
+・Quando metti questa creatura
+　nella zona di battaglia, fai tornare
+　in mano ai proprietari tutte le
+　creature nella zona di battaglia
+　con "Bloccante".
+
+#### 2E0D14:134
+・Ogni volta che questa creatura
+　attacca, puoi pescare tante carte
+　quante sono le creature
+　dell'avversario nella zona di
+　battaglia.
+
+#### 2E0D14:135
+・Rottura doppia
+・I Liquid People non possono
+　essere bloccati.
+
+#### 2E0D14:136
+・Bloccante
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　scegliere una creatura nella zona
+　di battaglia e farla tornare in
+　mano al proprietario.
+
+#### 2E0D14:137
+・Ogni volta che questa creatura
+　attacca, puoi pescare una carta.
+
+#### 2E0D14:138
+・Evoluzione: mettila su un tuo
+　Liquid People.
+・Rottura doppia
+・Questa creatura non pu{ essere
+　bloccata.
+
+#### 2E0D14:139
+・Ogni volta che questa creatura
+　attacca, puoi scegliere una
+　creatura del Fuoco o della Natura
+　dell'avversario nella zona di
+　battaglia e farla tornare in mano
+　al proprietario.
+
+#### 2E0D14:140
+・Innesco scudo
+・Pesca una carta per ogni creatura
+　dell'avversario nella zona di
+　battaglia.
+
+#### 2E0D14:141
+・Quando metti questa creatura
+　nella zona di battaglia, scegli una
+　creatura dell'avversario nella zona
+　di battaglia e mettila in cima al suo
+　mazzo.
+
+#### 2E0D14:143
+・Bloccante
+
+#### 2E0D14:144
+・Guarda fino a 3 scudi
+　dell'avversario. Poi rimettili al loro
+　posto.
+
+#### 2E0D14:145
+・Evoluzione: mettila su un tuo
+　Parasite Worm.
+・Rottura doppia
+
+#### 2E0D14:146
+・Ogni volta che questa creatura
+　attacca, l'avversario scarta una
+　carta a caso dalla mano.
+
+#### 2E0D14:147
+・Rottura doppia
+・Ogni volta che questa creatura
+　attacca, scegli un tuo scudo senza
+　guardarlo e mettilo nel tuo
+　cimitero. Non puoi usare l'"Innesco
+　scudo" di quello scudo.
+
+#### 2E0D14:148
+・Quando metti questa creatura
+　nella zona di battaglia, distruggi
+　una tua creatura con potenza
+　3000 o meno.
+
+#### 2E0D14:149
+・Ogni volta che questa creatura
+　attacca, puoi riprendere in mano
+　una creatura dal tuo cimitero.
+
+#### 2E0D14:150
+・Evoluzione: mettila su un tuo
+　Parasite Worm.
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　distruggere una creatura
+　dell'avversario.
+
+#### 2E0D14:151
+・Bloccante
+・Questa creatura non pu{
+　attaccare i giocatori.
+
+#### 2E0D14:152
+・L'avversario scarta tutte le carte
+　che ha in mano.
+
+#### 2E0D14:153
+・Quando questa creatura sta per
+　andare dalla zona di battaglia al
+　tuo cimitero, puoi invece
+　riprenderla in mano. Se lo fai,
+　scarta una carta dalla mano.
+
+#### 2E0D14:154
+・Ogni volta che questa creatura
+　attacca, l'avversario scarta una
+　carta a caso dalla mano.
+
+#### 2E0D14:155
+・Bloccante
+・Quando questa creatura attacca
+　un giocatore, distruggila dopo
+　l'attacco.
+
+#### 2E0D14:156
+・Innesco scudo
+・Distruggi una creatura
+　dell'avversario con "Bloccante".
+
+#### 2E0D14:157
+・Evoluzione: mettila su un tuo
+　Human.
+・Rottura doppia
+・Ogni altro tuo Human nella zona di
+　battaglia ottiene +1000 di
+　potenza.
+
+#### 2E0D14:158
+・Ogni volta che questa creatura
+　attacca, scegli una carta nella
+　zona del mana dell'avversario e
+　mettila nel suo cimitero.
+
+#### 2E0D14:159
+・Rottura doppia
+・Ogni volta che questa creatura
+　attacca, puoi scegliere una
+　creatura nella zona di battaglia
+　con "Bloccante" e distruggerla.
+
+#### 2E0D14:160
+・Quando questa creatura viene
+　distrutta, ogni giocatore sceglie 2
+　carte nella sua zona del mana e le
+　mette nel suo cimitero.
+
+#### 2E0D14:161
+・Mentre attacca, questa creatura
+　ottiene +2000 di potenza per ogni
+　altra creatura tappata che hai
+　nella zona di battaglia.
+
+#### 2E0D14:162
+・Evoluzione: mettila su un tuo
+　Human.
+・Mentre attacca, questa creatura
+　ottiene +2000 di potenza per ogni
+　altro Human nella zona di
+　battaglia.
+
+#### 2E0D14:163
+・Questa creatura pu{ attaccare
+　creature stappate.
+
+#### 2E0D14:164
+・Innesco scudo
+・Distruggi tutte le creature con
+　potenza 2000 o meno.
+
+#### 2E0D14:165
+・Finch] non hai altre creature nella
+　zona di battaglia, questa creatura
+　ottiene "Attaccante potente
+　+4000" e "Rottura doppia".
+
+#### 2E0D14:166
+・Attaccante potente +1000
+・Questa creatura attacca ogni
+　turno, se pu{.
+
+#### 2E0D14:167
+・Quando questa creatura viene
+　distrutta, ogni giocatore sceglie
+　una carta nella sua zona del mana
+　e la mette nel suo cimitero.
+
+#### 2E0D14:168
+・In questo turno, ogni tua
+　creatura nella zona di battaglia
+　ottiene +1000 di potenza e pu{
+　attaccare creature stappate.
+
+#### 2E0D14:169
+・Evoluzione: mettila su un tuo
+　Beast Folk.
+・Rottura doppia
+・Quando metti questa creatura
+　nella zona di battaglia, metti le
+　prime 2 carte del tuo mazzo nella
+　tua zona del mana.
+
+#### 2E0D14:170
+・Rottura doppia
+・Questa creatura non pu{ essere
+　bloccata da creature con potenza
+　5000 o meno.
+
+#### 2E0D14:171
+・Quando metti questa creatura
+　nella zona di battaglia, scegli fino
+　a 2 carte nella zona del mana
+　dell'avversario e mettile nel suo
+　cimitero.
+
+#### 2E0D14:172
+・Quando metti questa creatura
+　nella zona di battaglia, cerca nel
+　tuo mazzo. Puoi prendere una
+　creatura, mostrarla all'avversario
+　e metterla in mano. Poi mischia il
+　tuo mazzo.
+
+#### 2E0D14:173
+・Ogni tua creatura costa 1 in meno
+　da evocare. Non pu{ costare meno
+　di 1.
+
+#### 2E0D14:174
+・Evoluzione: mettila su un tuo
+　Beast Folk.
+・Finch] questa creatura \ tappata,
+　ogni altro tuo Beast Folk nella
+　zona di battaglia ottiene +2000 di
+　potenza.
+
+#### 2E0D14:175
+・Attaccante potente +2000
+
+#### 2E0D14:176
+・Innesco scudo
+・Scegli una carta nella zona del
+　mana dell'avversario e mettila nel
+　suo cimitero.
+
+#### 2E0D14:177
+・Mentre attacca, questa creatura
+　ottiene +1000 di potenza per ogni
+　altra creatura che hai nella zona
+　di battaglia.
+
+#### 2E0D14:178
+・Ogni volta che questa creatura
+　attacca, puoi mettere la prima
+　carta del tuo mazzo nella tua zona
+　del mana.
+
+#### 2E0D14:179
+・Ogni tua magia costa 1 in meno da
+　lanciare. Non pu{ costare meno di
+　1.
+
+#### 2E0D14:180
+・Cerca nel tuo mazzo. Puoi
+　prendere una carta e metterla
+　nella tua zona del mana. Poi
+　mischia il tuo mazzo.
+
+#### 2E0D14:181
+・Rottura doppia
+
+#### 2E0D14:182
+・Evoluzione: mettila su un tuo
+　Initiate.
+・Ogni altra tua creatura della Luce
+　nella zona di battaglia ha
+　"Bloccante".
+
+#### 2E0D14:183
+・Bloccante
+・Quando questa creatura sta per
+　andare dalla zona di battaglia al
+　tuo cimitero, invece aggiungila ai
+　tuoi scudi a faccia in gi|.
+
+#### 2E0D14:184
+・Bloccante
+・Questa creatura ottiene +1000 di
+　potenza per ogni altra creatura
+　della Luce che hai nella zona di
+　battaglia.
+
+#### 2E0D14:185
+・Innesco scudo
+・Riprendi in mano una magia dalla
+　tua zona del mana.
+
+#### 2E0D14:186
+・Ogni volta che questa creatura
+　attacca, puoi riprendere in mano
+　una magia della Luce dal tuo
+　cimitero.
+
+#### 2E0D14:187
+・Finch] tutte le carte nella tua
+　zona del mana sono della Luce,
+　questa creatura ha "Bloccante".
+
+#### 2E0D14:188
+・Innesco scudo
+・Metti questa magia nella tua zona
+　del mana invece che nel tuo
+　cimitero. Poi riprendi in mano una
+　carta dalla tua zona del mana.
+
+#### 2E0D14:189
+・Quando questa creatura sta per
+　andare dalla zona di battaglia al
+　tuo cimitero, invece aggiungila ai
+　tuoi scudi a faccia in gi|.
+
+#### 2E0D14:190
+・Finch] tutte le carte nella tua
+　zona del mana sono della Luce,
+　questa creatura ottiene +2000 di
+　potenza.
+
+#### 2E0D14:191
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　riprendere in mano una magia dalla
+　tua zona del mana.
+
+#### 2E0D14:192
+・Aggiungi una carta dalla mano ai
+　tuoi scudi a faccia in gi|.
+
+#### 2E0D14:193
+・Questa creatura ottiene +1000 di
+　potenza per ogni altra creatura
+　dell'Acqua che hai nella zona di
+　battaglia.
+・Ogni volta che questa creatura
+　attacca, puoi pescare una carta
+　per ogni altra tua creatura
+　dell'Acqua nella zona di battaglia.
+
+#### 2E0D14:194
+・Evoluzione: mettila su un tuo
+　Leviathan.
+・Rottura doppia
+・Le altre tue creature dell'Acqua
+　nella zona di battaglia non
+　possono essere bloccate.
+
+#### 2E0D14:195
+・Quando metti questa creatura
+　nella zona di battaglia, riprendi in
+　mano 2 carte dalla tua zona del
+　mana. Poi l'avversario sceglie 2
+　carte nella sua zona del mana e le
+　riprende in mano.
+
+#### 2E0D14:196
+・Ogni volta che questa creatura
+　attacca, puoi scegliere una
+　creatura nella zona di battaglia
+　con potenza 2000 o meno e farla
+　tornare in mano al proprietario.
+
+#### 2E0D14:197
+・Rivela le prime 4 carte del tuo
+　mazzo. Metti in mano tutte quelle
+　dell'Acqua e le altre nel tuo
+　cimitero.
+
+#### 2E0D14:198
+・Ogni volta che questa creatura
+　attacca, cerca nel tuo mazzo. Puoi
+　prendere una carta dell'Acqua,
+　mostrarla all'avversario e metterla
+　in mano. Poi mischia il tuo mazzo.
+
+#### 2E0D14:199
+・Ogni volta che questa creatura
+　attacca, puoi guardare uno scudo
+　dell'avversario. Poi rimettilo al suo
+　posto.
+
+#### 2E0D14:200
+・Innesco scudo
+・Riprendi in mano una carta dalla
+　tua zona del mana.
+
+#### 2E0D14:201
+・Quando metti questa creatura
+　nella zona di battaglia, riprendi in
+　mano una carta dalla tua zona del
+　mana. Poi l'avversario sceglie una
+　carta nella sua zona del mana e la
+　riprende in mano.
+
+#### 2E0D14:202
+・Bloccante
+・Questa creatura non pu{
+　attaccare.
+・Finch] tutte le carte nella tua
+　zona del mana sono dell'Acqua,
+　questa creatura ottiene +3000 di
+　potenza.
+
+#### 2E0D14:203
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　aggiungere una carta dalla mano ai
+　tuoi scudi a faccia in gi|. Se lo fai,
+　scegli un tuo scudo e mettilo in
+　mano. Non puoi usare l'"Innesco
+　scudo" di quello scudo.
+
+#### 2E0D14:204
+・Innesco scudo
+・Guarda la mano e gli scudi
+　dell'avversario. Poi rimetti gli scudi
+　al loro posto.
+
+#### 2E0D14:205
+・Rottura doppia
+
+#### 2E0D14:206
+・Evoluzione: mettila su un tuo
+　Ghost.
+・Ogni volta che un'altra tua
+　creatura dell'Oscurit[ sta per
+　andare dalla zona di battaglia al
+　tuo cimitero, puoi invece
+　riprenderla in mano.
+
+#### 2E0D14:207
+・Ogni volta che questa creatura
+　attacca, puoi riprendere in mano
+　una creatura dell'Oscurit[ dal tuo
+　cimitero.
+
+#### 2E0D14:208
+・Sterminatore
+・Questa creatura ottiene +1000 di
+　potenza per ogni altra creatura
+　dell'Oscurit[ che hai nella zona di
+　battaglia.
+
+#### 2E0D14:209
+・Scegli un numero qualsiasi di tuoi
+　scudi e mettili in mano. Non puoi
+　usare l'"Innesco scudo" di quegli
+　scudi.
+
+#### 2E0D14:211
+・Quando metti questa creatura
+　nella zona di battaglia, scegli un
+　tuo scudo e mettilo in mano. Non
+　puoi usare l'"Innesco scudo" di
+　quello scudo.
+
+#### 2E0D14:212
+・Innesco scudo
+・Non puoi lanciare questa magia se
+　non distruggi una tua creatura
+　dell'Oscurit[ nella zona di
+　battaglia.
+・Riprendi in mano una creatura
+　dalla tua zona del mana.
+
+#### 2E0D14:213
+・Finch] tutte le carte nella tua
+　zona del mana sono dell'Oscurit[,
+　questa creatura ottiene +2000 di
+　potenza.
+
+#### 2E0D14:214
+・Sterminatore
+
+#### 2E0D14:215
+・Quando questa creatura va dalla
+　zona di battaglia al tuo cimitero,
+　puoi riprendere in mano una
+　creatura dalla tua zona del mana.
+
+#### 2E0D14:216
+・Ogni tua creatura nella zona di
+　battaglia ottiene "Rottura doppia"
+　fino alla fine del turno.
+・Scegli un tuo scudo e mettilo nel
+　tuo cimitero.
+
+#### 2E0D14:217
+・Rottura doppia
+・Questa creatura ottiene +1000 di
+　potenza per ogni altra creatura
+　del Fuoco che hai nella zona di
+　battaglia.
+・Questa creatura pu{ attaccare
+　creature stappate.
+
+#### 2E0D14:218
+・Evoluzione: mettila su un tuo
+　Armored Dragon.
+・Rottura doppia
+・Ogni altra tua creatura del Fuoco
+　ha "Attaccante potente +2000".
+
+#### 2E0D14:219
+・Rottura doppia
+
+#### 2E0D14:220
+・Ogni volta che questa creatura
+　attacca, puoi mettere una carta
+　dalla tua zona del mana nel tuo
+　cimitero. Se lo fai, questa
+　creatura ottiene "Attaccante
+　potente +3000" e "Rottura
+　doppia" fino alla fine del turno.
+
+#### 2E0D14:221
+・Se tutte le carte nella tua zona
+　del mana sono del Fuoco, ogni tua
+　creatura nella zona di battaglia
+　ottiene "Rottura doppia" e
+　"Attaccante potente +4000" fino
+　alla fine del turno.
+
+#### 2E0D14:222
+・Ogni volta che questa creatura
+　attacca, puoi distruggere una
+　creatura dell'avversario con
+　potenza 2000 o meno.
+
+#### 2E0D14:223
+・Ogni volta che questa creatura
+　attacca, metti una carta non del
+　Fuoco dalla tua zona del mana nel
+　tuo cimitero. Poi l'avversario
+　sceglie una carta non del Fuoco
+　nella sua zona del mana e la mette
+　nel suo cimitero.
+
+#### 2E0D14:224
+・Distruggi tutte le creature
+　dell'avversario con potenza 3000
+　o meno.
+・Scegli un tuo scudo e mettilo nel
+　tuo cimitero.
+
+#### 2E0D14:226
+・Finch] tutte le carte nella tua
+　zona del mana sono del Fuoco,
+　questa creatura ottiene +2000 di
+　potenza.
+
+#### 2E0D14:227
+・Questa creatura non pu{
+　attaccare finch] l'avversario ha
+　pi| creature di te nella zona di
+　battaglia.
+
+#### 2E0D14:228
+・Innesco scudo
+・Distruggi una creatura con
+　potenza 6000 o meno.
+・Scegli un tuo scudo e mettilo nel
+　tuo cimitero.
+
+#### 2E0D14:229
+・Rottura doppia
+・Ogni volta che questa creatura
+　attacca, riprendi in mano tutte le
+　creature dalla tua zona del mana.
+
+#### 2E0D14:230
+・Evoluzione: mettila su un tuo Giant
+　Insect.
+・Ogni volta che un'altra tua
+　creatura della Natura sta per
+　andare dalla zona di battaglia al
+　tuo cimitero, invece mettila nella
+　tua zona del mana.
+
+#### 2E0D14:231
+・Rottura doppia
+・Questa creatura non pu{
+　attaccare le creature.
+
+#### 2E0D14:232
+・Ogni volta che questa creatura
+　attacca, puoi mettere una carta
+　della Natura dal tuo cimitero nella
+　tua zona del mana.
+
+#### 2E0D14:233
+・Scegli un numero qualsiasi di tuoi
+　scudi e mettili nella tua zona del
+　mana.
+
+#### 2E0D14:234
+・Questa creatura ottiene +1000 di
+　potenza per ogni altra tua
+　creatura della Natura nella zona di
+　battaglia.
+・Questa creatura non pu{ essere
+　bloccata da creature con potenza
+　4000 o meno.
+
+#### 2E0D14:235
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　scegliere una creatura evoluzione
+　dell'avversario nella zona di
+　battaglia e mettere la carta in
+　cima a quella creatura nel cimitero
+　dell'avversario.
+
+#### 2E0D14:236
+・Innesco scudo
+・Aggiungi una carta dalla tua zona
+　del mana ai tuoi scudi a faccia in
+　gi|.
+
+#### 2E0D14:237
+・Finch] tutte le carte nella tua
+　zona del mana sono della Natura,
+　questa creatura ottiene +3000 di
+　potenza e ha "Rottura doppia".
+
+#### 2E0D14:238
+・Attaccante potente +3000
+
+#### 2E0D14:239
+・Ogni volta che questa creatura
+　attacca, riprendi in mano una
+　carta dalla tua zona del mana.
+
+#### 2E0D14:240
+・Innesco scudo
+・Riprendi in mano una creatura che
+　costa 6 o pi| dalla tua zona del
+　mana.
+
+#### 2E0D14:241
+・Rottura doppia
+・Quando metti questa creatura
+　nella zona di battaglia, tappa una
+　creatura dell'avversario nella zona
+　di battaglia per ogni carta della
+　Luce stappata nella tua zona del
+　mana.
+
+#### 2E0D14:242
+・Evoluzione: mettila su un tuo
+　Angel Command.
+・Rottura doppia
+・I giocatori possono lanciare solo
+　magie della Luce.
+
+#### 2E0D14:243
+・Questa creatura pu{ attaccare
+　creature dell'Oscurit[ stappate.
+・Questa creatura non pu{
+　attaccare i giocatori.
+
+#### 2E0D14:244
+・Quando questa creatura sta per
+　essere distrutta, invece aggiungila
+　ai tuoi scudi a faccia in gi|.
+
+#### 2E0D14:245
+・Innesco scudo
+・Fino all'inizio del tuo prossimo
+　turno, ogni tua creatura nella
+　zona di battaglia ottiene
+　"Bloccante".
+
+#### 2E0D14:246
+・Rottura doppia
+・Ogni altra creatura della Luce
+　nella zona di battaglia ottiene
+　+2000 di potenza.
+
+#### 2E0D14:247
+・I giocatori non possono usare
+　l'"Innesco scudo" delle carte
+　dell'Oscurit[.
+
+#### 2E0D14:248
+・Bloccante
+・Ogni creatura dell'Oscurit[ costa
+　2 in pi| da evocare e ogni magia
+　dell'Oscurit[ costa 2 in pi| da
+　lanciare.
+
+#### 2E0D14:249
+・Ogni volta che un'altra creatura
+　viene messa nella zona di
+　battaglia, puoi pescare una carta.
+
+#### 2E0D14:250
+・Tappa tutte le creature nella zona
+　di battaglia tranne quelle della
+　Luce.
+
+#### 2E0D14:251
+・Innesco scudo
+
+#### 2E0D14:252
+・Innesco scudo
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　scegliere una creatura
+　dell'avversario nella zona di
+　battaglia e tapparla.
+
+#### 2E0D14:253
+・Questa creatura non pu{ essere
+　attaccata o bloccata da creature
+　dell'Oscurit[.
+
+#### 2E0D14:254
+・Bloccante
+・Questa creatura non pu{
+　attaccare i giocatori.
+
+#### 2E0D14:255
+・Alla fine del turno, stappa tutte le
+　tue creature nella zona di
+　battaglia.
+
+#### 2E1EAC:000
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　riprendere in mano tutti gli Angel
+　Command e tutti i Demon Command
+　dal tuo cimitero.
+・Ogni Angel Command e ogni Demon
+　Command nella zona di battaglia
+　ottiene +2000 di potenza.
+
+#### 2E1EAC:001
+・Evoluzione: mettila su un tuo
+　Cyber Virus.
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　pescare 3 carte.
+
+#### 2E1EAC:002
+・Ogni volta che questa creatura
+　attacca, puoi scegliere una carta
+　nella zona del mana dell'avversario
+　e farla tornare nella sua mano.
+
+#### 2E1EAC:003
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　rivelare le prime 5 carte del tuo
+　mazzo. Metti in mano tutte quelle
+　della Luce e dell'Oscurit[ e le altre
+　nel tuo cimitero.
+
+#### 2E1EAC:004
+・Per ogni creatura dell'Oscurit[ che
+　hai nella zona di battaglia, puoi
+　scegliere una creatura
+　dell'avversario e farla tornare
+　nella sua mano.
+・Per ogni creatura della Luce che
+　hai nella zona di battaglia, puoi
+　scegliere una carta nella zona del
+　mana dell'avversario e farla
+　tornare nella sua mano.
+
+#### 2E1EAC:005
+・Innesco scudo
+・Bloccante
+
+#### 2E1EAC:006
+・Ogni creatura della Luce e
+　dell'Oscurit[ nella zona di
+　battaglia ottiene +1000 di
+　potenza.
+
+#### 2E1EAC:007
+・Innesco scudo
+
+#### 2E1EAC:008
+・Bloccante
+・Questa creatura non pu{
+　attaccare.
+
+#### 2E1EAC:009
+・Riprendi in mano fino a 2 carte
+　dalla tua zona del mana.
+
+#### 2E1EAC:010
+・Evoluzione: mettila su un tuo
+　Demon Command.
+・Rottura doppia
+・Quando metti questa creatura
+　nella zona di battaglia, distruggi
+　tutte le creature tranne quelle
+　dell'Oscurit[.
+
+#### 2E1EAC:011
+・Rottura doppia
+・Quando metti questa creatura
+　nella zona di battaglia, l'avversario
+　scarta una carta a caso dalla
+　mano per ogni altra creatura
+　dell'Oscurit[ che hai nella zona di
+　battaglia.
+
+#### 2E1EAC:012
+・Ogni Demon Command nella zona di
+　battaglia ottiene +2000 di
+　potenza e ha "Bloccante".
+
+#### 2E1EAC:013
+・Questa creatura pu{ attaccare
+　creature della Luce stappate.
+・Questa creatura non pu{
+　attaccare i giocatori.
+
+#### 2E1EAC:014
+・Distruggi fino a 2 creature
+　dell'avversario.
+・Distruggi una tua creatura.
+
+#### 2E1EAC:015
+・Ogni creatura della Luce costa 2
+　in pi| da evocare e ogni magia
+　della Luce costa 2 in pi| da
+　lanciare.
+
+#### 2E1EAC:016
+・Ogni volta che un'altra creatura
+　viene distrutta, puoi pescare una
+　carta.
+
+#### 2E1EAC:017
+・Innesco scudo
+・Quando metti questa creatura
+　nella zona di battaglia, l'avversario
+　scarta una carta a caso dalla
+　mano.
+
+#### 2E1EAC:018
+・I giocatori non possono usare
+　l'"Innesco scudo" delle carte della
+　Luce.
+
+#### 2E1EAC:019
+・L'avversario sceglie e scarta una
+　carta dalla mano per ogni creatura
+　della Luce che ha nella zona di
+　battaglia.
+
+#### 2E1EAC:020
+・Innesco scudo
+
+#### 2E1EAC:021
+・Ogni altra creatura dell'Oscurit[
+　nella zona di battaglia ottiene
+　+2000 di potenza.
+
+#### 2E1EAC:022
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　riprendere in mano un Living Dead
+　dal tuo cimitero.
+
+#### 2E1EAC:023
+・Questa creatura non pu{ essere
+　attaccata o bloccata da creature
+　della Luce.
+
+#### 2E1EAC:024
+・Metti un numero qualsiasi di carte
+　dalla tua zona del mana nel tuo
+　cimitero. Poi pesca altrettante
+　carte.
+
+#### 2E1EAC:025
+・Rottura doppia
+・Quando metti questa creatura
+　nella zona di battaglia, distruggi
+　tutte le creature della Luce con
+　potenza 4000 o meno.
+
+#### 2E1EAC:026
+・Evoluzione: mettila su un tuo Rock
+　Beast.
+・Rottura doppia
+・Quando metti questa creatura
+　nella zona di battaglia, puoi
+　distruggere una creatura
+　dell'avversario con potenza 3000
+　o meno.
+
+#### 2E1EAC:027
+・Ogni Demon Command nella zona di
+　battaglia ha "Attaccante potente
+　+4000" e "Rottura doppia".
+
+#### 2E1EAC:028
+・Innesco scudo
+・Quando metti questa creatura
+　nella zona di battaglia, distruggi
+　tutte le creature con potenza
+　1000.
+
+#### 2E1EAC:029
+・Scarta un numero qualsiasi di
+　carte dalla mano. Poi scegli
+　altrettante tue creature nella
+　zona di battaglia. Ognuna di loro
+　ottiene "Rottura doppia" fino alla
+　fine del turno.
+
+#### 2E1EAC:030
+・Ogni creatura della Luce costa 1 in
+　pi| da evocare e ogni magia della
+　Luce costa 1 in pi| da lanciare.
+
+#### 2E1EAC:031
+・Fino alla fine del turno, ogni tua
+　creatura nella zona di battaglia
+　ottiene "Mentre attacca, questa
+　creatura ottiene +1000 di potenza
+　per ogni carta dell'Oscurit[ nella
+　tua zona del mana".
+
+#### 2E1EAC:032
+・Ogni Armored Dragon nella zona di
+　battaglia ottiene +1000 di
+　potenza.
+
+#### 2E1EAC:033
+・Finch] hai una creatura
+　dell'Oscurit[ nella zona di
+　battaglia, questa creatura ottiene
+　+2000 di potenza.
+
+#### 2E1EAC:034
+・Innesco scudo
+
+#### 2E1EAC:035
+・Evoluzione: mettila su un tuo
+　Horned Beast.
+・Rottura doppia
+・Quando metti questa creatura
+　nella zona di battaglia, cerca nel
+　tuo mazzo. Puoi prendere una
+　creatura della Natura, mostrarla
+　all'avversario e metterla in mano.
+　Poi mischia il tuo mazzo.
+
+#### 2E1EAC:036
+・Ogni Angel Command nella zona di
+　battaglia ottiene "Attaccante
+　potente +4000".
+
+#### 2E1EAC:037
+・Rottura doppia
+・Questa creatura non pu{ essere
+　bloccata da creature dell'Oscurit[.
+
+#### 2E1EAC:038
+・Aggiungi la prima carta del tuo
+　mazzo ai tuoi scudi a faccia in gi|.
+
+#### 2E1EAC:039
+・Ogni tua creatura nella zona di
+　battaglia ottiene +1000 di
+　potenza fino alla fine del turno
+　per ogni creatura della Luce che
+　hai nella zona di battaglia.
+
+#### 2E1EAC:040
+・Ogni volta che questa creatura
+　attacca, puoi distruggere un'altra
+　tua creatura. Se lo fai, questa
+　creatura ottiene +2000 di
+　potenza e "Rottura doppia" fino
+　alla fine del turno.
+
+#### 2E1EAC:041
+・Ogni creatura dell'Oscurit[ costa 1
+　in pi| da evocare e ogni magia
+　dell'Oscurit[ costa 1 in pi| da
+　lanciare.
+
+#### 2E1EAC:042
+・Innesco scudo
+・Questa creatura ottiene +1000 di
+　potenza per ogni scudo che hai.
+
+#### 2E1EAC:043
+・Finch] hai una creatura della Luce
+　nella zona di battaglia, questa
+　creatura ottiene +2000 di
+　potenza.
+
+#### 2E1EAC:044
+・Innesco scudo
+
+#### 2E1EAC:045
+・Evoluzione: mettila su un tuo
+　Human.
+・Rottura doppia
+・Mentre attacca, questa creatura
+　ottiene +1000 di potenza per ogni
+　altra creatura del Fuoco nella
+　zona di battaglia.
+
+#### 2E3DE4:000
+Casa di <CMD 0A>. Qui puoi
+modificare i mazzi o salvare.
+
+#### 2E3DE4:001
+C'\ un torneo in corso! Vinci 5 turni
+e conquista il titolo!
+
+#### 2E3DE4:002
+Buste in vendita! Puoi anche
+scegliere un avversario e duellare.
+
+#### 2E3DE4:003
+Duelli e scambi via cavo, e opzioni di
+gioco.
+
+#### 2E3DE4:004
+Modifica i tuoi mazzi.
+
+#### 2E3DE4:005
+Guarda i risultati dei tuoi duelli.
+
+#### 2E3DE4:006
+Sovrascrivi il salvataggio con i dati
+attuali.
+
+#### 2E3DE4:007
+Torna al menu principale.
+
+#### 2E3DE4:008
+Sovrascrivere i dati. Va bene?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:009
+Vuoi partecipare al torneo?
+L'iscrizione costa 300 DP.
+
+#### 2E3DE4:010
+Torna al menu principale.
+
+#### 2E3DE4:011
+Vuoi affrontare il torneo?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:012
+Mi spiace, non hai abbastanza DP.
+Guadagnane un po' nei duelli liberi!
+
+#### 2E3DE4:013
+Ciao! Vuoi comprare delle buste con i
+DP?
+
+#### 2E3DE4:014
+Duella con chi vuoi nello spazio duelli
+del negozio!
+
+#### 2E3DE4:015
+Torna al menu principale.
+
+#### 2E3DE4:016
+Duella con gli amici usando un cavo
+Game Link!
+
+#### 2E3DE4:017
+Scambia le carte usando un cavo
+Game Link!
+
+#### 2E3DE4:018
+Leggi come si gioca o cambia le
+opzioni.
+
+#### 2E3DE4:019
+Torna al menu principale.
+
+#### 2E3DE4:020
+Scegli cosa mostra prima il tasto L.
+Ora: prima <CMD 0C>
+
+#### 2E3DE4:021
+Guarda le regole base di Duel
+Masters.
+
+#### 2E3DE4:022
+Leggi i consigli per creare un mazzo.
+
+#### 2E3DE4:023
+Scegli la velocit[ del computer.
+{@32}Alta{@80}Media{@128}Bassa
+
+#### 2E3DE4:024
+Un mazzo ha esattamente 40 carte.
+N] pi|, n] meno!<wait>
+Puoi mettere fino a 4 copie della
+stessa carta in un mazzo.<wait>
+Cerca di non superare le 3 civilt[ in
+un mazzo.<wait>
+Con troppe civilt[, rischi di non
+poter usare<wait>
+le carte che ti servono al momento
+giusto!<wait>
+Le creature sono le stelle del duello!
+Non mettere troppe magie.<wait>
+Le magie sono potenti, ma senza
+creature non si vince un duello!<wait>
+Mescola bene carte economiche e
+costose.<wait>
+Con sole carte economiche, resterai
+senza forze a fine duello!<wait>
+Con sole carte costose,<wait>
+l'avversario ti travolger[ prima che
+tu possa muoverti!<wait>
+Battuto un rivale, puoi vedere il suo
+mazzo quando modifichi il tuo.<wait>
+Studia i mazzi dei tuoi rivali e impara
+da loro!
+
+#### 2E3DE4:025
+Duel Masters
+
+#### 2E3DE4:026
+Duel Masters Set 1. Pieno di carte
+fondamentali!
+
+#### 2E3DE4:027
+Master of Evolution
+
+#### 2E3DE4:028
+Arrivano le creature evoluzione!
+Duelli pi| veloci che mai!
+
+#### 2E3DE4:029
+Master of Destruction
+
+#### 2E3DE4:030
+Pi| forza ai mazzi monocolore!
+Ribalta il duello con gli scudi!
+
+#### 2E3DE4:031
+Challenge of Black Shadow
+
+#### 2E3DE4:032
+Luce contro Oscurit[! Arrivano
+creature con Innesco scudo!
+
+#### 2E3DE4:033
+Comprare questa busta?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:034
+Mi spiace, non hai abbastanza DP.
+Vinci duelli per ottenerne!
+
+#### 2E3DE4:035
+Scegli l'avversario. A: conferma B:
+torna al negozio
+
+#### 2E3DE4:041
+Saruyama
+
+#### 2E3DE4:046
+Eh eh, facciamo un duello di fuoco!
+
+#### 2E3DE4:047
+Niente male! Ma neanch'io mi arrendo
+facilmente!
+
+#### 2E3DE4:048
+Vai! Sono in forma! Ancora un punto!
+
+#### 2E3DE4:049
+Wow! Che forza! La prossima volta
+vinco io. Sfidami ancora!
+
+#### 2E3DE4:050
+Eh eh, alla fine ho vinto io! Che
+divertimento! Duelliamo ancora!
+
+#### 2E3DE4:051
+Riuscirai almeno a divertirmi un po'?
+
+#### 2E3DE4:052
+Niente male... Forse posso
+aspettarmi qualcosa.
+
+#### 2E3DE4:053
+Cerca di non deludermi troppo.
+
+#### 2E3DE4:054
+Niente male... La prossima volta ti
+mostrer{ qualcosa in pi|.
+
+#### 2E3DE4:055
+Per me non eri altro che un gradino
+da salire...
+
+#### 2E3DE4:056
+Ti mostrer{ l'inferno!!
+
+#### 2E3DE4:057
+Tu... Mi hai fatto arrabbiare. Faresti
+meglio a prepararti...
+
+#### 2E3DE4:058
+Hyahahahaha! Ti schiaccer{ proprio
+cos^!
+
+#### 2E3DE4:059
+Ngh! Ho abbassato la guardia...
+
+#### 2E3DE4:060
+Be', per un pesce piccolo te la sei
+cavata bene.
+
+#### 2E3DE4:061
+Mimi non perder[! Il mio mazzo
+Pretty ti far[ a pezzettini♡
+
+#### 2E3DE4:062
+Ehi, piccoletto... Preparati al
+peggio...
+
+#### 2E3DE4:063
+Ancora un punto solo! Forza, Mimi!
+
+#### 2E3DE4:064
+Nooo, Mimi ha perso! Niente male,
+<CMD 0A>♡
+
+#### 2E3DE4:065
+Evvai, ha vinto Mimi! Anche tu eri
+piuttosto forte!
+
+#### 2E3DE4:066
+Nessuno pu{ battere il mio mazzo!
+
+#### 2E3DE4:067
+Accidenti! } stata solo fortuna!
+
+#### 2E3DE4:068
+Ahahah! Troppo facile! Ancora un
+punto e vinco!
+
+#### 2E3DE4:069
+Ngh! Niente da fare... Per vincere mi
+serve un mazzo pi| forte!
+
+#### 2E3DE4:070
+Eh eh... Ho vinto! Ho vinto! Questo
+mazzo \ forte davvero!
+
+#### 2E3DE4:071
+Ti far{ vedere che non sono una
+scimmia! Kikki-kiiiih!
+
+#### 2E3DE4:072
+Mukkiiih! Non \ ancora finita!
+
+#### 2E3DE4:073
+Kikikiki! Ancora un punto e vinco!
+
+#### 2E3DE4:074
+Mukikikikiii! Sei forte!
+
+#### 2E3DE4:075
+Ukikii! Guarda quant'\ forte il mio
+mazzo Natura!
+
+#### 2E3DE4:076
+Hmpf. Vediamo quanto vali...
+
+#### 2E3DE4:077
+Hmpf. Non penserai mica di vincere
+cos^, vero?
+
+#### 2E3DE4:078
+Che succede? Fai sul serio!
+
+#### 2E3DE4:079
+Ngh... Non ci credo, ho perso!
+
+#### 2E3DE4:080
+Be', pi| o meno come mi aspettavo.
+
+#### 2E3DE4:081
+Nyoro! Non potrai mai battermi! Te
+lo dimostro subito!
+
+#### 2E3DE4:082
+Hmpf, goditela finch] puoi.
+
+#### 2E3DE4:083
+Eh eh, arrenditi finch] puoi. Non hai
+pi| speranze!
+
+#### 2E3DE4:084
+Oggi hai vinto tu, ma la prossima
+volta ti batto di sicuro!
+
+#### 2E3DE4:085
+Visto? Proprio come dicevo! Non puoi
+battermi! Nyoro~
+
+#### 2E3DE4:086
+Non sono molto sicuro, ma ci
+prover{! Vacci piano, per favore!
+
+#### 2E3DE4:087
+Wow, sei forte davvero... Non posso
+farmi mettere sotto!
+
+#### 2E3DE4:088
+Fiuu, c'\ mancato poco! Sono
+riuscito a fare un punto!
+
+#### 2E3DE4:089
+Uffa, alla fine non ce l'ho fatta...
+
+#### 2E3DE4:090
+Eh? Ho vinto!? Evviva, ce l'ho fatta!
+
+#### 2E3DE4:091
+Fammi vedere quanto \ forte chi ha
+vinto il torneo!
+
+#### 2E3DE4:092
+Niente male davvero!
+
+#### 2E3DE4:093
+Che succede? Chi ha vinto il torneo
+\ tutto qui?
+
+#### 2E3DE4:094
+Riuscire a battermi... Degno di chi ha
+vinto il torneo.
+
+#### 2E3DE4:095
+...Che delusione. La tua vittoria al
+torneo \ stata solo fortuna.
+
+#### 2E3DE4:096
+Hai vinto il duello libero! <CMD 0A>
+ottiene 200 DP!
+
+#### 2E3DE4:097
+Hai vinto il duello libero! <CMD 0A>
+ottiene 100 DP!
+
+#### 2E3DE4:098
+Turno 1: via!
+
+#### 2E3DE4:099
+Si passa al turno 2!
+
+#### 2E3DE4:100
+Si passa al turno 3!
+
+#### 2E3DE4:101
+Semifinale del torneo!
+
+#### 2E3DE4:102
+Finale del torneo!
+
+#### 2E3DE4:103
+Fuori al turno 1. Peccato. Andr[
+meglio la prossima volta!<wait>
+<CMD 0A> ottiene 250 DP di
+premio!
+
+#### 2E3DE4:104
+Fuori al turno 2. Peccato. Andr[
+meglio la prossima volta!<wait>
+<CMD 0A> ottiene 500 DP di
+premio!
+
+#### 2E3DE4:105
+Fuori al turno 3. Peccato. Andr[
+meglio la prossima volta!<wait>
+<CMD 0A> ottiene 750 DP di
+premio!
+
+#### 2E3DE4:106
+Fuori in semifinale. Che peccato!
+C'eri quasi!<wait>
+<CMD 0A> ottiene 1000 DP di
+premio!
+
+#### 2E3DE4:107
+Fuori in finale. A un passo dal titolo!<wait>
+<CMD 0A> ottiene 1250 DP di
+premio!
+
+#### 2E3DE4:108
+Hai vinto il torneo! Congratulazioni!<wait>
+<CMD 0A> ottiene 3000 DP di
+premio!
+
+#### 2E3DE4:109
+Hai vinto il torneo! Il titolo \ tuo!!<wait>
+Il Set 2, Master of Evolution, \ ora
+nei negozi di carte!<wait>
+Feroci creature evoluzione
+renderanno i duelli pi| veloci!!
+
+#### 2E3DE4:110
+Hai vinto il torneo! Il titolo \ tuo!!<wait>
+Il Set 3, Master of Destruction, \
+ora nei negozi di carte!<wait>
+Controlla la zona degli scudi e
+afferra la vittoria!!
+
+#### 2E3DE4:111
+Hai vinto il torneo! Il titolo \ tuo!!<wait>
+Ottieni Valborg come premio per la
+vittoria!
+
+#### 2E3DE4:112
+Hai vinto il torneo! Il titolo \ tuo!!<wait>
+Arriva un nuovo duellante, Rekuta!
+Sfidalo nei duelli liberi del negozio!
+
+#### 2E3DE4:113
+Hai vinto il torneo! Il titolo \ tuo!!<wait>
+Arriva un nuovo duellante, Knight!
+Sfidalo nei duelli liberi del negozio!
+
+#### 2E3DE4:114
+Hai vinto il torneo! Il titolo \ tuo!!<wait>
+Perfeziona il mazzo e sfida gli amici
+via cavo!!
+
+#### 2E3DE4:115
+Va bene cos^?
+{@32}S^{@80}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:116
+<CMD 0A> ottiene anche 2 buste!
+
+#### 2E3DE4:117
+Mazzo Super Rush Natura e Fuoco:
+attacca veloce e duro!
+
+#### 2E3DE4:118
+Fuoco e Oscurit[: distruzione!
+Spazzer{ via ogni creatura nemica!
+
+#### 2E3DE4:119
+Acqua e Oscurit[: controllo della
+mano! Non farai quello che vuoi!
+
+#### 2E3DE4:120
+Luce e Acqua: mazzo superdifesa!
+Controllo il campo e ti logoro!
+
+#### 2E3DE4:121
+Mazzo Creature Giganti Natura e
+Luce: un solo gran colpo e via!
+
+#### 2E3DE4:122
+Quante <CMD 0A> nel mazzo?
+{@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+
+#### 2E3DE4:123
+Finire di modificare il mazzo?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:124
+Il mazzo deve avere 40 carte.<wait>
+Ripristinarlo e tornare indietro?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:126
+Quante copie di <CMD 0A> dai?
+{@16}0{@40}1{@64}2{@88}3{@112}4
+
+#### 2E3DE4:127
+Va bene questa carta?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:128
+Annullare lo scambio?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:129
+In attesa dell'altro giocatore...
+
+#### 2E3DE4:130
+Lo scambio \ stato annullato. Premi
+A per tornare al Centro DM.
+
+#### 2E3DE4:131
+Va bene questo scambio?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:132
+Lo scambio \ stato annullato. Premi
+A per tornare alla scelta.
+
+#### 2E3DE4:133
+Scambio in corso...
+
+#### 2E3DE4:134
+Scambio completato! Dati salvati.<wait>
+Fare un altro scambio?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:136
+Scegli l'avversario.
+
+#### 2E3DE4:137
+Cos^ tu sei <CMD 0A>! Non vedo
+l'ora di vederti duellare!
+
+#### 2E3DE4:138
+Ahahah! Un attacco magnifico! Non
+mi emozionavo cos^ da una vita!
+
+#### 2E3DE4:139
+Che c'\, che c'\? Non sar[ mica
+tutto qui?
+
+#### 2E3DE4:140
+Magnifico! Un gran bel duello! Il mio
+Shobu far[ meglio a stare attento!
+
+#### 2E3DE4:141
+Un duello niente male! Il mio Shobu
+far[ meglio a stare attento!
+
+#### 2E3DE4:142
+Creare questo mazzo?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:143
+In quale spazio va il mazzo?
+{@}1{@}2{@}3<CMD 06 03 02 08 02 0D 02>
+
+#### 2E3DE4:144
+Creato il mazzo <CMD 0A> nello
+spazio <CMD 0B>.
+
+#### 2E3DE4:145
+Usarla come asso nella manica?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:146
+Non usarla pi| come asso?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:147
+Bolshack Go
+
+#### 2E3DE4:148
+Red Guided
+
+#### 2E3DE4:151
+White Out
+
+#### 2E3DE4:156
+Amber Prison
+
+#### 2E3DE4:157
+Black Out
+
+#### 2E3DE4:159
+Super Pretty
+
+#### 2E3DE4:160
+Hyper Pretty
+
+#### 2E3DE4:164
+Spell Chaser
+
+#### 2E3DE4:165
+White Fire
+
+#### 2E3DE4:167
+Monkey Mountain
+
+#### 2E3DE4:168
+{^64}Gorilla Mtn.
+
+#### 2E3DE4:169
+Baboon Mountain
+
+#### 2E3DE4:170
+Humbaba Mountain
+
+#### 2E3DE4:171
+Magma Drop
+
+#### 2E3DE4:173
+Shaper Blue
+
+#### 2E3DE4:174
+Bounce Beat
+
+#### 2E3DE4:175
+Jamila Poison
+
+#### 2E3DE4:176
+Jamila Viper
+
+#### 2E3DE4:177
+Jamila Venom
+
+#### 2E3DE4:178
+Jamila Nox
+
+#### 2E3DE4:187
+Vai! Bolshack Dragon!
+
+#### 2E3DE4:188
+Vai! Valborg!
+
+#### 2E3DE4:189
+Vai! Valborg!
+
+#### 2E3DE4:190
+Vai! Valborg!
+
+#### 2E3DE4:191
+Questo... \ il potere della luce.
+
+#### 2E3DE4:192
+Questa... \ la fine.
+
+#### 2E3DE4:193
+Resisterai a questo attacco...?
+
+#### 2E3DE4:194
+Va', Alcadeias.
+
+#### 2E3DE4:195
+I miei servi risorgono sempre!
+
+#### 2E3DE4:196
+Ti mostrer{ l'inferno!!
+
+#### 2E3DE4:197
+Si va in scena!
+
+#### 2E3DE4:198
+Hyahahahaha! Ti schiaccio!
+
+#### 2E3DE4:199
+King Depthcon ti spiaccicher[!
+
+#### 2E3DE4:200
+Fai il bravo e fatti calpestare!
+
+#### 2E3DE4:201
+Conto su di te, Dual Fang!
+
+#### 2E3DE4:202
+Conto su di te, Dual Fang!
+
+#### 2E3DE4:203
+Ahahahah! } deciso!
+
+#### 2E3DE4:204
+Questo \ il colpo di grazia!
+
+#### 2E3DE4:205
+Ahahaha! Pesci piccoli, spazzati via!
+
+#### 2E3DE4:206
+E con questo, partita chiusa!
+
+#### 2E3DE4:207
+Ukikikikikikikikikiiiiiiiii!
+
+#### 2E3DE4:208
+Ukikikii! Ecco la forza della Natura!
+
+#### 2E3DE4:209
+Mukiki! Temi il mazzo monocolore!
+
+#### 2E3DE4:210
+Riesci a stare dietro a Dash-Horn?
+
+#### 2E3DE4:211
+Che velocit[! Che potenza!
+
+#### 2E3DE4:212
+} ora di farla finita!
+
+#### 2E3DE4:213
+Ecco il mio attacco affilato!
+
+#### 2E3DE4:214
+Con questo \ finita per te!
+
+#### 2E3DE4:215
+Guhehe... Ti stritoler{ piano piano,
+nyoro~
+
+#### 2E3DE4:216
+Ih ih... Cos^ fanno i serpenti!
+
+#### 2E3DE4:217
+Eh eh... Adoro mettere i bastoni tra
+le ruote.
+
+#### 2E3DE4:218
+Forza, forza! Soffri! Soffri!
+
+#### 2E3DE4:219
+Ehm... Questa qui... forse?
+
+#### 2E3DE4:220
+Posso farcela anch'io!
+
+#### 2E3DE4:221
+Dovrebbe essere giusto... credo!
+
+#### 2E3DE4:222
+Crystal Paladi... Eh? Lancer?
+
+#### 2E3DE4:223
+Eh eh. Ecco come si usa un asso
+nella manica.
+
+#### 2E3DE4:224
+Lo sai quanto fa paura questa...?
+
+#### 2E3DE4:225
+Bloccanti fastidiosi, fatevi da parte.
+
+#### 2E3DE4:226
+E ora la partita \ finita. Holy Awe!
+
+#### 2E3DE4:227
+E ora entra in scena Valborg! Che
+cosa farai?
+
+#### 2E3DE4:228
+Bene, \ ora di chiudere la partita.
+
+#### 2E3DE4:229
+La potenza non \ tutto.
+
+#### 2E3DE4:230
+Ecco il mio asso nella manica!
+
+#### 2E3DE4:231
+Dati salvati.
+
+#### 2E3DE4:233
+Va bene questo nome?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E3DE4:234
+Modifica un mazzo con le carte del
+tuo album.
+
+#### 2E3DE4:235
+Crea un nuovo mazzo con le carte
+del tuo album.
+
+#### 2E3DE4:236
+Cambia il nome del mazzo.
+
+#### 2E3DE4:237
+Scegli 1 carta del mazzo come asso
+nella manica.
+
+#### 2E3DE4:238
+Imposta il messaggio per il tuo asso
+nella manica.
+
+#### 2E3DE4:239
+Cambia il colore dell'etichetta.
+
+#### 2E3DE4:240
+Scegli il colore con la pulsantiera + e
+conferma con A.
+
+#### 2E3DE4:241
+Svuota questo mazzo. Un mazzo
+svuotato non si pu{ ripristinare.
+
+#### 2E3DE4:242
+Svuotare questo mazzo?
+{@}S^{@}No<CMD 18 03 02 09 02>
+
+#### 2E3DE4:243
+Guarda le carte che hai raccolto.
+
+#### 2E3DE4:244
+Guarda i mazzi dei tuoi rivali.
+
+#### 2E3DE4:245
+Leggi i consigli per creare un mazzo.
+
+#### 2E3DE4:246
+Un mazzo ha esattamente 40 carte.
+N] pi|, n] meno!<wait>
+Cerca di non superare le 3 civilt[ in
+un mazzo.<wait>
+Con pi| civilt[, rischi di non poter
+usare<wait>
+le carte che ti servono al momento
+giusto!<wait>
+Le creature sono le stelle del duello!
+Non mettere troppe magie.<wait>
+Le magie sono potenti, ma senza
+creature non si vince!<wait>
+Mescola bene carte economiche e
+costose.<wait>
+Con sole carte economiche, resterai
+senza forze a fine duello,<wait>
+e con sole carte costose l'avversario
+ti travolger[ prima che tu possa<wait>
+muoverti!<wait>
+Vinci un torneo e potrai vedere le
+ricette dei mazzi rivali!<wait>
+Studia i mazzi dei tuoi rivali e impara
+da loro!
+
+#### 2E3DE4:247
+Quante <CMD 0A> nel mazzo?
+{@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+
+#### 2E3DE4:248
+Quante <CMD 0A> nel mazzo?
+{@}0{@}1{@}2{@}3{@}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
+
+#### 2E3DE4:249
+Quante <CMD 0A> nel mazzo?
+{@}0{@}1{@}2{@}3{@}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
+
+#### 2E3DE4:250
+Quante <CMD 0A> nel mazzo?
+{@}0{@}1{@}2{@}3{@}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
+
+#### 2E3DE4:251
+Quante <CMD 0A> nel mazzo?
+{@}0{@}1{@}2{@}3{@}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
+
+#### 2E3DE4:252
+Quale schermata appare per prima?
+{@}Figura{@}Dati<CMD 17 03 02 0E 02>
+
+#### 2E3DE4:253
+Figura
+
+#### 2E3DE4:254
+Dati
+
+#### 2E3DE4:255
+Ecco il mio asso nella manica!
+
+#### 2E5F60:000
+Scegli 1 carta dalla mano da caricare come mana.
+
+#### 2E5F60:001
+Va bene questa carta?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:002
+Mettere <CMD 0A> nel mana?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:003
+Scegli 1 carta dalla mano che vuoi usare.
+
+#### 2E5F60:004
+Usare <CMD 0A>?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:005
+<CMD 0A> evoca
+<CMD 0B>!
+
+#### 2E5F60:006
+<CMD 0A> usa <CMD 0B>!
+
+#### 2E5F60:007
+Scegli 1 creatura in battaglia con cui attaccare.
+
+#### 2E5F60:008
+Attaccare con <CMD 0A>?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:009
+Scegli il bersaglio dell'attacco di
+<CMD 0A>.
+
+#### 2E5F60:010
+Attaccare questo scudo?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:011
+Attaccare <CMD 0A>?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:012
+<CMD 0A> attacca uno scudo. Scegli
+una creatura per bloccare.
+
+#### 2E5F60:013
+<CMD 0A> attacca <CMD 0B>.
+Scegli una creatura per bloccare.
+
+#### 2E5F60:014
+Bloccare con <CMD 0A>?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:015
+<CMD 0A> passa dagli scudi alla mano.
+
+#### 2E5F60:016
+<CMD 0A> passa dagli scudi alla mano.<wait>
+Usare l'Innesco scudo di <CMD 0A>?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:017
+<CMD 0A>: Innesco scudo attivato!
+
+#### 2E5F60:018
+Finire la fase di carica del mana?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:019
+Finire la fase principale?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:020
+Finire il turno?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:021
+Vuoi arrenderti?
+{@}S^{@}No<CMD 18 03 02 09 02>
+
+#### 2E5F60:022
+Morra cinese per decidere chi inizia.
+{@}Sasso{@}Forbici{@}Carta<CMD 06 02 02 07 02 0D 02>
+
+#### 2E5F60:023
+Vuoi il primo o il secondo turno?
+{@}Primo{@}Secondo<CMD 05 03 02 09 02>
+
+#### 2E5F60:024
+Inizia <CMD 0A>.
+
+#### 2E5F60:025
+Attacco a <CMD 0A>! Vince
+<CMD 0B>!
+
+#### 2E5F60:026
+<CMD 0A> non ha pi| carte nel mazzo.
+Vince <CMD 0B>!
+
+#### 2E5F60:027
+In attesa dell'avversario.
+
+#### 2E5F60:028
+Metti <CMD 0A> nel mana. Tasto B:
+annulla<F7>Scegli il mana per pagare il costo. A: scegli
+START: conferma
+
+#### 2E5F60:029
+Scegli il mana per pagare il costo. A: scegli
+START: conferma
+
+#### 2E5F60:030
+Va bene questo mana?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:031
+Scegli <CMD 0A> da far evolvere.
+
+#### 2E5F60:032
+Non blocchi. Va bene?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:033
+Stappare <CMD 0A>?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:034
+Stappare tutte le tue creature?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:035
+Usare l'abilit[ di <CMD 0A>?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:036
+<CMD 0A> torna dal cimitero alla mano.
+
+#### 2E5F60:037
+<CMD 0A> passa dal cimitero alla zona
+del mana.
+
+#### 2E5F60:038
+<CMD 0A> passa dal cimitero agli
+scudi.
+
+#### 2E5F60:039
+Scarta 1 carta dalla mano per riprendere in mano
+Gigastand dal cimitero.
+
+#### 2E5F60:040
+Hai scartato <CMD 0A> e Gigastand \
+tornato in mano.
+
+#### 2E5F60:041
+Ogni giocatore sceglie 2 carte nella propria zona
+del mana e le mette nel cimitero.
+
+#### 2E5F60:042
+Ogni giocatore sceglie 1 carta nella propria zona
+del mana e la mette nel cimitero.
+
+#### 2E5F60:043
+Riprendere in mano <CMD 0A>?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:044
+L'abilit[ di Jack Viper riporta <CMD 0A>
+dal cimitero alla mano.
+
+#### 2E5F60:045
+Riprendi in mano 1 creatura dalla tua zona del
+mana.
+
+#### 2E5F60:046
+<CMD 0A> torna in mano dalla zona del
+mana.
+
+#### 2E5F60:047
+Pescare una carta? Mazzo: <CMD 07>
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:048
+Scegli quante carte pesca Mongrel Man. Carte
+rimaste nel mazzo: <CMD 07>
+
+#### 2E5F60:049
+Va bene <CMD 07>?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:050
+<CMD 0A> passa dal cimitero al mana
+grazie a Gigamantis.
+
+#### 2E5F60:051
+Ci sono creature che devono attaccare.
+
+#### 2E5F60:052
+Scegli fino a 2 tue creature nella zona di
+battaglia.
+
+#### 2E5F60:053
+Scegli fino a 2 creature avversarie nella zona di
+battaglia.
+
+#### 2E5F60:054
+Scegli 1 tua creatura nella zona di battaglia.
+
+#### 2E5F60:055
+Scegli 1 creatura avversaria nella zona di
+battaglia e tappala.
+
+#### 2E5F60:056
+Scegli fino a 2 creature nella zona di battaglia.
+
+#### 2E5F60:057
+Scegli 1 carta dal tuo mazzo e aggiungila alla
+mano.
+
+#### 2E5F60:058
+Aggiungi alla mano 1 carta dal tuo mazzo.
+
+#### 2E5F60:059
+Pesca fino a 3 carte.
+
+#### 2E5F60:060
+Scegli quante carte pescare. Carte rimaste nel
+mazzo: <CMD 07>
+
+#### 2E5F60:061
+Carte pescate: <CMD 07>.
+
+#### 2E5F60:062
+Scegli 1 creatura nella zona di battaglia.
+
+#### 2E5F60:063
+Scegli 1 creatura avversaria nella zona di
+battaglia.
+
+#### 2E5F60:064
+Scegli 1 creatura nel tuo cimitero.
+
+#### 2E5F60:065
+Puoi controllare le carte.
+
+#### 2E5F60:066
+Finire il controllo?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:067
+<CMD 0A> torna in mano dal cimitero.
+
+#### 2E5F60:068
+Scegli 1 creatura avversaria non tappata nella
+zona di battaglia.
+
+#### 2E5F60:069
+Scegli 1 carta coperta dalla mano dell'avversario.
+
+#### 2E5F60:070
+<CMD 0A> va dalla mano al cimitero.
+
+#### 2E5F60:071
+Scegli 1 tua creatura nella zona di battaglia.
+
+#### 2E5F60:072
+Scegli 1 creatura avversaria nella zona di
+battaglia.
+
+#### 2E5F60:073
+Scegli 1 creatura avversaria con potenza 4000 o
+meno.
+
+#### 2E5F60:074
+Scegli 1 creatura avversaria con potenza 2000 o
+meno e distruggila.
+
+#### 2E5F60:075
+Scegli 1 tua creatura nella zona di battaglia.
+
+#### 2E5F60:076
+Scegli 1 creatura avversaria nella zona di
+battaglia.
+
+#### 2E5F60:077
+Scegli 1 tua creatura nella zona di battaglia.
+
+#### 2E5F60:078
+<CMD 0A> va dalla zona di battaglia
+alla zona del mana.
+
+#### 2E5F60:079
+Metti le prime 2 carte del tuo mazzo nella tua
+zona del mana.
+
+#### 2E5F60:080
+Scegli 1 creatura dal tuo mazzo e aggiungila alla
+mano.
+
+#### 2E5F60:081
+<CMD 0A> va dal mazzo alla mano.
+
+#### 2E5F60:082
+Cerca 1 magia nel mazzo e mettila in mano.
+
+#### 2E5F60:083
+Nessuna carta \ stata messa in mano.
+
+#### 2E5F60:084
+Scegli e guarda fino a 3 scudi dell'avversario.
+
+#### 2E5F60:085
+Tutta la mano \ stata scartata.
+
+#### 2E5F60:086
+Scegli 1 creatura avversaria con Bloccante e
+distruggila.
+
+#### 2E5F60:087
+Distrutte tutte le creature nella zona di battaglia
+con potenza 2000 o meno.
+
+#### 2E5F60:088
+Scegli 1 carta nella zona del mana avversaria e
+mettila nel cimitero.
+
+#### 2E5F60:089
+Scegli 1 carta dal mazzo e mettila nella zona del
+mana.
+
+#### 2E5F60:090
+<CMD 0A> va dal mazzo alla zona del
+mana.
+
+#### 2E5F60:091
+Scegli 1 magia nella tua zona del mana e aggiungila
+alla mano.
+
+#### 2E5F60:092
+<CMD 0A> torna in mano dalla zona del
+mana.
+
+#### 2E5F60:093
+Scegli 1 carta nella tua zona del mana e riprendila
+in mano.
+
+#### 2E5F60:094
+Scegli 1 carta dalla mano e mettila nella tua zona
+degli scudi.
+
+#### 2E5F60:095
+Metti una carta dalla mano nella zona degli scudi.
+
+#### 2E5F60:096
+Rivela le prime 4 carte del tuo mazzo; aggiungi
+alla mano quelle dell'Acqua.
+
+#### 2E5F60:097
+Metti in mano le carte dell'Acqua.
+
+#### 2E5F60:098
+In attesa dell'avversario.
+
+#### 2E5F60:099
+Scegli quante carte vuoi dai tuoi scudi.
+
+#### 2E5F60:100
+Va bene <CMD 07>?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:101
+Scudi messi in mano: <CMD 07>.
+
+#### 2E5F60:102
+Scegli 1 tua creatura dell'Oscurit[ nella zona di
+battaglia da distruggere.
+
+#### 2E5F60:103
+Scegli 1 creatura nella tua zona del mana da
+riprendere in mano.
+
+#### 2E5F60:104
+<CMD 0A> va dalla zona di battaglia al
+cimitero.
+
+#### 2E5F60:105
+<CMD 0A> torna in mano dalla zona del
+mana.
+
+#### 2E5F60:106
+Scegli 1 dei tuoi scudi e mettilo nel cimitero.
+
+#### 2E5F60:107
+Metti 1 scudo nel cimitero.
+
+#### 2E5F60:108
+Distrutte tutte le creature avversarie con
+potenza 3000 o meno.
+
+#### 2E5F60:109
+Scegli 1 creatura in battaglia con potenza 6000 o
+meno e distruggila.
+
+#### 2E5F60:110
+Scudi messi nella zona del mana: <CMD 07>.
+
+#### 2E5F60:111
+Scegli 1 carta nella tua zona del mana e mettila
+nella zona degli scudi.
+
+#### 2E5F60:112
+Metti <CMD 0A> dalla zona del mana
+negli scudi.
+
+#### 2E5F60:113
+Scegli 1 creatura con costo 6 o pi| nella tua zona
+del mana e riprendila in mano.
+
+#### 2E5F60:114
+Scegli fino a <CMD 07> creature avversarie nella zona di
+battaglia.
+
+#### 2E5F60:115
+Scegli fino a <CMD 07> carte nella zona del mana
+dell'avversario.
+
+#### 2E5F60:116
+Tornano in mano ai proprietari: <CMD 07> creature
+avversarie e <CMD 08> carte mana.
+
+#### 2E5F60:117
+Scegli fino a 2 carte nella tua zona del mana.
+
+#### 2E5F60:118
+Scegli fino a 2 creature avversarie nella zona di
+battaglia.
+
+#### 2E5F60:119
+Scegli 1 tua creatura nella zona di battaglia.
+
+#### 2E5F60:120
+L'avversario scarta tutta la mano.
+
+#### 2E5F60:121
+L'avversario sceglie e scarta carte: <CMD 07>.
+
+#### 2E5F60:122
+Scegli carte dalla mano da scartare: <CMD 07>.
+
+#### 2E5F60:123
+Scegli quante carte vuoi nella tua zona del mana.
+
+#### 2E5F60:124
+Carte mana messe nel cimitero: <CMD 07>. Carte pescate:
+<CMD 07>.
+
+#### 2E5F60:125
+Scegli quante carte vuoi scartare dalla mano.
+
+#### 2E5F60:126
+Scegli una tua creatura a cui dare Rottura doppia.
+
+#### 2E5F60:127
+La prima carta del mazzo si aggiunge agli scudi.
+
+#### 2E5F60:128
+Una carta \ finita nel cimitero.
+
+#### 2E5F60:129
+Una carta \ finita in cima al mazzo.
+
+#### 2E5F60:130
+Scegli una carta.
+
+#### 2E5F60:131
+Scegli una creatura.
+
+#### 2E5F60:132
+Scegli una magia.
+
+#### 2E5F60:133
+Scegli una magia della Luce.
+
+#### 2E5F60:134
+Scegli una carta dell'Acqua.
+
+#### 2E5F60:135
+Scegli una creatura dell'Oscurit[.
+
+#### 2E5F60:136
+Scegli una carta della Natura.
+
+#### 2E5F60:137
+Scegli una creatura della Natura.
+
+#### 2E5F60:138
+Scegli un Living Dead.
+
+#### 2E5F60:139
+Cerca 1 magia nel mazzo e mettila in mano.
+
+#### 2E5F60:140
+Scegli 1 creatura avversaria nella zona di
+battaglia e tappala.
+
+#### 2E5F60:141
+Scegli fino a 2 creature nella zona di battaglia;
+tornano in mano ai proprietari.
+
+#### 2E5F60:142
+Carte da pescare: <CMD 07>. Carte rimaste nel mazzo:
+<CMD 08>
+
+#### 2E5F60:143
+Tutte le creature con potenza 2000 o meno
+tornano in mano ai proprietari.
+
+#### 2E5F60:144
+Scegli 1 creatura nella zona di battaglia; torna in
+mano al proprietario.
+
+#### 2E5F60:145
+Distruggi tutte le creature con potenza 3000 o
+meno.
+
+#### 2E5F60:146
+Scegli fino a 2 creature nel tuo cimitero e
+riprendile in mano.
+
+#### 2E5F60:147
+Creature tornate dal cimitero alla mano.
+
+#### 2E5F60:148
+Distruggi altre tue creature (<CMD 07>), oppure
+<CMD 0A>.
+
+#### 2E5F60:149
+Distruggere <CMD 0A>?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:150
+L'avversario sceglie 1 propria creatura nella zona
+di battaglia da distruggere.
+
+#### 2E5F60:151
+Scegli 1 tua creatura in battaglia da distruggere.
+
+#### 2E5F60:152
+Scegli 1 carta coperta dalla mano dell'avversario:
+la scarta.
+
+#### 2E5F60:153
+Distruggi tutte le creature con Bloccante.
+
+#### 2E5F60:154
+Scegli <CMD 07> carte nella tua zona del mana e mettile
+nel cimitero.
+
+#### 2E5F60:155
+Ogni giocatore sceglie 1 delle proprie creature da
+distruggere.
+
+#### 2E5F60:156
+Scegli 1 creatura avversaria con potenza 2000 o
+meno e distruggila.
+
+#### 2E5F60:157
+Scegli 1 creatura nel tuo cimitero e mettila nella
+zona del mana.
+
+#### 2E5F60:158
+<CMD 0A> va dal cimitero alla zona del
+mana.
+
+#### 2E5F60:159
+L'avversario sceglie 1 propria creatura e la mette
+nella zona del mana.
+
+#### 2E5F60:160
+Scegli 1 tua creatura nella zona di battaglia e
+mettila nella zona del mana.
+
+#### 2E5F60:161
+Scegli 1 carta dalla mano e mettila nella zona del
+mana.
+
+#### 2E5F60:162
+Metti la prima carta del tuo mazzo nella tua zona
+del mana.
+
+#### 2E5F60:163
+Scegli 1 magia nel tuo cimitero e aggiungila alla
+mano.
+
+#### 2E5F60:164
+Tappa tutte le creature avversarie con Bloccante.
+
+#### 2E5F60:165
+Tutte le creature con Bloccante tornano in mano
+ai proprietari.
+
+#### 2E5F60:166
+Scegli 1 creatura avversaria e mettila in cima al
+mazzo del proprietario.
+
+#### 2E5F60:167
+Scegli 1 tua creatura con potenza 3000 o meno e
+distruggila.
+
+#### 2E5F60:168
+Scegli 1 creatura avversaria nella zona di
+battaglia e distruggila.
+
+#### 2E5F60:169
+Metti le prime 2 carte del tuo mazzo nella tua
+zona del mana.
+
+#### 2E5F60:170
+Scegli fino a 2 carte nella zona del mana
+avversaria e mettile nel cimitero.
+
+#### 2E5F60:171
+Cerca 1 creatura nel mazzo e mettila in mano.
+
+#### 2E5F60:172
+Scegli 1 magia nella tua zona del mana e aggiungila
+alla mano.
+
+#### 2E5F60:173
+Ogni giocatore sceglie <CMD 07> carte nella propria zona
+del mana e le riprende in mano.
+
+#### 2E5F60:174
+Aggiungi 1 carta dalla mano agli scudi, poi prendi
+in mano 1 scudo.
+
+#### 2E5F60:175
+Scegli 1 carta dalla mano e aggiungila agli scudi.
+
+#### 2E5F60:176
+Scegli 1 dei tuoi scudi e mettilo in mano.
+
+#### 2E5F60:177
+Distruggi la creatura in cima a 1 creatura
+evoluzione avversaria.
+
+#### 2E5F60:178
+Scegli fino a <CMD 07> creature avversarie nella zona di
+battaglia e tappale.
+
+#### 2E5F60:179
+Riprendi in mano tutti gli Angel Command e i
+Demon Command dal cimitero.
+
+#### 2E5F60:180
+Angel Command e Demon Command tornati dal
+cimitero alla mano.
+
+#### 2E5F60:181
+Rivela le prime 5 carte del tuo mazzo; aggiungi
+alla mano Luce e Oscurit[.
+
+#### 2E5F60:182
+Metti in mano le carte di Luce e Oscurit[.
+
+#### 2E5F60:183
+Distruggi tutte le creature tranne quelle
+dell'Oscurit[.
+
+#### 2E5F60:184
+Scegli <CMD 07> carte dalla mano dell'avversario e
+scartale.
+
+#### 2E5F60:185
+Scegli 1 Living Dead nel tuo cimitero e riprendilo in
+mano.
+
+#### 2E5F60:186
+Distruggi tutte le creature della Luce con
+potenza 4000 o meno.
+
+#### 2E5F60:187
+Scegli 1 creatura avversaria con potenza 3000 o
+meno e distruggila.
+
+#### 2E5F60:188
+Distruggi tutte le creature con potenza 1000.
+
+#### 2E5F60:189
+Cerca nel tuo mazzo 1 creatura della Natura e
+aggiungila alla mano.
+
+#### 2E5F60:190
+Nessuna carta scelta.
+
+#### 2E5F60:191
+<CMD 0A> si arrende. Vince
+<CMD 0B>!
+
+#### 2E5F60:192
+Guarda 1 scudo dell'avversario.
+
+#### 2E5F60:193
+Scegli 1 creatura del Fuoco o della Natura in
+battaglia; torna in mano al proprietario.
+
+#### 2E5F60:194
+Scegli 1 dei tuoi scudi e mettilo nel cimitero.
+
+#### 2E5F60:195
+<CMD 0A> va dagli scudi al cimitero.
+
+#### 2E5F60:196
+Scegli 1 creatura nel tuo cimitero e riprendila in
+mano.
+
+#### 2E5F60:197
+Metti la prima carta del tuo mazzo nella tua zona
+del mana.
+
+#### 2E5F60:198
+Cerca nel tuo cimitero 1 magia della Luce e
+aggiungila alla mano.
+
+#### 2E5F60:199
+Pesca fino a <CMD 07> carte. Carte rimaste nel mazzo:
+<CMD 08>
+
+#### 2E5F60:200
+Scegli 1 creatura con potenza 2000 o meno;
+torna in mano al proprietario.
+
+#### 2E5F60:201
+Cerca 1 carta dell'Acqua nel mazzo e mettila in
+mano.
+
+#### 2E5F60:202
+Scegli 1 creatura dell'Oscurit[ nel tuo cimitero:
+torna in mano.
+
+#### 2E5F60:203
+Metti nel cimitero 1 carta dalla tua zona del mana
+per potenziare Flametropus.
+
+#### 2E5F60:204
+Flametropus ottiene Rottura doppia e Attaccante
+potente +3000.
+
+#### 2E5F60:205
+Ogni giocatore sceglie 1 carta non del Fuoco nel
+proprio mana e la mette nel cimitero.
+
+#### 2E5F60:206
+Riprendi in mano tutte le creature nella tua zona
+del mana.
+
+#### 2E5F60:207
+Scegli 1 carta della Natura nel tuo cimitero e
+mettila nella zona del mana.
+
+#### 2E5F60:208
+<CMD 0A> va dal cimitero alla zona del
+mana.
+
+#### 2E5F60:209
+Scegli 1 carta nella zona del mana avversaria;
+torna in mano al proprietario.
+
+#### 2E5F60:210
+Distruggi 1 tua creatura per potenziare 3-Eyed
+Dragonfly.
+
+#### 2E5F60:211
+3-Eyed Dragonfly ottiene potenza +2000 e
+Rottura doppia.
+
+#### 2E5F60:212
+Nessuna carta pescata.
+
+#### 2E5F60:213
+Scegli quante carte pesca Mist Rias. Carte
+rimaste nel mazzo: <CMD 07>
+
+#### 2E5F60:214
+Controlla le carte nel cimitero.
+
+#### 2E5F60:215
+Controlla la creatura evoluzione.
+
+#### 2E5F60:216
+Controlla le carte girate a faccia in su.
+
+#### 2E5F60:217
+Decidi in che ordine le creature vanno nel cimitero.
+
+#### 2E5F60:218
+Decidi in che ordine le creature vanno in cima al
+mazzo.
+
+#### 2E5F60:219
+Attaccare l'avversario?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:220
+Non hai scelto nulla. Va bene?
+{@}S^{@}No<CMD 17 03 02 09 02>
+
+#### 2E5F60:221
+<CMD 0A> attacca il giocatore. Scegli
+una creatura per bloccare.
+
+#### 2E8448:000
+Che gioco \ Duel Masters? Le basi del
+gioco.
+
+#### 2E8448:001
+I comandi di base durante un duello.
+
+#### 2E8448:002
+Stappare e pescare: la fase iniziale del
+turno.
+
+#### 2E8448:003
+La fase di carica.
+
+#### 2E8448:004
+Creature e magie: la fase principale.
+
+#### 2E8448:005
+Le battaglie tra creature.
+
+#### 2E8448:006
+La Rottura doppia.
+
+#### 2E8448:007
+Il Bloccante.
+
+#### 2E8448:008
+L'Attaccante potente.
+
+#### 2E8448:009
+L'Innesco scudo.
+
+#### 2E8448:010
+Lo Sterminatore.
+
+#### 2E8448:011
+Le creature evoluzione.
+
+#### 2E8448:012
+Duel Masters \ un gioco di carte per
+due giocatori,<wait>
+che si sfidano con un mazzo da 40
+carte ciascuno.<wait>
+Evoca mostri chiamati creature,<wait>
+attacca l'avversario e distruggi tutti i
+suoi scudi:<wait>
+vince chi mette a segno un attacco
+diretto!
+
+#### 2E8448:013
+Muovi il cursore con la pulsantiera + e
+scegli le carte con A.<wait>
+Per scegliere pi| carte, segna con A
+ognuna di quelle che vuoi,<wait>
+poi premi START per confermare.<wait>
+Per passare alla fase o al turno
+successivo, premi START.<wait>
+Premi L per vedere i dettagli della
+carta sotto il cursore.<wait>
+Premi R per una spiegazione di cosa
+sta succedendo.<wait>
+Le carte rimaste nel mazzo e il cimitero
+sono nella schermata secondaria.<wait>
+Premi SELECT per mostrare la
+schermata secondaria.
+
+#### 2E8448:014
+Quando questa creatura attacca gli
+scudi dell'avversario,<wait>
+pu{ rompere 2 scudi in una volta.<wait>
+Se l'avversario ha solo 1 scudo, si
+rompe solo quell'ultimo scudo:<wait>
+non puoi rompere gli scudi e finirlo con
+lo stesso attacco.
+
+#### 2E8448:015
+Quando una creatura nemica attacca,
+tappa una creatura con Bloccante<wait>
+per fermare l'attacco. Poi le due
+creature lottano.<wait>
+Anche con la debolezza da evocazione,
+una creatura pu{ bloccare.
+
+#### 2E8448:016
+Mentre attacca, questa creatura
+diventa pi| forte del valore indicato.<wait>
+Dopo l'attacco, la sua potenza torna
+normale.
+
+#### 2E8448:017
+Se uno scudo rotto \ una carta con
+Innesco scudo,<wait>
+puoi usarla subito senza pagarne il
+costo di mana.<wait>
+Le magie che di solito usi solo nel tuo
+turno funzionano anche in quello<wait>
+avversario,<wait>
+quindi puoi puntare a una grande
+rimonta!<wait>
+Puoi anche aggiungerla alla mano
+invece di usarla.
+
+#### 2E8448:018
+Chi lotta con questa creatura va nel
+cimitero,<wait>
+anche se vince. Un'abilit[ che trascina
+sempre con s] il nemico.
+
+#### 2E8448:019
+Metti una creatura evoluzione sopra
+una creatura della razza indicata.<wait>
+Senza una creatura che faccia da
+base, non puoi evocarla.<wait>
+Inoltre le creature evoluzione non
+hanno debolezza da evocazione,<wait>
+quindi possono attaccare nel turno in
+cui entrano in gioco.
+
+#### 2E8448:020
+All'inizio del tuo turno, stappa tutte le
+tue carte.
+
+#### 2E8448:021
+Nella fase di pesca, peschi 1 carta dal
+tuo mazzo.
+
+#### 2E8448:022
+Se il mazzo finisce, perdi all'istante,
+quindi attenzione.<wait>
+Queste fasi sono automatiche, quindi
+non devi fare nulla.
+
+#### 2E8448:023
+In questa fase puoi mettere 1 carta
+dalla mano nella zona del mana.
+
+#### 2E8448:024
+Le carte nella zona del mana pagano il
+mana quando usi altre carte.<wait>
+Puoi caricarne fino a 1 per turno. Se
+non vuoi, puoi farne a meno.
+
+#### 2E8448:025
+In questa fase puoi usare le carte che
+hai in mano.<wait>
+Le carte sono creature o magie. Paga
+il loro mana per usarle.<wait>
+Le creature vanno nella zona di
+battaglia e lottano finch] ci restano.<wait>
+Le magie vanno nel cimitero dopo
+l'effetto. Si usano una volta sola.<wait>
+Finch] hai mana e carte, puoi usarne
+quante ne vuoi.
+
+#### 2E8448:026
+Scegli 1 carta da usare dalla mano.
+
+#### 2E8448:027
+Scelta una carta, paga il suo costo di
+mana.
+
+#### 2E8448:028
+In questa fase le tue creature
+attaccano l'avversario.<wait>
+Distruggi tutti i suoi scudi e sferra un
+attacco diretto per vincere!
+
+#### 2E8448:029
+Prima scegli 1 creatura per l'attacco.
+
+#### 2E8448:030
+Poi scegli il bersaglio dell'attacco.<wait>
+Puoi attaccare l'avversario o le sue
+creature tappate.
+
+#### 2E8448:031
+Gli scudi distrutti vanno in mano al
+proprietario.
+
+#### 2E8448:032
+Puoi attaccare finch] hai creature in
+grado di farlo.
+
+#### 2E8448:033
+Quando l'avversario ti attacca, se hai
+una creatura con Bloccante,<wait>
+puoi usarla per bloccare l'attacco.
+
+#### 2E8448:034
+In una battaglia tra creature vince
+quella con pi| potenza.<wait>
+A parit[ di potenza, perdono entrambe
+e vanno nel cimitero.<wait>
+Distruggi tutti gli scudi e sferra un
+attacco diretto per vincere!
+
+#### 2E8448:035
+<CMD 0A> evoca Forest Hornet!
+
+#### 2E8448:036
+Scelta una carta, paga il suo costo di
+mana.
+
+#### 2E8448:037
+Ecco come si gioca a Duel Masters.<wait>
+Premi START per saltare.<wait>
+All'inizio del tuo turno, stappa tutte le
+tue carte.
+
+#### 2E8448:038
+Salvataggio fallito.
+
+#### 2E8448:039
+Caricamento fallito.
+
+#### 2E8448:040
+Dati salvati.
+
+#### 2E8448:041
+Bolshack Go
+
+#### 2E8448:042
+Red Guided
+
+#### 2E8448:043
+Mono Red
+
+#### 2E8448:044
+Shobu SP
+
+#### 2E8448:045
+White Out
+
+#### 2E8448:046
+Diamond
+
+#### 2E8448:047
+Beat Melon
+
+#### 2E8448:048
+Turbo Melon
+
+#### 2E8448:049
+Dark Clan
+
+#### 2E8448:050
+Amber Prison
+
+#### 2E8448:051
+Black Out
+
+#### 2E8448:052
+The Abyss
+
+#### 2E8448:053
+Super Pretty
+
+#### 2E8448:054
+Hyper Pretty
+
+#### 2E8448:055
+Mega Pretty
+
+#### 2E8448:056
+Giga Pretty
+
+#### 2E8448:057
+Ion Surge
+
+#### 2E8448:058
+Spell Chaser
+
+#### 2E8448:059
+White Fire
+
+#### 2E8448:060
+Psion G
+
+#### 2E8448:061
+Monkey Mountain
+
+#### 2E8448:062
+Gorilla Mountain
+
+#### 2E8448:063
+Baboon Mountain
+
+#### 2E8448:064
+Humbaba Mountain
+
+#### 2E8448:065
+Magma Drop
+
+#### 2E8448:066
+The Bouncer
+
+#### 2E8448:067
+Shaper Blue
+
+#### 2E8448:068
+Bounce Beat
+
+#### 2E8448:069
+Jamila Poison
+
+#### 2E8448:070
+Jamila Viper
+
+#### 2E8448:071
+Jamila Venom
+
+#### 2E8448:072
+Jamila Nox
+
+#### 2E8448:073
+Black Dot
+
+#### 2E8448:074
+Diamond
+
+#### 2E8448:075
+Sparkle
+
+#### 2E8448:076
+Gomoku
+
+#### 2E8448:077
+Aqua Borg
+
+#### 2E8448:078
+Darkness
+
+#### 2E8448:079
+Draw Beat
+
+#### 2E8448:080
+The Deck
+
+#### 2E8448:081
+Salvare la situazione attuale?
+{@32}S^{@80}No<CMD 17 03 02 09 02>
+
+#### 2E8448:082
+Lo spazio <CMD 0B> ha gi[ un mazzo.
+Scegli uno spazio vuoto.
+
+#### 2E8448:083
+<CMD 0A> vs <CMD 0B> Inizia il
+duello!
+
+#### 2E8448:084
+<CMD 0A> ottiene 1 punto!
+
+#### 2E8448:085
+Vince <CMD 0A>!
+
+#### 2E8448:086
+Duellare ancora?
+{@32}S^{@80}No<CMD 17 03 02 09 02>
+
+#### 2E8448:087
+Premi A per tornare al Centro DM.
+
+#### 2E8448:088
+Invio dei dati del mazzo...
+
+#### 2E8448:089
+Va bene cos^?
+{@32}S^{@80}No<CMD 17 03 02 09 02>
+
+#### 2E8448:090
+Va bene cos^?
+{@32}S^{@80}No<CMD 17 03 02 09 02>
+
+#### 2E8448:091
+Se continui, sovrascrivi i dati salvati.
+{@32}S^{@80}No<CMD 18 03 02 09 02>
+
+#### 2E8448:092
+Quante copie di <CMD 0A> dai?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+
+#### 2E8448:093
+Quante copie di <CMD 0A> dai?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
+
+#### 2E8448:094
+Quante copie di <CMD 0A> dai?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
+
+#### 2E8448:095
+Quante copie di <CMD 0A> dai?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
+
+#### 2E8448:096
+Quante copie di <CMD 0A> dai?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
+
+#### 2E8448:097
+Il Set 4, Challenge of Black Shadow, \
+ora nei negozi di carte!<wait>
+Il fatale scontro tra Luce e Oscurit[
+travolge tutti... Si comincia!!
+
+#### 2E8448:098
+Ritorno al Centro DM.
+
+#### 2E8448:099
+Scegli l'avversario. Tasti L/R: cambia il
+suo mazzo.
+
+#### 2E8448:100
+Hai vinto il torneo! Congratulazioni!<wait>
+<CMD 0A> ottiene 3500 DP di
+premio!
+
+#### 2E8448:101
+Hai vinto il torneo! Congratulazioni!<wait>
+<CMD 0A> ottiene 4000 DP di
+premio!
+
+#### 2E8448:102
+<CMD 0A> vince un duello libero e
+ottiene 500 DP!
+
+#### 2E88E0:000
+Collega un cavo Game Link. Premi
+B per annullare.
+
+#### 2E88E0:001
+Collega un cavo Game Link. B:
+annulla A: avvia
+
+#### 2E88E0:002
+<CMD 0A> passa dal cimitero
+agli scudi.
+
+#### 2E88E0:003
+Errore di collegamento. Spegni e
+riaccendi.
+
