@@ -11,6 +11,13 @@ What you need
       MD5     8158ab44dd56ea9fe8f1f1a582467e74
       SHA-1   a0c274be856fadb3644fc65a85e4be813ba13313
 
+  Some copies of this ROM are trimmed to 4 MB (the empty second half removed). The game is the same:
+      4,194,304 bytes
+      CRC32   0D32851A
+      MD5     d0f57426579fa85c81c1a9ec9c549e4c
+      SHA-1   eb187f4efef85c86dab136f9bfd064022bf26f27
+  For that one, use "Duel Masters 1 (English) (4 MB ROM).bps" instead. Both patches make the same English ROM.
+
 How to patch
   Apply "Duel Masters 1 (English).bps" to the Japanese ROM with any BPS patcher, for example
   Rom Patcher JS (in the browser) or Floating IPS (Flips). Save the result as
@@ -22,8 +29,8 @@ How to patch
       MD5     ee3e12c1db1362f73db299721f35b843
       SHA-1   250b04ae4f3bf54fde0921a9e132a8863feda828
 
-  A BPS patch checks the ROM you give it. If the patcher reports a wrong checksum, your ROM is not the
-  one above (it must be unpatched, not headered, not trimmed).
+  A BPS patch checks the ROM you give it. If the patcher reports a wrong checksum, your ROM is not one
+  of the two above (it must be unpatched and not headered), or you picked the patch for the other size.
 
 What is translated
   Menus, dialogue, the rules lesson, the shop, deck screens, card lists, the duel interface and its

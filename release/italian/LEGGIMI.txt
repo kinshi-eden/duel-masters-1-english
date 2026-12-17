@@ -11,8 +11,11 @@ COME SI USA
   ROM: Duel Masters (Japan), AA9J                          CRC32 0C548021
   patch: Duel Masters 1 (Italian).bps                      -> DA1BC5F1 (8 MB)
 
+  Alcune copie della ROM sono tagliate a 4 MB (CRC32 0D32851A). Per quelle usa
+  "Duel Masters 1 (Italian) (ROM da 4 MB).bps": il risultato è la stessa ROM italiana.
+
   Le patch controllano la ROM: se compare un errore di checksum, la ROM non è quella indicata sopra
-  (deve essere originale: non modificata, non tagliata).
+  (deve essere originale e non modificata), oppure hai scelto la patch per l'altra dimensione.
 
 COSA È TRADOTTO
   Dialoghi, menu, messaggi di duello, regole, testi delle carte e scritte nella grafica.

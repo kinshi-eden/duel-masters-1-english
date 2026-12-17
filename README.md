@@ -5,7 +5,8 @@ repository holds the translated script and the tools that build the English ROM 
 everything game-specific is read from your own copy of the Japanese ROM during the build.
 
 Just want to play? Use [`release/`](release): apply `Duel Masters 1 (English).bps` to your Japanese ROM
-(`release/README.txt` has the checksums and the details).
+(`release/README.txt` has the checksums and the details). If your ROM is trimmed to 4 MB (CRC32 `0D32851A`), use
+`Duel Masters 1 (English) (4 MB ROM).bps` instead; it makes the same English ROM.
 
 **Italiano:** there is also an Italian version in [`release/italian/`](release/italian): apply `Duel Masters 1 (Italian).bps` to the same Japanese ROM
 (instructions in Italian: `release/italian/LEGGIMI.txt`).
