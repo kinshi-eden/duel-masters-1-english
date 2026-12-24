@@ -44,8 +44,8 @@ def main():
         W = 8 * len(tiles)
         img = [[get(tiles[x // 8], x % 8, y) for x in range(W)] for y in range(8)]
         for y in range(2, 8):
-            for x in range(6, W - 6):
-                if img[y][x] == 6: img[y][x] = 3
+            for x in range(W - 4):
+                img[y][x] = get(0x0B, x, y) if x < 8 else 4 if (x, y) == (8, 2) else 3
         w = sum(len(MICRO[c][0]) + 1 for c in text) - 1; x0 = (W - w) // 2
         for c in text:
             for y, row in enumerate(MICRO[c]):

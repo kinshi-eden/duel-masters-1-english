@@ -920,7 +920,7 @@ list_common:
     bne  @@lk
     b    @@orig
 @@lk:
-    cmp  r5, #0x61
+    cmp  r5, #0x60                 ; a lowercase letter, or the glyph 0x60 of the label Costo
     bcc  @@lnx
     cmp  r5, #0x7A
     bhi  @@lnx

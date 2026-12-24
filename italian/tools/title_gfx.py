@@ -29,6 +29,11 @@ TITLES = [
      dict(ring=15, skip={13, 14, 15}, outline=14)),
     (0x23B150, [list(range(0x107, 0x10D)), list(range(0x10D, 0x113)), list(range(0x113, 0x119))], "Cimitero",
      dict(ring=15, skip={13, 14, 15}, outline=14, widen=(2, SEARCH_MAPS))),
+    # the cards under an evolution creature (duel: L on it) しんかクリーチャー, map 0x23DE20 rows 4-6: holes = the
+    # empty cells of the grid (map address of its first cell) get new tiles
+    (0x23B150, [[0xA0, None] + list(range(0xA2, 0xAE)) + [None], list(range(0xAF, 0xBE)),
+                list(range(0xC0, 0xC9)) + [0xBE, 0xBF, None, 0xC9, None, None]], "Evoluzione",
+     dict(ring=15, skip={13, 14, 15}, outline=14, holes=0x23DE20 + 2 * 4 * 30)),
     # deck menu > Trump Card きりふだセレクト and File > Rival Decks ライバルデッキ (24 px + a 4th map row with the old
     # picture's bottom edge: blank = those tiles, cleared): white rim 15, dark outline 13
     (0x2430B8, [list(range(0x01, 0x10)), list(range(0x21, 0x30)), list(range(0x41, 0x50))], "Carta asso",
@@ -41,6 +46,11 @@ TITLES = [
     # DM Center > Link Duel / Link Trade: つうしん on the connection screen (BG1, 11 x 3 cells)
     (0x2E9DA4, [list(range(0x01, 0x0C)), list(range(0x21, 0x2C)), list(range(0x41, 0x4C))], "Link",
      dict(ring=15, skip={13, 14, 15}, outline=13)),
+    # its error screen (map 0x2E98F4): エラー right of つうしん, 8 x 3 cells + 4 empty columns;
+    # like_last = in the row colours of the title before it, which stands next to it
+    (0x2E9DA4, [[0x68, 0x69, 0x6A, 0x6B, 0x7E, 0x7F] + [None] * 6, list(range(0xA0, 0xA8)) + [None] * 4,
+                list(range(0xA8, 0xAE)) + [0x20, 0x40] + [None] * 4], "Errore",
+     dict(ring=15, skip={13, 14, 15}, outline=13, holes=0x2E98F4 + 2 * 11, like_last=True)),
 ]
 
 def main():
@@ -68,6 +78,14 @@ def main():
                 for r in range(len(grid)):
                     struct.pack_into("<%dH" % n, rom, a + r * 60, *[base + r * n + k for k in range(n)])
             grid = [row + [base + r * n + k for k in range(n)] for r, row in enumerate(grid)]
+        if "holes" in opt:
+            grid = [list(row) for row in grid]; pal = struct.unpack_from("<H", rom, opt["holes"])[0] & 0xF000
+            for r, row in enumerate(grid):
+                for c, t in enumerate(row):
+                    a = opt["holes"] + r * 60 + 2 * c; cell = struct.unpack_from("<H", rom, a)[0]
+                    if cell & 0x3FF != (t or 0): raise SystemExit("title_gfx: %s is not at its map cells" % text)
+                    if t is None:
+                        row[c] = len(data) // 32; data.extend(bytes(32)); struct.pack_into("<H", rom, a, pal | row[c])
         widen = opt.get("widen")
         if widen:
             n, maps = widen
@@ -112,6 +130,8 @@ def main():
             row = collections.Counter(img[y][x] for x in range(W)
                                       if img[y][x] and img[y][x] != out and img[y][x] not in skip and not near0(x, y))
             if row: fill[y] = row.most_common(1)[0][0]
+        if "like_last" in opt: fill = last
+        last = fill
         for size in range(15 if H == 16 else 21, 8, -1):
             m = mask(text, size, "ariblk.ttf")
             if len(m[0]) <= W - 6: break

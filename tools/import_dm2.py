@@ -55,7 +55,9 @@ def pick(jp, cands):
 def rescale(en):
     """DM2 layout tags count pixels of 12-px Japanese cells; DM1's cells are 8 px: {@N} / {^N} -> N * 2 / 3"""
     return re.sub(r"\{([@^])(\d+)\}", lambda m: "{%s%d}" % (m.group(1), int(m.group(2)) * 2 // 3), en)
-PADDED = {"2E6DC4", "2E73CC"}   # short names centred in 10 cells (80 px) with full-width spaces
+PADDED = {"2E6DC4", "2E73CC"}   # short names centred in 10 cells (80 px) with full-width spaces (the Japanese names of
+                                # 9 and 10 characters have none: their English is centred as well)
+DECKS = {("2E3DE4", i) for i in range(147, 187)}    # rival deck names (list, "Built the ... deck"): no padding
 out = {}; report = []; hit = 0; miss = 0
 DATA_ENTRY = lambda b, i: offs1[b][i] >= int(b, 16) - 2      # unused entry pointing at (just before) its own table
 for b, items in sorted(jp1.items()):
@@ -65,7 +67,8 @@ for b, items in sorted(jp1.items()):
         if m is None:
             miss += 1; report.append("NEW %s:%03d %s" % (b, i, t.replace("\n", "⏎")[:100])); continue
         en = rescale(pick(t, m))
-        if b in PADDED: en = re.sub(r"\{\^\d+\}", "{^80}", en)
+        if b in PADDED: en = "{^80}" + re.sub(r"\{\^\d+\}", "", en)
+        if (b, i) in DECKS: en = re.sub(r"\{\^\d+\}", "", en)
         out.setdefault(b, {})[i] = en; hit += 1
 print("%d entries from DM2, %d need a new translation" % (hit, miss))
 with open(os.path.join(B, "translation", "zz_dm2_import.txt"), "w", encoding="utf-8") as f:

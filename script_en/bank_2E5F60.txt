@@ -337,7 +337,7 @@ your mana zone; put it into your hand.
 Choose up to <CMD 07> of your opponent's
 creatures in the battle zone.
 #### 2E5F60:115 @2E50E6 term=FF
-Choose up to <CMD 07> cards in
+Choose up to <CMD 07> card(s) in
 your opponent's mana zone.
 #### 2E5F60:116 @2E5108 term=F8
 Returned <CMD 07> opposing creature(s) and

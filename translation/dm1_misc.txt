@@ -1,6 +1,9 @@
 # Duel Masters 1: menu / rival entries without an exact DM2 match (bank 2E3DE4). Wording from the DM2 translation.
 # Free duel rival names (2E3DE4:036-045, at the end): also read in place at 0x2E259E + 9 * i (8 bytes + FC): at most
 # 8 bytes; a leading full-width space makes list_put centre the name in its field.
+# At the end, shorter than the import: card names over 80 px (the hand bar in a duel and the big card have 10 cells; a
+# wider name overwrites its own first letters) and Saruyama's deck names (the deck list and the box under his picture
+# have 72 px). The questions "How many ... in your deck?" / "will you give?" are longer than in DM2: DM1 has the room.
 #### 2E3DE4:016
 Use a GBA link cable
 to duel with friends!
@@ -62,3 +65,67 @@ draws everyone in... It begins now!!
 　that creature to your opponent,
 　and put it into your hand. Then
 　shuffle your deck.
+#### 2DCBB8:074
+Astrocomet Drgn
+#### 2DCBB8:111
+Poison. Mushroom
+#### 2DCBB8:250
+Scream. Sunburst
+#### 2DD194:006
+Sunlit Keeper
+#### 2DD194:031
+Malevolent Sword
+#### 2DD194:039
+Benevolent Sword
+#### 2E6DC4:250
+{^80}Scream. Sunburst
+#### 2E3DE4:167
+Monkey Mtn.
+#### 2E3DE4:169
+Baboon Mtn.
+#### 2E3DE4:170
+Humbaba Mtn.
+#### 2E8448:061
+Monkey Mtn.
+#### 2E8448:062
+Gorilla Mtn.
+#### 2E8448:063
+Baboon Mtn.
+#### 2E8448:064
+Humbaba Mtn.
+#### 2E3DE4:122
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:126
+How many <CMD 0A> will you give?
+{@16}0{@40}1{@64}2{@88}3{@112}4
+#### 2E3DE4:247
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:248
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:249
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:250
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E3DE4:251
+How many <CMD 0A> in your deck?
+{@}0{@}1{@}2{@}3{@}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E8448:092
+How many <CMD 0A> will you give?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E8448:093
+How many <CMD 0A> will you give?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E8448:094
+How many <CMD 0A> will you give?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E8448:095
+How many <CMD 0A> will you give?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
+#### 2E8448:096
+How many <CMD 0A> will you give?
+{@16}0{@40}1{@64}2{@88}3{@112}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>

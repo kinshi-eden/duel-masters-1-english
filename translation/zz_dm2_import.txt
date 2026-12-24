@@ -613,7 +613,7 @@ Exploding Cactus
 #### 2DC1C8:044
 Torcon
 #### 2DC1C8:045
-Syrius<nl2>Firmament Elemental
+Divine Machine Armor Valborg
 #### 2DCBB8:001
 Hanusa
 #### 2DCBB8:002
@@ -1337,8 +1337,8 @@ Opponent
 ・When you put this creature into
 　the battle zone, return all
 　creatures in the battle zone that
-　have power 2000 or less to its
-　owner's hand.
+　have power 2000 or less to
+　their owners' hands.
 #### 2E0D14:031
 ・This creature can't be blocked
 　while you have at least 2 other
@@ -1745,9 +1745,8 @@ Opponent
 ・This creature can't be blocked.
 #### 2E0D14:139
 ・Whenever this creature attacks,
-　you may choose one of your
-　opponent's fire or nature
-　creatures in the battle zone and
+　you may choose a fire or nature
+　creature in the battle zone and
 　return it to its owner's hand.
 #### 2E0D14:140
 ・Shield trigger
@@ -1839,9 +1838,9 @@ Opponent
 #### 2E0D14:159
 ・Double breaker
 ・Whenever this creature attacks,
-　you may choose a creature in the
-　battle zone that has "blocker"
-　and destroy it.
+　choose one of your opponent's
+　creatures in the battle zone that
+　has "blocker" and destroy it.
 #### 2E0D14:160
 ・When this creature is destroyed,
 　each player chooses 2 cards in
@@ -1901,7 +1900,7 @@ Opponent
 ・When you put this creature into
 　the battle zone, choose up to 2
 　cards in your opponent's mana
-　zone and put it into his
+　zone and put them into his
 　graveyard.
 #### 2E0D14:172
 ・When you put this creature into
@@ -1977,7 +1976,7 @@ Opponent
 #### 2E0D14:187
 ・While all the cards in your mana
 　zone are light cards, this
-　creature has "Blocker"
+　creature has "blocker."
 #### 2E0D14:188
 ・Shield trigger
 ・Put this spell into your mana
@@ -2244,7 +2243,7 @@ Opponent
 ・While all the cards in your mana
 　zone are nature cards, this
 　creature gets +3000 power and
-　has "Double breaker."
+　has "double breaker."
 #### 2E0D14:238
 ・Power attacker +3000
 #### 2E0D14:239
@@ -2282,7 +2281,7 @@ Opponent
 ・Shield trigger
 ・Until the start of your next turn,
 　each of your creatures in the
-　battle zone gets "Blocker"
+　battle zone gets "blocker."
 #### 2E0D14:246
 ・Double breaker
 ・Each other light creature in the
@@ -2501,7 +2500,7 @@ Opponent
 #### 2E1EAC:035
 ・Evolution: Put on one of your
 　Horned Beasts.
-{K279} Double breaker
+・Double breaker
 ・When you put this creature into
 　the battle zone, search your
 　deck. You may take a nature
@@ -2912,7 +2911,7 @@ I'll control the field and grind!
 Nature & Light Big Creature deck
 Finish 'em with one big blast!
 #### 2E3DE4:122
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 #### 2E3DE4:123
 Finish tuning your deck?
@@ -2924,7 +2923,7 @@ Restore the deck and go back?
 #### 2E3DE4:125
 {^64}Victory
 #### 2E3DE4:126
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@16}0{@40}1{@64}2{@88}3{@112}4
 #### 2E3DE4:127
 Is this card OK?
@@ -2987,45 +2986,45 @@ Bolshack Go
 #### 2E3DE4:148
 Red Guided
 #### 2E3DE4:149
-{^64}Mono Red
+Mono Red
 #### 2E3DE4:150
-{^64}Shobu SP
+Shobu SP
 #### 2E3DE4:151
 White Out
 #### 2E3DE4:152
-{^64}Diamond
+Diamond
 #### 2E3DE4:153
-{^64}Beat Melon
+Beat Melon
 #### 2E3DE4:154
-{^64}Turbo Melon
+Turbo Melon
 #### 2E3DE4:155
-{^64}Dark Clan
+Dark Clan
 #### 2E3DE4:156
 Amber Prison
 #### 2E3DE4:157
 Black Out
 #### 2E3DE4:158
-{^64}The Abyss
+The Abyss
 #### 2E3DE4:159
 Super Pretty
 #### 2E3DE4:160
 Hyper Pretty
 #### 2E3DE4:161
-{^64}Mega Pretty
+Mega Pretty
 #### 2E3DE4:162
-{^64}Giga Pretty
+Giga Pretty
 #### 2E3DE4:163
-{^64}Ion Surge
+Ion Surge
 #### 2E3DE4:164
 Spell Chaser
 #### 2E3DE4:165
 White Fire
 #### 2E3DE4:166
-{^64}Psion G
+Psion G
 #### 2E3DE4:167
 Monkey Mountain
 #### 2E3DE4:168
-{^64}Gorilla Mtn.
+Gorilla Mtn.
 #### 2E3DE4:169
 Baboon Mountain
 #### 2E3DE4:170
@@ -3033,35 +3032,35 @@ Humbaba Mountain
 #### 2E3DE4:171
 Magma Drop
 #### 2E3DE4:172
-{^64}The Bouncer
+The Bouncer
 #### 2E3DE4:173
 Shaper Blue
 #### 2E3DE4:174
 Bounce Beat
 #### 2E3DE4:175
-Jamila Poison
+Jamira Poison
 #### 2E3DE4:176
-Jamila Viper
+Jamira Viper
 #### 2E3DE4:177
-Jamila Venom
+Jamira Venom
 #### 2E3DE4:178
-Jamila Nox
+Jamira Nox
 #### 2E3DE4:179
-{^64}Black Dot
+Black Dot
 #### 2E3DE4:180
-{^64}Diamond
+Diamond
 #### 2E3DE4:181
-{^64}Sparkle
+Sparkle
 #### 2E3DE4:182
-{^64}Gomoku
+Gomoku
 #### 2E3DE4:183
-{^64}Aqua Borg
+Aqua Borg
 #### 2E3DE4:184
-{^64}Darkness
+Darkness
 #### 2E3DE4:185
-{^64}Draw Beat
+Draw Beat
 #### 2E3DE4:186
-{^64}The Deck
+The Deck
 #### 2E3DE4:187
 Go! Bolshack Dragon!
 #### 2E3DE4:188
@@ -3215,19 +3214,19 @@ see your rivals' deck recipes!<wait>
 Study the decks your rivals
 use and learn from them!
 #### 2E3DE4:247
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 #### 2E3DE4:248
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
 #### 2E3DE4:249
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
 #### 2E3DE4:250
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
 #### 2E3DE4:251
-How many <CMD 0A> in your deck?
+How many <CMD 0A>?
 {@}0{@}1{@}2{@}3{@}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
 #### 2E3DE4:252
 Which screen shows first?
@@ -3264,9 +3263,9 @@ the graveyard to the shields.
 #### 2E6DC4:008
 {^80}Chilias
 #### 2E6DC4:009
-Holy Awe
+{^80}Holy Awe
 #### 2E6DC4:010
-Laser Wing
+{^80}Laser Wing
 #### 2E6DC4:011
 {^80}Toel
 #### 2E6DC4:012
@@ -3286,63 +3285,63 @@ Laser Wing
 #### 2E6DC4:019
 {^80}Miele
 #### 2E6DC4:020
-Emerald Grass
+{^80}Emerald Grass
 #### 2E6DC4:021
 {^80}Reusol
 #### 2E6DC4:022
 {^80}La Ura Giga
 #### 2E6DC4:023
-Sonic Wing
+{^80}Sonic Wing
 #### 2E6DC4:024
 {^80}Solar Ray
 #### 2E6DC4:025
-Aqua Sniper
+{^80}Aqua Sniper
 #### 2E6DC4:026
 {^80}King Depthcon
 #### 2E6DC4:027
-King Ripped-Hide
+{^80}King Ripped-Hide
 #### 2E6DC4:028
 {^80}Seamine
 #### 2E6DC4:029
 {^80}Aqua Knight
 #### 2E6DC4:030
-Saucer-H. Shark
+{^80}Saucer-H. Shark
 #### 2E6DC4:031
 {^80}Tropico
 #### 2E6DC4:032
-Unicorn Fish
+{^80}Unicorn Fish
 #### 2E6DC4:033
-Teleportation
+{^80}Teleportation
 #### 2E6DC4:034
-Crystal Memory
+{^80}Crystal Memory
 #### 2E6DC4:035
-Illusionary Merfolk
+{^80}Illusionary Merfolk
 #### 2E6DC4:036
-Revolver Fish
+{^80}Revolver Fish
 #### 2E6DC4:037
-Faerie Child
+{^80}Faerie Child
 #### 2E6DC4:038
-Aqua Soldier
+{^80}Aqua Soldier
 #### 2E6DC4:039
-King Coral
+{^80}King Coral
 #### 2E6DC4:040
-Cyber Brain
+{^80}Cyber Brain
 #### 2E6DC4:041
-Phantom Fish
+{^80}Phantom Fish
 #### 2E6DC4:042
 {^80}Aqua Hulcus
 #### 2E6DC4:043
-Candy Drop
+{^80}Candy Drop
 #### 2E6DC4:044
-Hunter Fish
+{^80}Hunter Fish
 #### 2E6DC4:045
 {^80}Aqua Vehicle
 #### 2E6DC4:046
 {^80}Aqua Guard
 #### 2E6DC4:047
-Virtual Tripwire
+{^80}Virtual Tripwire
 #### 2E6DC4:048
-Spiral Gate
+{^80}Spiral Gate
 #### 2E6DC4:049
 {^80}Deathliger
 #### 2E6DC4:050
@@ -3362,7 +3361,7 @@ Spiral Gate
 #### 2E6DC4:057
 {^80}Terror Pit
 #### 2E6DC4:058
-Creeping Plague
+{^80}Creeping Plague
 #### 2E6DC4:059
 {^80}Swamp Worm
 #### 2E6DC4:060
@@ -3370,23 +3369,23 @@ Creeping Plague
 #### 2E6DC4:061
 {^80}Dark Raven
 #### 2E6DC4:062
-Bone Spider
+{^80}Bone Spider
 #### 2E6DC4:063
-Stinger Worm
+{^80}Stinger Worm
 #### 2E6DC4:064
 {^80}Dark Reversal
 #### 2E6DC4:065
-Skeleton Soldier
+{^80}Skeleton Soldier
 #### 2E6DC4:066
 {^80}Bone Assassin
 #### 2E6DC4:067
-Bloody Squito
+{^80}Bloody Squito
 #### 2E6DC4:068
 {^80}Bone Ghoul
 #### 2E6DC4:069
-Braineater
+{^80}Braineater
 #### 2E6DC4:070
-Black Feather
+{^80}Black Feather
 #### 2E6DC4:071
 {^80}Death Smoke
 #### 2E6DC4:072
@@ -3398,7 +3397,7 @@ Black Feather
 #### 2E6DC4:075
 {^80}Gatling Skyterror
 #### 2E6DC4:076
-Bolshack Dragon
+{^80}Bolshack Dragon
 #### 2E6DC4:077
 {^80}Ucarn
 #### 2E6DC4:078
@@ -3410,7 +3409,7 @@ Bolshack Dragon
 #### 2E6DC4:081
 {^80}Magma Gazer
 #### 2E6DC4:082
-Chaos Strike
+{^80}Chaos Strike
 #### 2E6DC4:083
 {^80}Stonesaur
 #### 2E6DC4:084
@@ -3422,7 +3421,7 @@ Chaos Strike
 #### 2E6DC4:087
 {^80}Onslaught. Triceps
 #### 2E6DC4:088
-Tornado Flame
+{^80}Tornado Flame
 #### 2E6DC4:089
 {^80}Burning Hellion
 #### 2E6DC4:090
@@ -3436,13 +3435,13 @@ Tornado Flame
 #### 2E6DC4:094
 {^80}Braid Claw
 #### 2E6DC4:095
-Crimson Hammer
+{^80}Crimson Hammer
 #### 2E6DC4:096
-Burning Power
+{^80}Burning Power
 #### 2E6DC4:097
 {^80}Great-Horn
 #### 2E6DC4:098
-Deathblade Beetle
+{^80}Deathblade Beetle
 #### 2E6DC4:099
 {^80}Tower Shell
 #### 2E6DC4:100
@@ -3456,13 +3455,13 @@ Deathblade Beetle
 #### 2E6DC4:104
 {^80}Longhorn
 #### 2E6DC4:105
-Natural Snare
+{^80}Natural Snare
 #### 2E6DC4:106
-Aura Blast
+{^80}Aura Blast
 #### 2E6DC4:107
 {^80}Poisonous Dahlia
 #### 2E6DC4:108
-Forest Hornet
+{^80}Forest Hornet
 #### 2E6DC4:109
 {^80}Coiling Vines
 #### 2E6DC4:110
@@ -3472,21 +3471,21 @@ Forest Hornet
 #### 2E6DC4:112
 {^80}Pangaea's Song
 #### 2E6DC4:113
-Fear Fang
+{^80}Fear Fang
 #### 2E6DC4:114
-Golden W. Striker
+{^80}Golden W. Striker
 #### 2E6DC4:115
-Mighty Shouter
+{^80}Mighty Shouter
 #### 2E6DC4:116
 {^80}Bronze-Arm Tribe
 #### 2E6DC4:117
-Steel Smasher
+{^80}Steel Smasher
 #### 2E6DC4:118
-Burning Mane
+{^80}Burning Mane
 #### 2E6DC4:119
-Ultimate Force
+{^80}Ultimate Force
 #### 2E6DC4:120
-Dimension Gate
+{^80}Dimension Gate
 #### 2E6DC4:121
 {^80}Ladia Bale
 #### 2E6DC4:122
@@ -3496,13 +3495,13 @@ Dimension Gate
 #### 2E6DC4:124
 {^80}Laguna
 #### 2E6DC4:125
-Spiral Grass
+{^80}Spiral Grass
 #### 2E6DC4:126
 {^80}Larba Geer
 #### 2E6DC4:127
 {^80}Wyn
 #### 2E6DC4:128
-Diamond Cutter
+{^80}Diamond Cutter
 #### 2E6DC4:129
 {^80}Magris
 #### 2E6DC4:130
@@ -3510,33 +3509,33 @@ Diamond Cutter
 #### 2E6DC4:131
 {^80}Reso Pacos
 #### 2E6DC4:132
-Logic Cube
+{^80}Logic Cube
 #### 2E6DC4:133
-Crystal Paladin
+{^80}Crystal Paladin
 #### 2E6DC4:134
-Plasma Chaser
+{^80}Plasma Chaser
 #### 2E6DC4:135
-King Nautilus
+{^80}King Nautilus
 #### 2E6DC4:136
-Aqua Bouncer
+{^80}Aqua Bouncer
 #### 2E6DC4:137
 {^80}Walter
 #### 2E6DC4:138
-Crystal Lancer
+{^80}Crystal Lancer
 #### 2E6DC4:139
 {^80}Stained Glass
 #### 2E6DC4:140
-Deep Operation
+{^80}Deep Operation
 #### 2E6DC4:141
 {^80}Corile
 #### 2E6DC4:142
 {^80}Scissor Eye
 #### 2E6DC4:143
-Aqua Shooter
+{^80}Aqua Shooter
 #### 2E6DC4:144
 {^80}Recon Operation
 #### 2E6DC4:145
-Ultracide Worm
+{^80}Ultracide Worm
 #### 2E6DC4:146
 {^80}Maginn
 #### 2E6DC4:147
@@ -3558,13 +3557,13 @@ Ultracide Worm
 #### 2E6DC4:155
 {^80}Marrow Ooze
 #### 2E6DC4:156
-Critical Blade
+{^80}Critical Blade
 #### 2E6DC4:157
 {^80}Valdios
 #### 2E6DC4:158
-Bolzard Dragon
+{^80}Bolzard Dragon
 #### 2E6DC4:159
-Metalwing Skyt.
+{^80}Metalwing Skyt.
 #### 2E6DC4:160
 {^80}Bombersaur
 #### 2E6DC4:161
@@ -3574,7 +3573,7 @@ Metalwing Skyt.
 #### 2E6DC4:163
 {^80}Curatops
 #### 2E6DC4:164
-Burst Shot
+{^80}Burst Shot
 #### 2E6DC4:165
 {^80}Galsaur
 #### 2E6DC4:166
@@ -3584,45 +3583,45 @@ Burst Shot
 #### 2E6DC4:168
 {^80}Rumble Gate
 #### 2E6DC4:169
-Dual Fang
+{^80}Dual Fang
 #### 2E6DC4:170
 {^80}Xeno Mantis
 #### 2E6DC4:171
-Fortress Shell
+{^80}Fortress Shell
 #### 2E6DC4:172
 {^80}Rumbling Terahorn
 #### 2E6DC4:173
-Elf-X
+{^80}Elf-X
 #### 2E6DC4:174
-Barkwhip
+{^80}Barkwhip
 #### 2E6DC4:175
-Silver Fist
+{^80}Silver Fist
 #### 2E6DC4:176
 {^80}Mana Crisis
 #### 2E6DC4:177
-Tornado Horn
+{^80}Tornado Horn
 #### 2E6DC4:178
-Silver Axe
+{^80}Silver Axe
 #### 2E6DC4:179
 {^80}Essence Elf
 #### 2E6DC4:180
-Rainbow Stone
+{^80}Rainbow Stone
 #### 2E6DC4:181
 {^80}Miar
 #### 2E6DC4:182
-Sieg Balicula
+{^80}Sieg Balicula
 #### 2E6DC4:183
 {^80}Raza Vega
 #### 2E6DC4:184
 {^80}Alek
 #### 2E6DC4:185
-Logic Sphere
+{^80}Logic Sphere
 #### 2E6DC4:186
 {^80}Ra Vu
 #### 2E6DC4:187
-Sparkle Flower
+{^80}Sparkle Flower
 #### 2E6DC4:188
-Boomerang Comet
+{^80}Boomerang Comet
 #### 2E6DC4:189
 {^80}Aless
 #### 2E6DC4:190
@@ -3632,29 +3631,29 @@ Boomerang Comet
 #### 2E6DC4:192
 {^80}Sundrop Armor
 #### 2E6DC4:193
-Chaos Fish
+{^80}Chaos Fish
 #### 2E6DC4:194
 {^80}Legendary Bynor
 #### 2E6DC4:195
-Aqua Deformer
+{^80}Aqua Deformer
 #### 2E6DC4:196
 {^80}King Neptas
 #### 2E6DC4:197
 {^80}Streaming Shaper
 #### 2E6DC4:198
-King Ponitas
+{^80}King Ponitas
 #### 2E6DC4:199
-Stinger Ball
+{^80}Stinger Ball
 #### 2E6DC4:200
-Flood Valve
+{^80}Flood Valve
 #### 2E6DC4:201
 {^80}Shtra
 #### 2E6DC4:202
-Angler Cluster
+{^80}Angler Cluster
 #### 2E6DC4:203
 {^80}Emeral
 #### 2E6DC4:204
-Liquid Scope
+{^80}Liquid Scope
 #### 2E6DC4:205
 {^80}Giriel
 #### 2E6DC4:206
@@ -3680,15 +3679,15 @@ Liquid Scope
 #### 2E6DC4:216
 {^80}Snake Attack
 #### 2E6DC4:217
-Garkago Dragon
+{^80}Garkago Dragon
 #### 2E6DC4:218
 {^80}Jabaha
 #### 2E6DC4:219
-Boltail Dragon
+{^80}Boltail Dragon
 #### 2E6DC4:220
 {^80}Flametropus
 #### 2E6DC4:221
-Blaze Cannon
+{^80}Blaze Cannon
 #### 2E6DC4:222
 {^80}Muramasa
 #### 2E6DC4:223
@@ -3702,7 +3701,7 @@ Blaze Cannon
 #### 2E6DC4:227
 {^80}Bullraizer
 #### 2E6DC4:228
-Volcanic Arrows
+{^80}Volcanic Arrows
 #### 2E6DC4:229
 {^80}Earthstomp Giant
 #### 2E6DC4:230
@@ -3712,19 +3711,19 @@ Volcanic Arrows
 #### 2E6DC4:232
 {^80}Psyshroom
 #### 2E6DC4:233
-Aurora of Reversal
+{^80}Aurora of Reversal
 #### 2E6DC4:234
 {^80}Pomegranate
 #### 2E6DC4:235
 {^80}Pouch Shell
 #### 2E6DC4:236
-Mana Nexus
+{^80}Mana Nexus
 #### 2E6DC4:237
 {^80}Dash-Horn
 #### 2E6DC4:238
-Sword Butterfly
+{^80}Sword Butterfly
 #### 2E6DC4:239
-Sniper Mosquito
+{^80}Sniper Mosquito
 #### 2E6DC4:240
 {^80}Roar of the Earth
 #### 2E6DC4:241
@@ -3736,7 +3735,7 @@ Sniper Mosquito
 #### 2E6DC4:244
 {^80}Ouks
 #### 2E6DC4:245
-Full Defensor
+{^80}Full Defensor
 #### 2E6DC4:246
 {^80}Re Bil
 #### 2E6DC4:247
@@ -3746,7 +3745,7 @@ Full Defensor
 #### 2E6DC4:249
 {^80}Mist Rias
 #### 2E6DC4:250
-Screaming Sunburst
+{^80}Screaming Sunburst
 #### 2E6DC4:251
 {^80}Amber Grass
 #### 2E6DC4:252
@@ -3756,27 +3755,27 @@ Screaming Sunburst
 #### 2E6DC4:254
 {^80}Sarius
 #### 2E6DC4:255
-Whisking Whirlwind
+{^80}Whisking Whirlwind
 #### 2E73CC:000
-King Aquakamui
+{^80}King Aquakamui
 #### 2E73CC:001
-Astral Reef
+{^80}Astral Reef
 #### 2E73CC:002
-Smile Angler
+{^80}Smile Angler
 #### 2E73CC:003
 {^80}Aquan
 #### 2E73CC:004
-Hydro Hurricane
+{^80}Hydro Hurricane
 #### 2E73CC:005
-Hunter Cluster
+{^80}Hunter Cluster
 #### 2E73CC:006
 {^80}Sunlit Keeper
 #### 2E73CC:007
-Aqua Jolter
+{^80}Aqua Jolter
 #### 2E73CC:008
 {^80}Marine Flower
 #### 2E73CC:009
-Clone Factory
+{^80}Clone Factory
 #### 2E73CC:010
 {^80}Ballom
 #### 2E73CC:011
@@ -3798,17 +3797,17 @@ Clone Factory
 #### 2E73CC:019
 {^80}Soul Gulp
 #### 2E73CC:020
-Gregorian Worm
+{^80}Gregorian Worm
 #### 2E73CC:021
 {^80}Shadow Moon
 #### 2E73CC:022
-Skeleton Thief
+{^80}Skeleton Thief
 #### 2E73CC:023
 {^80}Purple Piercer
 #### 2E73CC:024
 {^80}Darkpact
 #### 2E73CC:025
-Galklife Dragon
+{^80}Galklife Dragon
 #### 2E73CC:026
 {^80}Doboulgyser
 #### 2E73CC:027
@@ -3824,21 +3823,21 @@ Galklife Dragon
 #### 2E73CC:032
 {^80}Pippie Kuppie
 #### 2E73CC:033
-Blasto
+{^80}Blasto
 #### 2E73CC:034
 {^80}Kamikaze
 #### 2E73CC:035
 {^80}Niofa
 #### 2E73CC:036
-Supporting Tulip
+{^80}Supporting Tulip
 #### 2E73CC:037
 {^80}Ancient Giant
 #### 2E73CC:038
-Mystic Inscription
+{^80}Mystic Inscription
 #### 2E73CC:039
 {^80}Benevolent Sword
 #### 2E73CC:040
-3-Eyed Dragonfly
+{^80}3-Eyed Dragonfly
 #### 2E73CC:041
 {^80}Dew Mushroom
 #### 2E73CC:042
@@ -3846,7 +3845,7 @@ Mystic Inscription
 #### 2E73CC:043
 {^80}Exploding Cactus
 #### 2E73CC:044
-Torcon
+{^80}Torcon
 #### 2E73CC:045
 {^80}Valborg
 #### 2E73CC:046
@@ -4098,13 +4097,13 @@ Shaper Blue
 #### 2E8448:068
 Bounce Beat
 #### 2E8448:069
-Jamila Poison
+Jamira Poison
 #### 2E8448:070
-Jamila Viper
+Jamira Viper
 #### 2E8448:071
-Jamila Venom
+Jamira Venom
 #### 2E8448:072
-Jamila Nox
+Jamira Nox
 #### 2E8448:073
   Black Dot
 #### 2E8448:074
@@ -4151,24 +4150,24 @@ Is this OK?
 Continuing will overwrite your save.
 {@32}Yes{@80}No<CMD 18 03 02 09 02>
 #### 2E8448:092
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@16}0{@40}1{@64}2{@88}3{@112}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 #### 2E8448:093
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@16}0{@40}1{@64}2{@88}3{@112}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
 #### 2E8448:094
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@16}0{@40}1{@64}2{@88}3{@112}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
 #### 2E8448:095
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@16}0{@40}1{@64}2{@88}3{@112}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
 #### 2E8448:096
-How many <CMD 0A> will you give?
+<CMD 0A>: give how many?
 {@16}0{@40}1{@64}2{@88}3{@112}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
 #### 2E8448:097
 Set 4, Challenge of Black Shadow,
 is now in the card shops!<wait>
-The fated clash of ゔ and _
+The clash of Light and Darkness
 draws everyone in... It begins now!!
 #### 2E8448:098
 Returning to the DM Center.

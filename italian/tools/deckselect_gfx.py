@@ -27,9 +27,9 @@ def main():
     # ---- tabs: デッキ -> DECK
     tiles = [0x96, 0x97, 0x98]; W = 24
     img = [[get(tiles[x // 8], x % 8, y) for x in range(W)] for y in range(8)]
-    for y in range(1, 8):
-        for x in range(5, W):
-            if img[y][x] == 7: img[y][x] = 3
+    img[1] = [int(c, 16) for c in "013FFF55"] + [5] * (W - 8)
+    for y, row in enumerate(("13FF5554", "1FF55544", "1F555443", "1F554433", "15544333", "15443333"), 2):
+        img[y] = [int(c, 16) for c in row] + [4 if y == 2 else 3] + [3] * (W - 9)
     x0 = W - 19
     for c in "MAZZO":
         for y, row in enumerate(MICRO[c]):

@@ -22,18 +22,24 @@ NO_PAGE_CHECK = {0x2E0D14, 0x2E1EAC, 0x2DBB7C, 0x2DC1C8, 0x2E8448}
 # entries the game also reads at their original address (fixed-size records): the English is written there too
 IN_PLACE = {(0x2E3DE4, i) for i in range(36, 46)}      # free duel rival names, 0x2E259E + 9 * i
 IN_PLACE |= {(0x2E3DE4, 253), (0x2E3DE4, 254)}          # Options > L Button: the current setting (<CMD 0C>), 0x2E3DBF + 10 * k
-NAME_PX = 8 * 6       # assumed width of <CMD 0A> (player name, up to 8 English letters of the thin font)
+# narrower fields: short card names (10 cells in the duel's hand bar and on the big card), rival deck names (9 cells)
+FIELD_PX = {(b, i): 80 for b in (0x2DCBB8, 0x2DD194, 0x2E6DC4, 0x2E73CC) for i in range(256)}
+FIELD_PX.update({k: 72 for i in range(40) for k in ((0x2E3DE4, 147 + i), (0x2E8448, 41 + i))})
+NAME_PX = 80          # assumed width of <CMD 0A> / <CMD 0B>: a short card name (player names are narrower)
+NUMBER_PX = 2 * 6     # assumed width of <CMD 07> / <CMD 08> (a number of up to two digits)
 _W = os.path.join(B, "build", "en_widths8.json")
 EN_W = {int(k, 16): v for k, v in json.load(open(_W)).items()} if os.path.exists(_W) else {}
 
 def line_widths(text):
-    """pixel width per line with the 8x8 VWF: ASCII from the thin font, other glyphs 8 px, tags 0"""
+    """pixel width per line with the 8x8 VWF: ASCII from the thin font, other glyphs 8 px, tags 0, inserted names and
+    numbers at their widest"""
     out = []
     for line in re.split(r"<wait>\n?|\n|<F7>|<nl2>", text):
         w = 0
-        for m in re.finditer(r"<CMD 0A>|<[^>]*>|\[[0-9A-F]{2}\]|\{F0[0-9A-F]{2}\}|\{K[0-9A-F]{3}\}|(.)", line):
+        for m in re.finditer(r"<[^>]*>|\[[0-9A-F]{2}\]|\{F0[0-9A-F]{2}\}|\{K[0-9A-F]{3}\}|(.)", line):
             t = m.group(0)
-            if t == "<CMD 0A>": w += NAME_PX
+            if t in ("<CMD 0A>", "<CMD 0B>"): w += NAME_PX
+            elif t in ("<CMD 07>", "<CMD 08>"): w += NUMBER_PX
             elif m.group(1) is None: w += 0 if t.startswith("<") else 8
             else: w += EN_W.get(ord(t), 8) if ord(t) < 0x80 else 8
         out.append(w)
@@ -116,8 +122,9 @@ def main():
                 for page in re.split(r"<wait>\n?|<F7>", text):      # F7 starts the second (help) box
                     if len([l for l in page.split("\n") if re.sub(r"<[^>]*>", "", l)]) > 2:
                         print("WARNING %06X:%03d has a page with more than 2 lines: %r" % (table, idx, page[:60])); warn += 1
-            if max(line_widths(text)) > MAX_LINE:
-                print("WARNING %06X:%03d has a line wider than %d px: %d" % (table, idx, MAX_LINE, max(line_widths(text)))); warn += 1
+            limit = FIELD_PX.get((table, idx), MAX_LINE)
+            if max(line_widths(text)) > limit:
+                print("WARNING %06X:%03d has a line wider than %d px: %d" % (table, idx, limit, max(line_widths(text)))); warn += 1
             if new not in placed:
                 if cur + len(new) > TEXT_END: raise SystemExit("out of space")
                 d[cur:cur + len(new)] = new; placed[new] = cur; cur += len(new)

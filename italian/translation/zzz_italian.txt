@@ -678,9 +678,8 @@ Regole
 ・Ogni volta che questa creatura
 　attacca, puoi scegliere una
 　creatura del Fuoco o della Natura
-　dell'avversario nella zona di
-　battaglia e farla tornare in mano
-　al proprietario.
+　nella zona di battaglia e farla
+　tornare in mano al proprietario.
 
 #### 2E0D14:140
 ・Innesco scudo
@@ -789,9 +788,10 @@ Regole
 #### 2E0D14:159
 ・Rottura doppia
 ・Ogni volta che questa creatura
-　attacca, puoi scegliere una
-　creatura nella zona di battaglia
-　con "Bloccante" e distruggerla.
+　attacca, scegli una creatura
+　dell'avversario nella zona di
+　battaglia con "Bloccante" e
+　distruggila.
 
 #### 2E0D14:160
 ・Quando questa creatura viene
@@ -1826,8 +1826,8 @@ Mi spiace, non hai abbastanza DP.
 Vinci duelli per ottenerne!
 
 #### 2E3DE4:035
-Scegli l'avversario. A: conferma B:
-torna al negozio
+Scegli l'avversario.
+A: conferma  B: torna al negozio
 
 #### 2E3DE4:041
 Saruyama
@@ -2013,12 +2013,12 @@ vinto il torneo.
 torneo \ stata solo fortuna.
 
 #### 2E3DE4:096
-Hai vinto il duello libero! <CMD 0A>
-ottiene 200 DP!
+Hai vinto il duello libero!
+<CMD 0A> ottiene 200 DP!
 
 #### 2E3DE4:097
-Hai vinto il duello libero! <CMD 0A>
-ottiene 100 DP!
+Hai vinto il duello libero!
+<CMD 0A> ottiene 100 DP!
 
 #### 2E3DE4:098
 Turno 1: via!
@@ -2159,16 +2159,16 @@ Annullare lo scambio?
 In attesa dell'altro giocatore...
 
 #### 2E3DE4:130
-Lo scambio \ stato annullato. Premi
-A per tornare al Centro DM.
+Lo scambio \ stato annullato.
+Premi A per tornare al Centro DM.
 
 #### 2E3DE4:131
 Va bene questo scambio?
 {@}S^{@}No<CMD 17 03 02 09 02>
 
 #### 2E3DE4:132
-Lo scambio \ stato annullato. Premi
-A per tornare alla scelta.
+Lo scambio \ stato annullato.
+Premi A per tornare alla scelta.
 
 #### 2E3DE4:133
 Scambio in corso...
@@ -2249,16 +2249,16 @@ Spell Chaser
 White Fire
 
 #### 2E3DE4:167
-Monkey Mountain
+Monkey Mtn.
 
 #### 2E3DE4:168
-{^64}Gorilla Mtn.
+Gorilla Mtn.
 
 #### 2E3DE4:169
-Baboon Mountain
+Baboon Mtn.
 
 #### 2E3DE4:170
-Humbaba Mountain
+Humbaba Mtn.
 
 #### 2E3DE4:171
 Magma Drop
@@ -2270,16 +2270,16 @@ Shaper Blue
 Bounce Beat
 
 #### 2E3DE4:175
-Jamila Poison
+Jamira Poison
 
 #### 2E3DE4:176
-Jamila Viper
+Jamira Viper
 
 #### 2E3DE4:177
-Jamila Venom
+Jamira Venom
 
 #### 2E3DE4:178
-Jamila Nox
+Jamira Nox
 
 #### 2E3DE4:187
 Vai! Bolshack Dragon!
@@ -2357,7 +2357,7 @@ Riesci a stare dietro a Dash-Horn?
 Che velocit[! Che potenza!
 
 #### 2E3DE4:212
-} ora di farla finita!
+} ora di chiuderla!
 
 #### 2E3DE4:213
 Ecco il mio attacco affilato!
@@ -2485,8 +2485,7 @@ costose.<wait>
 Con sole carte economiche, resterai
 senza forze a fine duello,<wait>
 e con sole carte costose l'avversario
-ti travolger[ prima che tu possa<wait>
-muoverti!<wait>
+ti travolger[ in un attimo!<wait>
 Vinci un torneo e potrai vedere le
 ricette dei mazzi rivali!<wait>
 Studia i mazzi dei tuoi rivali e impara
@@ -2570,8 +2569,8 @@ Attaccare <CMD 0A>?
 {@}S^{@}No<CMD 17 03 02 09 02>
 
 #### 2E5F60:012
-<CMD 0A> attacca uno scudo. Scegli
-una creatura per bloccare.
+<CMD 0A> attacca uno scudo.
+Scegli una creatura per bloccare.
 
 #### 2E5F60:013
 <CMD 0A> attacca <CMD 0B>.
@@ -2582,10 +2581,12 @@ Bloccare con <CMD 0A>?
 {@}S^{@}No<CMD 17 03 02 09 02>
 
 #### 2E5F60:015
-<CMD 0A> passa dagli scudi alla mano.
+<CMD 0A>
+passa dagli scudi alla mano.
 
 #### 2E5F60:016
-<CMD 0A> passa dagli scudi alla mano.<wait>
+<CMD 0A>
+passa dagli scudi alla mano.<wait>
 Usare l'Innesco scudo di <CMD 0A>?
 {@}S^{@}No<CMD 17 03 02 09 02>
 
@@ -2620,8 +2621,8 @@ Vuoi il primo o il secondo turno?
 Inizia <CMD 0A>.
 
 #### 2E5F60:025
-Attacco a <CMD 0A>! Vince
-<CMD 0B>!
+Attacco a <CMD 0A>!
+Vince <CMD 0B>!
 
 #### 2E5F60:026
 <CMD 0A> non ha pi| carte nel mazzo.
@@ -2631,13 +2632,13 @@ Vince <CMD 0B>!
 In attesa dell'avversario.
 
 #### 2E5F60:028
-Metti <CMD 0A> nel mana. Tasto B:
-annulla<F7>Scegli il mana per pagare il costo. A: scegli
-START: conferma
+Metti <CMD 0A> nel mana.
+Tasto B: annulla<F7>Scegli il mana per pagare il costo.
+A: scegli  START: conferma
 
 #### 2E5F60:029
-Scegli il mana per pagare il costo. A: scegli
-START: conferma
+Scegli il mana per pagare il costo.
+A: scegli  START: conferma
 
 #### 2E5F60:030
 Va bene questo mana?
@@ -2663,23 +2664,24 @@ Usare l'abilit[ di <CMD 0A>?
 {@}S^{@}No<CMD 17 03 02 09 02>
 
 #### 2E5F60:036
-<CMD 0A> torna dal cimitero alla mano.
+<CMD 0A>
+torna dal cimitero alla mano.
 
 #### 2E5F60:037
-<CMD 0A> passa dal cimitero alla zona
-del mana.
+<CMD 0A>
+passa dal cimitero alla zona del mana.
 
 #### 2E5F60:038
-<CMD 0A> passa dal cimitero agli
-scudi.
+<CMD 0A>
+passa dal cimitero agli scudi.
 
 #### 2E5F60:039
 Scarta 1 carta dalla mano per riprendere in mano
 Gigastand dal cimitero.
 
 #### 2E5F60:040
-Hai scartato <CMD 0A> e Gigastand \
-tornato in mano.
+Hai scartato <CMD 0A>
+e Gigastand \ tornato in mano.
 
 #### 2E5F60:041
 Ogni giocatore sceglie 2 carte nella propria zona
@@ -2702,24 +2704,24 @@ Riprendi in mano 1 creatura dalla tua zona del
 mana.
 
 #### 2E5F60:046
-<CMD 0A> torna in mano dalla zona del
-mana.
+<CMD 0A>
+torna in mano dalla zona del mana.
 
 #### 2E5F60:047
 Pescare una carta? Mazzo: <CMD 07>
 {@}S^{@}No<CMD 17 03 02 09 02>
 
 #### 2E5F60:048
-Scegli quante carte pesca Mongrel Man. Carte
-rimaste nel mazzo: <CMD 07>
+Scegli quante carte pesca Mongrel Man.
+Carte rimaste nel mazzo: <CMD 07>
 
 #### 2E5F60:049
 Va bene <CMD 07>?
 {@}S^{@}No<CMD 17 03 02 09 02>
 
 #### 2E5F60:050
-<CMD 0A> passa dal cimitero al mana
-grazie a Gigamantis.
+<CMD 0A>
+passa dal cimitero al mana grazie a Gigamantis.
 
 #### 2E5F60:051
 Ci sono creature che devono attaccare.
@@ -2753,8 +2755,8 @@ Aggiungi alla mano 1 carta dal tuo mazzo.
 Pesca fino a 3 carte.
 
 #### 2E5F60:060
-Scegli quante carte pescare. Carte rimaste nel
-mazzo: <CMD 07>
+Scegli quante carte pescare.
+Carte rimaste nel mazzo: <CMD 07>
 
 #### 2E5F60:061
 Carte pescate: <CMD 07>.
@@ -2777,7 +2779,8 @@ Finire il controllo?
 {@}S^{@}No<CMD 17 03 02 09 02>
 
 #### 2E5F60:067
-<CMD 0A> torna in mano dal cimitero.
+<CMD 0A>
+torna in mano dal cimitero.
 
 #### 2E5F60:068
 Scegli 1 creatura avversaria non tappata nella
@@ -2858,16 +2861,16 @@ Scegli 1 carta dal mazzo e mettila nella zona del
 mana.
 
 #### 2E5F60:090
-<CMD 0A> va dal mazzo alla zona del
-mana.
+<CMD 0A>
+va dal mazzo alla zona del mana.
 
 #### 2E5F60:091
 Scegli 1 magia nella tua zona del mana e aggiungila
 alla mano.
 
 #### 2E5F60:092
-<CMD 0A> torna in mano dalla zona del
-mana.
+<CMD 0A>
+torna in mano dalla zona del mana.
 
 #### 2E5F60:093
 Scegli 1 carta nella tua zona del mana e riprendila
@@ -2909,12 +2912,12 @@ Scegli 1 creatura nella tua zona del mana da
 riprendere in mano.
 
 #### 2E5F60:104
-<CMD 0A> va dalla zona di battaglia al
-cimitero.
+<CMD 0A>
+va dalla zona di battaglia al cimitero.
 
 #### 2E5F60:105
-<CMD 0A> torna in mano dalla zona del
-mana.
+<CMD 0A>
+torna in mano dalla zona del mana.
 
 #### 2E5F60:106
 Scegli 1 dei tuoi scudi e mettilo nel cimitero.
@@ -2946,16 +2949,16 @@ Scegli 1 creatura con costo 6 o pi| nella tua zona
 del mana e riprendila in mano.
 
 #### 2E5F60:114
-Scegli fino a <CMD 07> creature avversarie nella zona di
-battaglia.
+Scegli creature avversarie (max <CMD 07>)
+nella zona di battaglia.
 
 #### 2E5F60:115
-Scegli fino a <CMD 07> carte nella zona del mana
-dell'avversario.
+Scegli carte nella zona del mana dell'avversario
+(max <CMD 07>).
 
 #### 2E5F60:116
-Tornano in mano ai proprietari: <CMD 07> creature
-avversarie e <CMD 08> carte mana.
+Tornano in mano ai proprietari. Creature
+avversarie: <CMD 07>, carte mana: <CMD 08>.
 
 #### 2E5F60:117
 Scegli fino a 2 carte nella tua zona del mana.
@@ -2980,8 +2983,8 @@ Scegli carte dalla mano da scartare: <CMD 07>.
 Scegli quante carte vuoi nella tua zona del mana.
 
 #### 2E5F60:124
-Carte mana messe nel cimitero: <CMD 07>. Carte pescate:
-<CMD 07>.
+Carte mana messe nel cimitero: <CMD 07>.
+Carte pescate: <CMD 07>.
 
 #### 2E5F60:125
 Scegli quante carte vuoi scartare dalla mano.
@@ -3037,8 +3040,8 @@ Scegli fino a 2 creature nella zona di battaglia;
 tornano in mano ai proprietari.
 
 #### 2E5F60:142
-Carte da pescare: <CMD 07>. Carte rimaste nel mazzo:
-<CMD 08>
+Carte da pescare: <CMD 07>.
+Carte rimaste nel mazzo: <CMD 08>
 
 #### 2E5F60:143
 Tutte le creature con potenza 2000 o meno
@@ -3082,8 +3085,8 @@ la scarta.
 Distruggi tutte le creature con Bloccante.
 
 #### 2E5F60:154
-Scegli <CMD 07> carte nella tua zona del mana e mettile
-nel cimitero.
+Scegli carte nella tua zona del mana da mettere
+nel cimitero: <CMD 07>.
 
 #### 2E5F60:155
 Ogni giocatore sceglie 1 delle proprie creature da
@@ -3098,8 +3101,8 @@ Scegli 1 creatura nel tuo cimitero e mettila nella
 zona del mana.
 
 #### 2E5F60:158
-<CMD 0A> va dal cimitero alla zona del
-mana.
+<CMD 0A>
+va dal cimitero alla zona del mana.
 
 #### 2E5F60:159
 L'avversario sceglie 1 propria creatura e la mette
@@ -3156,8 +3159,8 @@ Scegli 1 magia nella tua zona del mana e aggiungila
 alla mano.
 
 #### 2E5F60:173
-Ogni giocatore sceglie <CMD 07> carte nella propria zona
-del mana e le riprende in mano.
+Ogni giocatore riprende in mano carte dalla propria
+zona del mana: <CMD 07>.
 
 #### 2E5F60:174
 Aggiungi 1 carta dalla mano agli scudi, poi prendi
@@ -3174,8 +3177,8 @@ Distruggi la creatura in cima a 1 creatura
 evoluzione avversaria.
 
 #### 2E5F60:178
-Scegli fino a <CMD 07> creature avversarie nella zona di
-battaglia e tappale.
+Scegli creature avversarie (max <CMD 07>) nella
+zona di battaglia e tappale.
 
 #### 2E5F60:179
 Riprendi in mano tutti gli Angel Command e i
@@ -3197,8 +3200,8 @@ Distruggi tutte le creature tranne quelle
 dell'Oscurit[.
 
 #### 2E5F60:184
-Scegli <CMD 07> carte dalla mano dell'avversario e
-scartale.
+Scegli carte dalla mano dell'avversario da scartare:
+<CMD 07>.
 
 #### 2E5F60:185
 Scegli 1 Living Dead nel tuo cimitero e riprendilo in
@@ -3223,8 +3226,8 @@ aggiungila alla mano.
 Nessuna carta scelta.
 
 #### 2E5F60:191
-<CMD 0A> si arrende. Vince
-<CMD 0B>!
+<CMD 0A> si arrende.
+Vince <CMD 0B>!
 
 #### 2E5F60:192
 Guarda 1 scudo dell'avversario.
@@ -3252,8 +3255,8 @@ Cerca nel tuo cimitero 1 magia della Luce e
 aggiungila alla mano.
 
 #### 2E5F60:199
-Pesca fino a <CMD 07> carte. Carte rimaste nel mazzo:
-<CMD 08>
+Pesca carte (max <CMD 07>).
+Carte rimaste nel mazzo: <CMD 08>
 
 #### 2E5F60:200
 Scegli 1 creatura con potenza 2000 o meno;
@@ -3288,8 +3291,8 @@ Scegli 1 carta della Natura nel tuo cimitero e
 mettila nella zona del mana.
 
 #### 2E5F60:208
-<CMD 0A> va dal cimitero alla zona del
-mana.
+<CMD 0A>
+va dal cimitero alla zona del mana.
 
 #### 2E5F60:209
 Scegli 1 carta nella zona del mana avversaria;
@@ -3307,8 +3310,8 @@ Rottura doppia.
 Nessuna carta pescata.
 
 #### 2E5F60:213
-Scegli quante carte pesca Mist Rias. Carte
-rimaste nel mazzo: <CMD 07>
+Scegli quante carte pesca Mist Rias.
+Carte rimaste nel mazzo: <CMD 07>
 
 #### 2E5F60:214
 Controlla le carte nel cimitero.
@@ -3335,8 +3338,8 @@ Non hai scelto nulla. Va bene?
 {@}S^{@}No<CMD 17 03 02 09 02>
 
 #### 2E5F60:221
-<CMD 0A> attacca il giocatore. Scegli
-una creatura per bloccare.
+<CMD 0A> attacca il giocatore.
+Scegli una creatura per bloccare.
 
 #### 2E8448:000
 Che gioco \ Duel Masters? Le basi del
@@ -3432,8 +3435,9 @@ Se uno scudo rotto \ una carta con
 Innesco scudo,<wait>
 puoi usarla subito senza pagarne il
 costo di mana.<wait>
-Le magie che di solito usi solo nel tuo
-turno funzionano anche in quello<wait>
+Le magie che di solito usi solo nel
+tuo turno<wait>
+funzionano anche in quello
 avversario,<wait>
 quindi puoi puntare a una grande
 rimonta!<wait>
@@ -3617,16 +3621,16 @@ White Fire
 Psion G
 
 #### 2E8448:061
-Monkey Mountain
+Monkey Mtn.
 
 #### 2E8448:062
-Gorilla Mountain
+Gorilla Mtn.
 
 #### 2E8448:063
-Baboon Mountain
+Baboon Mtn.
 
 #### 2E8448:064
-Humbaba Mountain
+Humbaba Mtn.
 
 #### 2E8448:065
 Magma Drop
@@ -3641,16 +3645,16 @@ Shaper Blue
 Bounce Beat
 
 #### 2E8448:069
-Jamila Poison
+Jamira Poison
 
 #### 2E8448:070
-Jamila Viper
+Jamira Viper
 
 #### 2E8448:071
-Jamila Venom
+Jamira Venom
 
 #### 2E8448:072
-Jamila Nox
+Jamira Nox
 
 #### 2E8448:073
 Black Dot
@@ -3685,8 +3689,8 @@ Lo spazio <CMD 0B> ha gi[ un mazzo.
 Scegli uno spazio vuoto.
 
 #### 2E8448:083
-<CMD 0A> vs <CMD 0B> Inizia il
-duello!
+<CMD 0A> vs <CMD 0B>
+Inizia il duello!
 
 #### 2E8448:084
 <CMD 0A> ottiene 1 punto!
@@ -3746,8 +3750,8 @@ travolge tutti... Si comincia!!
 Ritorno al Centro DM.
 
 #### 2E8448:099
-Scegli l'avversario. Tasti L/R: cambia il
-suo mazzo.
+Scegli l'avversario.
+Tasti L/R: cambia il suo mazzo.
 
 #### 2E8448:100
 Hai vinto il torneo! Congratulazioni!<wait>
@@ -3764,18 +3768,42 @@ premio!
 ottiene 500 DP!
 
 #### 2E88E0:000
-Collega un cavo Game Link. Premi
-B per annullare.
+Collega un cavo Game Link.
+Premi B per annullare.
 
 #### 2E88E0:001
-Collega un cavo Game Link. B:
-annulla A: avvia
+Collega un cavo Game Link.
+B: annulla  A: avvia
 
 #### 2E88E0:002
 <CMD 0A> passa dal cimitero
 agli scudi.
 
 #### 2E88E0:003
-Errore di collegamento. Spegni e
-riaccendi.
+Errore di collegamento.
+Spegni e riaccendi.
+
+#### 2DD194:046
+I tuoi scudi
+
+#### 2DD194:047
+Scudi avversari
+
+#### 2DD194:048
+Mano avversaria
+
+#### 2DD194:049
+Tu
+
+#### 2DD194:050
+Avversario
+
+#### 2E73CC:046
+{^80}I tuoi scudi
+
+#### 2E73CC:047
+{^80}Scudi avversari
+
+#### 2E73CC:048
+{^80}Mano avversaria
 

@@ -147,7 +147,7 @@ Ghost Touch
 #### 2DCBB8:073 @2DC51A term=FC
 Scarlet Skyterror
 #### 2DCBB8:074 @2DC523 term=FC
-Astrocomet Dragon
+Astrocomet Drgn
 #### 2DCBB8:075 @2DC52E term=FC
 Gatling Skyterror
 #### 2DCBB8:076 @2DC537 term=FC
@@ -221,7 +221,7 @@ Coiling Vines
 #### 2DCBB8:110 @2DC677 term=FC
 Dome Shell
 #### 2DCBB8:111 @2DC680 term=FC
-Poisonous Mushroom
+Poison. Mushroom
 #### 2DCBB8:112 @2DC68A term=FC
 Pangaea's Song
 #### 2DCBB8:113 @2DC695 term=FC
@@ -499,7 +499,7 @@ Milieus
 #### 2DCBB8:249 @2DCB7B term=FC
 Mist Rias
 #### 2DCBB8:250 @2DCB83 term=FC
-Screaming Sunburst
+Scream. Sunburst
 #### 2DCBB8:251 @2DCB8F term=FC
 Amber Grass
 #### 2DCBB8:252 @2DCB9A term=FC

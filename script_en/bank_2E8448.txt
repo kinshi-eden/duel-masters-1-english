@@ -225,13 +225,13 @@ White Fire
 #### 2E8448:060 @2E8051 term=FC
  Psion G
 #### 2E8448:061 @2E8059 term=FC
-Monkey Mountain
+Monkey Mtn.
 #### 2E8448:062 @2E8062 term=FC
-Gorilla Mountain
+Gorilla Mtn.
 #### 2E8448:063 @2E806B term=FC
-Baboon Mountain
+Baboon Mtn.
 #### 2E8448:064 @2E8076 term=FC
-Humbaba Mountain
+Humbaba Mtn.
 #### 2E8448:065 @2E8081 term=FC
 Magma Drop
 #### 2E8448:066 @2E808D term=FC
@@ -241,13 +241,13 @@ Shaper Blue
 #### 2E8448:068 @2E80A2 term=FC
 Bounce Beat
 #### 2E8448:069 @2E80AD term=FC
-Jamila Poison
+Jamira Poison
 #### 2E8448:070 @2E80B9 term=FC
-Jamila Viper
+Jamira Viper
 #### 2E8448:071 @2E80C5 term=FC
-Jamila Venom
+Jamira Venom
 #### 2E8448:072 @2E80D0 term=FC
-Jamila Nox
+Jamira Nox
 #### 2E8448:073 @2E80DA term=FC
   Black Dot
 #### 2E8448:074 @2E80E1 term=FC

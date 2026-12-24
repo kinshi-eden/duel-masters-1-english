@@ -17,9 +17,9 @@
 #### 2E6DC4:008 @2E639F term=FC
 　　　Chilias
 #### 2E6DC4:009 @2E63A7 term=FC
-Holy Awe
+　　 Holy Awe
 #### 2E6DC4:010 @2E63B2 term=FC
-Laser Wing
+　　Laser Wing
 #### 2E6DC4:011 @2E63BE term=FC
 　　　  Toel
 #### 2E6DC4:012 @2E63C5 term=FC
@@ -39,63 +39,63 @@ Laser Wing
 #### 2E6DC4:019 @2E6402 term=FC
 　　　  Miele
 #### 2E6DC4:020 @2E6409 term=FC
-Emerald Grass
+　Emerald Grass
 #### 2E6DC4:021 @2E6415 term=FC
 　　　Reusol
 #### 2E6DC4:022 @2E641E term=FC
 　  La Ura Giga
 #### 2E6DC4:023 @2E6427 term=FC
-Sonic Wing
+　　Sonic Wing
 #### 2E6DC4:024 @2E6432 term=FC
 　　 Solar Ray
 #### 2E6DC4:025 @2E643B term=FC
-Aqua Sniper
+　  Aqua Sniper
 #### 2E6DC4:026 @2E6446 term=FC
 　King Depthcon
 #### 2E6DC4:027 @2E6451 term=FC
-King Ripped-Hide
+ King Ripped-Hide
 #### 2E6DC4:028 @2E645E term=FC
 　　  Seamine
 #### 2E6DC4:029 @2E6466 term=FC
 　  Aqua Knight
 #### 2E6DC4:030 @2E646F term=FC
-Saucer-H. Shark
+ Saucer-H. Shark
 #### 2E6DC4:031 @2E647A term=FC
 　　　Tropico
 #### 2E6DC4:032 @2E6483 term=FC
-Unicorn Fish
+　  Unicorn Fish
 #### 2E6DC4:033 @2E648E term=FC
-Teleportation
+　 Teleportation
 #### 2E6DC4:034 @2E6499 term=FC
-Crystal Memory
+  Crystal Memory
 #### 2E6DC4:035 @2E64A4 term=FC
 Illusionary Merfolk
 #### 2E6DC4:036 @2E64B1 term=FC
-Revolver Fish
+　 Revolver Fish
 #### 2E6DC4:037 @2E64BE term=FC
-Faerie Child
+　  Faerie Child
 #### 2E6DC4:038 @2E64CA term=FC
-Aqua Soldier
+　 Aqua Soldier
 #### 2E6DC4:039 @2E64D5 term=FC
-King Coral
+　　King Coral
 #### 2E6DC4:040 @2E64E0 term=FC
-Cyber Brain
+　  Cyber Brain
 #### 2E6DC4:041 @2E64EC term=FC
-Phantom Fish
+　 Phantom Fish
 #### 2E6DC4:042 @2E64F7 term=FC
 　  Aqua Hulcus
 #### 2E6DC4:043 @2E6501 term=FC
-Candy Drop
+　  Candy Drop
 #### 2E6DC4:044 @2E650F term=FC
-Hunter Fish
+　  Hunter Fish
 #### 2E6DC4:045 @2E651A term=FC
 　 Aqua Vehicle
 #### 2E6DC4:046 @2E6525 term=FC
 　  Aqua Guard
 #### 2E6DC4:047 @2E652F term=FC
-Virtual Tripwire
+  Virtual Tripwire
 #### 2E6DC4:048 @2E653B term=FC
-Spiral Gate
+　　Spiral Gate
 #### 2E6DC4:049 @2E6547 term=FC
 　　Deathliger
 #### 2E6DC4:050 @2E6551 term=FC
@@ -115,7 +115,7 @@ Spiral Gate
 #### 2E6DC4:057 @2E6592 term=FC
 　　Terror Pit
 #### 2E6DC4:058 @2E659E term=FC
-Creeping Plague
+  Creeping Plague
 #### 2E6DC4:059 @2E65AA term=FC
 　  Swamp Worm
 #### 2E6DC4:060 @2E65B4 term=FC
@@ -123,23 +123,23 @@ Creeping Plague
 #### 2E6DC4:061 @2E65BF term=FC
 　　Dark Raven
 #### 2E6DC4:062 @2E65CB term=FC
-Bone Spider
+　  Bone Spider
 #### 2E6DC4:063 @2E65D8 term=FC
-Stinger Worm
+　 Stinger Worm
 #### 2E6DC4:064 @2E65E2 term=FC
 　Dark Reversal
 #### 2E6DC4:065 @2E65EE term=FC
-Skeleton Soldier
+ Skeleton Soldier
 #### 2E6DC4:066 @2E65FA term=FC
 　Bone Assassin
 #### 2E6DC4:067 @2E6605 term=FC
-Bloody Squito
+　 Bloody Squito
 #### 2E6DC4:068 @2E6613 term=FC
 　　Bone Ghoul
 #### 2E6DC4:069 @2E661E term=FC
-Braineater
+　　Braineater
 #### 2E6DC4:070 @2E6629 term=FC
-Black Feather
+　Black Feather
 #### 2E6DC4:071 @2E6635 term=FC
 　 Death Smoke
 #### 2E6DC4:072 @2E663F term=FC
@@ -151,7 +151,7 @@ Scarlet Skyterror
 #### 2E6DC4:075 @2E6660 term=FC
  Gatling Skyterror
 #### 2E6DC4:076 @2E666A term=FC
-Bolshack Dragon
+ Bolshack Dragon
 #### 2E6DC4:077 @2E6678 term=FC
 　　　 Ucarn
 #### 2E6DC4:078 @2E6680 term=FC
@@ -163,7 +163,7 @@ Bolshack Dragon
 #### 2E6DC4:081 @2E66A0 term=FC
 　 Magma Gazer
 #### 2E6DC4:082 @2E66AD term=FC
-Chaos Strike
+　 Chaos Strike
 #### 2E6DC4:083 @2E66B7 term=FC
 　　Stonesaur
 #### 2E6DC4:084 @2E66C2 term=FC
@@ -175,7 +175,7 @@ Chaos Strike
 #### 2E6DC4:087 @2E66E0 term=FC
 Onslaught. Triceps
 #### 2E6DC4:088 @2E66E8 term=FC
-Tornado Flame
+　Tornado Flame
 #### 2E6DC4:089 @2E66F4 term=FC
 　Burning Hellion
 #### 2E6DC4:090 @2E6700 term=FC
@@ -189,9 +189,9 @@ Tornado Flame
 #### 2E6DC4:094 @2E6722 term=FC
 　　Braid Claw
 #### 2E6DC4:095 @2E672E term=FC
-Crimson Hammer
+  Crimson Hammer
 #### 2E6DC4:096 @2E673A term=FC
-Burning Power
+　Burning Power
 #### 2E6DC4:097 @2E6747 term=FC
 　　Great-Horn
 #### 2E6DC4:098 @2E6752 term=FC
@@ -209,13 +209,13 @@ Red-Eye Scorpion
 #### 2E6DC4:104 @2E6793 term=FC
 　　 Longhorn
 #### 2E6DC4:105 @2E679D term=FC
-Natural Snare
+　Natural Snare
 #### 2E6DC4:106 @2E67A9 term=FC
-Aura Blast
+　　Aura Blast
 #### 2E6DC4:107 @2E67B4 term=FC
  Poisonous Dahlia
 #### 2E6DC4:108 @2E67BE term=FC
-Forest Hornet
+　Forest Hornet
 #### 2E6DC4:109 @2E67C9 term=FC
 　 Coiling Vines
 #### 2E6DC4:110 @2E67D3 term=FC
@@ -225,21 +225,21 @@ Forest Hornet
 #### 2E6DC4:112 @2E67E8 term=FC
   Pangaea's Song
 #### 2E6DC4:113 @2E67F4 term=FC
-Fear Fang
+　　Fear Fang
 #### 2E6DC4:114 @2E6800 term=FC
-Golden W. Striker
+ Golden W. Striker
 #### 2E6DC4:115 @2E680E term=FC
-Mighty Shouter
+　Mighty Shouter
 #### 2E6DC4:116 @2E6819 term=FC
 Bronze-Arm Tribe
 #### 2E6DC4:117 @2E6825 term=FC
-Steel Smasher
+　Steel Smasher
 #### 2E6DC4:118 @2E682F term=FC
-Burning Mane
+　 Burning Mane
 #### 2E6DC4:119 @2E683B term=FC
-Ultimate Force
+　Ultimate Force
 #### 2E6DC4:120 @2E6845 term=FC
-Dimension Gate
+　Dimension Gate
 #### 2E6DC4:121 @2E6853 term=FC
 　　Ladia Bale
 #### 2E6DC4:122 @2E685F term=FC
@@ -249,13 +249,13 @@ Dimension Gate
 #### 2E6DC4:124 @2E6870 term=FC
 　　　Laguna
 #### 2E6DC4:125 @2E6878 term=FC
-Spiral Grass
+　  Spiral Grass
 #### 2E6DC4:126 @2E6884 term=FC
 　　Larba Geer
 #### 2E6DC4:127 @2E688E term=FC
 　　　　Wyn
 #### 2E6DC4:128 @2E6895 term=FC
-Diamond Cutter
+  Diamond Cutter
 #### 2E6DC4:129 @2E68A2 term=FC
 　　　Magris
 #### 2E6DC4:130 @2E68AB term=FC
@@ -263,33 +263,33 @@ Diamond Cutter
 #### 2E6DC4:131 @2E68B3 term=FC
 　  Reso Pacos
 #### 2E6DC4:132 @2E68BE term=FC
-Logic Cube
+　　Logic Cube
 #### 2E6DC4:133 @2E68CA term=FC
-Crystal Paladin
+　Crystal Paladin
 #### 2E6DC4:134 @2E68D7 term=FC
-Plasma Chaser
+　Plasma Chaser
 #### 2E6DC4:135 @2E68E4 term=FC
-King Nautilus
+　 King Nautilus
 #### 2E6DC4:136 @2E68EF term=FC
-Aqua Bouncer
+　 Aqua Bouncer
 #### 2E6DC4:137 @2E68FA term=FC
 　　　 Walter
 #### 2E6DC4:138 @2E6902 term=FC
-Crystal Lancer
+　Crystal Lancer
 #### 2E6DC4:139 @2E690D term=FC
 　 Stained Glass
 #### 2E6DC4:140 @2E6918 term=FC
-Deep Operation
+  Deep Operation
 #### 2E6DC4:141 @2E6923 term=FC
 　　　 Corile
 #### 2E6DC4:142 @2E692B term=FC
 　  Scissor Eye
 #### 2E6DC4:143 @2E6935 term=FC
-Aqua Shooter
+　 Aqua Shooter
 #### 2E6DC4:144 @2E693F term=FC
  Recon Operation
 #### 2E6DC4:145 @2E694A term=FC
-Ultracide Worm
+　Ultracide Worm
 #### 2E6DC4:146 @2E6957 term=FC
 　　　Maginn
 #### 2E6DC4:147 @2E695E term=FC
@@ -311,13 +311,13 @@ Ultracide Worm
 #### 2E6DC4:155 @2E69B4 term=FC
 　 Marrow Ooze
 #### 2E6DC4:156 @2E69BF term=FC
-Critical Blade
+　 Critical Blade
 #### 2E6DC4:157 @2E69CC term=FC
 　　　Valdios
 #### 2E6DC4:158 @2E69D7 term=FC
-Bolzard Dragon
+  Bolzard Dragon
 #### 2E6DC4:159 @2E69E7 term=FC
-Metalwing Skyt.
+  Metalwing Skyt.
 #### 2E6DC4:160 @2E69F2 term=FC
 　  Bombersaur
 #### 2E6DC4:161 @2E69FD term=FC
@@ -327,7 +327,7 @@ Metalwing Skyt.
 #### 2E6DC4:163 @2E6A11 term=FC
 　　 Curatops
 #### 2E6DC4:164 @2E6A1B term=FC
-Burst Shot
+　　Burst Shot
 #### 2E6DC4:165 @2E6A26 term=FC
 　　　Galsaur
 #### 2E6DC4:166 @2E6A30 term=FC
@@ -337,43 +337,43 @@ Burst Shot
 #### 2E6DC4:168 @2E6A41 term=FC
 　  Rumble Gate
 #### 2E6DC4:169 @2E6A4C term=FC
-Dual Fang
+　　 Dual Fang
 #### 2E6DC4:170 @2E6A58 term=FC
 　  Xeno Mantis
 #### 2E6DC4:171 @2E6A63 term=FC
-Fortress Shell
+　Fortress Shell
 #### 2E6DC4:172 @2E6A6E term=FC
 Rumbling Terahorn
 #### 2E6DC4:173 @2E6A77 term=FC
-Elf-X
+　　　 Elf-X
 #### 2E6DC4:174 @2E6A81 term=FC
-Barkwhip
+　　 Barkwhip
 #### 2E6DC4:175 @2E6A8C term=FC
-Silver Fist
+　　Silver Fist
 #### 2E6DC4:176 @2E6A97 term=FC
 　　Mana Crisis
 #### 2E6DC4:177 @2E6AA1 term=FC
-Tornado Horn
+　 Tornado Horn
 #### 2E6DC4:178 @2E6AAC term=FC
-Silver Axe
+　　 Silver Axe
 #### 2E6DC4:179 @2E6AB7 term=FC
 　  Essence Elf
 #### 2E6DC4:180 @2E6AC2 term=FC
-Rainbow Stone
+　Rainbow Stone
 #### 2E6DC4:181 @2E6ACE term=FC
 　　　  Miar
 #### 2E6DC4:182 @2E6AD5 term=FC
-Sieg Balicula
+　  Sieg Balicula
 #### 2E6DC4:183 @2E6AE2 term=FC
 　　Raza Vega
 #### 2E6DC4:184 @2E6AED term=FC
 　　　  Alek
 #### 2E6DC4:185 @2E6AF5 term=FC
-Logic Sphere
+　 Logic Sphere
 #### 2E6DC4:186 @2E6B02 term=FC
 　　　 Ra Vu
 #### 2E6DC4:187 @2E6B0B term=FC
-Sparkle Flower
+　Sparkle Flower
 #### 2E6DC4:188 @2E6B17 term=FC
 Boomerang Comet
 #### 2E6DC4:189 @2E6B22 term=FC
@@ -385,29 +385,29 @@ Boomerang Comet
 #### 2E6DC4:192 @2E6B39 term=FC
 　Sundrop Armor
 #### 2E6DC4:193 @2E6B43 term=FC
-Chaos Fish
+　　Chaos Fish
 #### 2E6DC4:194 @2E6B4D term=FC
  Legendary Bynor
 #### 2E6DC4:195 @2E6B57 term=FC
-Aqua Deformer
+　Aqua Deformer
 #### 2E6DC4:196 @2E6B63 term=FC
 　  King Neptas
 #### 2E6DC4:197 @2E6B6F term=FC
 Streaming Shaper
 #### 2E6DC4:198 @2E6B79 term=FC
-King Ponitas
+　 King Ponitas
 #### 2E6DC4:199 @2E6B85 term=FC
-Stinger Ball
+　  Stinger Ball
 #### 2E6DC4:200 @2E6B91 term=FC
-Flood Valve
+　　Flood Valve
 #### 2E6DC4:201 @2E6B9D term=FC
 　　　 Shtra
 #### 2E6DC4:202 @2E6BA5 term=FC
-Angler Cluster
+　Angler Cluster
 #### 2E6DC4:203 @2E6BB1 term=FC
 　　　Emeral
 #### 2E6DC4:204 @2E6BB9 term=FC
-Liquid Scope
+　 Liquid Scope
 #### 2E6DC4:205 @2E6BC5 term=FC
 　　　 Giriel
 #### 2E6DC4:206 @2E6BCD term=FC
@@ -433,15 +433,15 @@ Liquid Scope
 #### 2E6DC4:216 @2E6C31 term=FC
 　 Snake Attack
 #### 2E6DC4:217 @2E6C3B term=FC
-Garkago Dragon
+  Garkago Dragon
 #### 2E6DC4:218 @2E6C49 term=FC
 　　　Jabaha
 #### 2E6DC4:219 @2E6C53 term=FC
-Boltail Dragon
+　Boltail Dragon
 #### 2E6DC4:220 @2E6C61 term=FC
 　  Flametropus
 #### 2E6DC4:221 @2E6C6B term=FC
-Blaze Cannon
+　 Blaze Cannon
 #### 2E6DC4:222 @2E6C77 term=FC
 　　 Muramasa
 #### 2E6DC4:223 @2E6C7F term=FC
@@ -455,7 +455,7 @@ Blaze Cannon
 #### 2E6DC4:227 @2E6CA3 term=FC
 　　 Bullraizer
 #### 2E6DC4:228 @2E6CAE term=FC
-Volcanic Arrows
+  Volcanic Arrows
 #### 2E6DC4:229 @2E6CBA term=FC
  Earthstomp Giant
 #### 2E6DC4:230 @2E6CC3 term=FC
@@ -471,13 +471,13 @@ Aurora of Reversal
 #### 2E6DC4:235 @2E6CF5 term=FC
 　　Pouch Shell
 #### 2E6DC4:236 @2E6CFF term=FC
-Mana Nexus
+　  Mana Nexus
 #### 2E6DC4:237 @2E6D09 term=FC
 　　Dash-Horn
 #### 2E6DC4:238 @2E6D14 term=FC
-Sword Butterfly
+  Sword Butterfly
 #### 2E6DC4:239 @2E6D20 term=FC
-Sniper Mosquito
+  Sniper Mosquito
 #### 2E6DC4:240 @2E6D2C term=FC
 Roar of the Earth
 #### 2E6DC4:241 @2E6D36 term=FC
@@ -489,7 +489,7 @@ Roar of the Earth
 #### 2E6DC4:244 @2E6D50 term=FC
 　　　 Ouks
 #### 2E6DC4:245 @2E6D58 term=FC
-Full Defensor
+　 Full Defensor
 #### 2E6DC4:246 @2E6D64 term=FC
 　　　 Re Bil
 #### 2E6DC4:247 @2E6D6D term=FC
@@ -499,7 +499,7 @@ Full Defensor
 #### 2E6DC4:249 @2E6D7D term=FC
 　　 Mist Rias
 #### 2E6DC4:250 @2E6D86 term=FC
-Screaming Sunburst
+ Scream. Sunburst
 #### 2E6DC4:251 @2E6D92 term=FC
 　 Amber Grass
 #### 2E6DC4:252 @2E6D9E term=FC

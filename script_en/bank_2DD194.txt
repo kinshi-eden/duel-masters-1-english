@@ -11,7 +11,7 @@ Hydro Hurricane
 #### 2DD194:005 @2DCFEB term=FC
 Hunter Cluster
 #### 2DD194:006 @2DCFF6 term=FC
-Keeper of the Sunlit Abyss
+Sunlit Keeper
 #### 2DD194:007 @2DD000 term=FC
 Aqua Jolter
 #### 2DD194:008 @2DD00C term=FC
@@ -61,7 +61,7 @@ Mega Detonator
 #### 2DD194:030 @2DD0D5 term=FC
 Missile Boy
 #### 2DD194:031 @2DD0DE term=FC
-Sword of Malevolent Death
+Malevolent Sword
 #### 2DD194:032 @2DD0E9 term=FC
 Pippie Kuppie
 #### 2DD194:033 @2DD0F5 term=FC
@@ -77,7 +77,7 @@ Ancient Giant
 #### 2DD194:038 @2DD121 term=FC
 Mystic Inscription
 #### 2DD194:039 @2DD12C term=FC
-Sword of Benevolent Life
+Benevolent Sword
 #### 2DD194:040 @2DD136 term=FC
 3-Eyed Dragonfly
 #### 2DD194:041 @2DD141 term=FC

@@ -455,81 +455,81 @@ Bolshack Go
 #### 2E3DE4:148 @2E343C term=FC
 Red Guided
 #### 2E3DE4:149 @2E3448 term=FC
-　 Mono Red
+Mono Red
 #### 2E3DE4:150 @2E3452 term=FC
-　 Shobu SP
+Shobu SP
 #### 2E3DE4:151 @2E345B term=FC
 White Out
 #### 2E3DE4:152 @2E3464 term=FC
-　  Diamond
+Diamond
 #### 2E3DE4:153 @2E346F term=FC
-　Beat Melon
+Beat Melon
 #### 2E3DE4:154 @2E3479 term=FC
-  Turbo Melon
+Turbo Melon
 #### 2E3DE4:155 @2E3483 term=FC
-　 Dark Clan
+Dark Clan
 #### 2E3DE4:156 @2E348D term=FC
 Amber Prison
 #### 2E3DE4:157 @2E3499 term=FC
 Black Out
 #### 2E3DE4:158 @2E34A3 term=FC
-　The Abyss
+The Abyss
 #### 2E3DE4:159 @2E34AE term=FC
 Super Pretty
 #### 2E3DE4:160 @2E34B9 term=FC
 Hyper Pretty
 #### 2E3DE4:161 @2E34C4 term=FC
-  Mega Pretty
+Mega Pretty
 #### 2E3DE4:162 @2E34CE term=FC
-  Giga Pretty
+Giga Pretty
 #### 2E3DE4:163 @2E34D8 term=FC
-　 Ion Surge
+Ion Surge
 #### 2E3DE4:164 @2E34E2 term=FC
 Spell Chaser
 #### 2E3DE4:165 @2E34EC term=FC
 White Fire
 #### 2E3DE4:166 @2E34F5 term=FC
-　　Psion G
+Psion G
 #### 2E3DE4:167 @2E34FE term=FC
-Monkey Mountain
+Monkey Mtn.
 #### 2E3DE4:168 @2E3507 term=FC
-　Gorilla Mtn.
+Gorilla Mtn.
 #### 2E3DE4:169 @2E3511 term=FC
-Baboon Mountain
+Baboon Mtn.
 #### 2E3DE4:170 @2E351C term=FC
-Humbaba Mountain
+Humbaba Mtn.
 #### 2E3DE4:171 @2E3527 term=FC
 Magma Drop
 #### 2E3DE4:172 @2E3533 term=FC
- The Bouncer
+The Bouncer
 #### 2E3DE4:173 @2E353E term=FC
 Shaper Blue
 #### 2E3DE4:174 @2E3549 term=FC
 Bounce Beat
 #### 2E3DE4:175 @2E3554 term=FC
-Jamila Poison
+Jamira Poison
 #### 2E3DE4:176 @2E3560 term=FC
-Jamila Viper
+Jamira Viper
 #### 2E3DE4:177 @2E356C term=FC
-Jamila Venom
+Jamira Venom
 #### 2E3DE4:178 @2E3577 term=FC
-Jamila Nox
+Jamira Nox
 #### 2E3DE4:179 @2E3581 term=FC
-　 Black Dot
+Black Dot
 #### 2E3DE4:180 @2E358A term=FC
-　  Diamond
+Diamond
 #### 2E3DE4:181 @2E3593 term=FC
-　　Sparkle
+Sparkle
 #### 2E3DE4:182 @2E359C term=FC
-　　Gomoku
+Gomoku
 #### 2E3DE4:183 @2E35A5 term=FC
-　Aqua Borg
+Aqua Borg
 #### 2E3DE4:184 @2E35B0 term=FC
-　 Darkness
+Darkness
 #### 2E3DE4:185 @2E35BA term=FC
-　Draw Beat
+Draw Beat
 #### 2E3DE4:186 @2E35C5 term=FC
-　 The Deck
+The Deck
 #### 2E3DE4:187 @2E35D0 term=FC
 Go! Bolshack Dragon!
 #### 2E3DE4:188 @2E35E5 term=FC
