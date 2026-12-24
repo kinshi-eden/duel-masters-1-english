@@ -6,7 +6,8 @@ everything game-specific is read from your own copy of the Japanese ROM during t
 
 Just want to play? Use [`release/`](release): apply `Duel Masters 1 (English).bps` to your Japanese ROM
 (`release/README.txt` has the checksums and the details). If your ROM is trimmed to 4 MB (CRC32 `0D32851A`), use
-`Duel Masters 1 (English) (4 MB ROM).bps` instead; it makes the same English ROM.
+`Duel Masters 1 (English) (4 MB ROM).bps` instead; it makes the same English ROM. Still in Japanese: the booster pack
+pictures, the logo pattern in the backgrounds and the staff roll of the ending.
 
 **Italiano:** there is also an Italian version in [`release/italian/`](release/italian): apply `Duel Masters 1 (Italian).bps` to the same Japanese ROM
 (instructions in Italian: `release/italian/LEGGIMI.txt`).
@@ -16,9 +17,11 @@ Related: [Duel Masters 2](https://github.com/kinshi-eden/duel-masters-2-english)
 ## Building
 
 You need Python 3.10+ (no extra packages), armips in `tools/armips/armips.exe` (https://github.com/Kingcom/armips) and
-the Japanese ROM in this folder as `dm1.gba` (8,388,608 bytes, CRC32 `0C548021`). Then, from this folder:
+the Japanese ROM in this folder as `dm1.gba` (8,388,608 bytes, CRC32 `0C548021`). Then, from this folder (the first
+line is needed once: it dumps the 13 Japanese text banks from your ROM, which are not part of this repository):
 
 ```
+python -I tools/extract.py dm1.gba script_jp
 python -I tools/build.py
 ```
 
@@ -26,10 +29,8 @@ It writes `build/DM1_EN.gba` (the English ROM, 8 MB) and `build/DM1_EN.bps` (che
 the fonts (`build_font8.py`, `build_font_vwf8.py`), `merge.py` (translation sources -> `script_en/`), `insert.py`
 (text into free space) and armips with `tools/vwf.asm` (variable-width font).
 
-Run `python -I tools/extract.py dm1.gba script_jp` once before the first build: it dumps the 13 Japanese text banks
-from your ROM (they are not part of this repository); `tools/import_dm2.py` made
-`translation/zz_dm2_import.txt` from the Duel Masters 2 translation (one-time). `tools/emu_run.py` runs scripted,
-hidden mGBA tests.
+`tools/import_dm2.py` made `translation/zz_dm2_import.txt` from the Duel Masters 2 translation (one-time).
+`tools/emu_run.py` runs scripted, hidden mGBA tests.
 
 | Folder | Contents |
 |---|---|
@@ -54,10 +55,10 @@ python italian/build_italian.py
 ```
 
 It copies the repository to `build/italian/`, puts the Italian files over it and builds there. The result is
-`build/italian/build/DM1_IT.gba` (CRC32 `DA1BC5F1`) and `DM1_IT.bps`.
+`build/italian/build/DM1_IT.gba` (CRC32 `A4F8BDB4`) and `DM1_IT.bps`.
 
 A change to an English tool that also exists in `italian/tools/` has to be made there too. Card, race, character, deck
-and set names stay in English. This is a first version: it was only partly checked in an emulator and has not been
+and set names stay in English. The translation was only partly checked in an emulator and has not been
 proofread by a native speaker yet, so corrections are welcome.
 
 ## Licence

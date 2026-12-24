@@ -1,7 +1,7 @@
 Duel Masters (GBA, 2003) - English translation patch (fan translation)
 =====================================================================
 
-Build date: 11 December 2026 (first release)
+Build date: 25 December 2026
 
 What you need
   Your own copy of the Japanese ROM:
@@ -25,9 +25,9 @@ How to patch
 
   The English ROM:
       8,388,608 bytes
-      CRC32   8BA5A8A2
-      MD5     ee3e12c1db1362f73db299721f35b843
-      SHA-1   250b04ae4f3bf54fde0921a9e132a8863feda828
+      CRC32   7265C08A
+      MD5     e0251d90295a704d99397000c7f9a8a8
+      SHA-1   b9fce661bb0c4e2fa6bff0f552a05a016434f258
 
   A BPS patch checks the ROM you give it. If the patcher reports a wrong checksum, your ROM is not one
   of the two above (it must be unpatched and not headered), or you picked the patch for the other size.
@@ -43,9 +43,18 @@ Good to know
   - Long card texts scroll: press DOWN on the card detail screen.
   - This release has had little testing. Most of it was checked screen by screen in an emulator; only
     the start of the game was played on real hardware. Please report anything that looks wrong.
-  - Still in Japanese: the booster pack pictures, the background pattern, the link error message and the
-    staff roll of the ending.
+  - Still in Japanese: the booster pack pictures, the background pattern and the staff roll of the ending.
   - Not tested: link duel and link trade (they need a second GBA), later tournament rounds, the ending.
+
+Changes since the first release (11 December 2026)
+  Saves keep working.
+  - Long card names no longer lose letters in the booster pack list, in the bar at the bottom of a duel and on the
+    big card. Six names are shortened there. All names are centred on the big card.
+  - Now in English: the START hint on Rival Decks, the title of the evolution cards screen and the title of the link
+    error screen.
+  - Leftover pieces of Japanese letters are gone from the Status and Deck Select tabs.
+  - Corrected card texts (Stained Glass, Metalwing Skyterror and the grammar of five others) and names (Valborg,
+    Jamira's decks). Saruyama's deck names fit their list.
 
 This is a non-commercial fan project, not affiliated with Takara Tomy, Shogakukan or Wizards of the Coast.
 Please don't share ROMs or patched ROMs.

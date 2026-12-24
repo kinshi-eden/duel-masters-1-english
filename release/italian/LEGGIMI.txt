@@ -1,7 +1,7 @@
 ﻿Duel Masters (Game Boy Advance, 2003) - patch di traduzione italiana
 ====================================================================
 
-Traduzione amatoriale, 15 dicembre 2026 (prima versione).
+Traduzione amatoriale, 25 dicembre 2026 (seconda versione).
 Qui ci sono solo le patch: serve la tua ROM giapponese. Nessuna ROM è inclusa.
 
 COME SI USA
@@ -9,7 +9,7 @@ COME SI USA
   2. Scegli la ROM giapponese originale e la patch corrispondente, poi salva la nuova ROM.
 
   ROM: Duel Masters (Japan), AA9J                          CRC32 0C548021
-  patch: Duel Masters 1 (Italian).bps                      -> DA1BC5F1 (8 MB)
+  patch: Duel Masters 1 (Italian).bps                      -> A4F8BDB4 (8 MB)
 
   Alcune copie della ROM sono tagliate a 4 MB (CRC32 0D32851A). Per quelle usa
   "Duel Masters 1 (Italian) (ROM da 4 MB).bps": il risultato è la stessa ROM italiana.
@@ -26,10 +26,20 @@ COSA È TRADOTTO
 BUONO A SAPERSI
   - Inizia una nuova partita; per scrivere i nomi usa la scheda ABC. La tastiera non ha lettere accentate.
   - I testi lunghi delle carte scorrono premendo GIÙ.
-  - È una prima versione, controllata nell'emulatore solo in parte (inizio, menu, alcuni duelli) e non
+  - La traduzione è stata controllata nell'emulatore solo in parte (inizio, menu, alcuni duelli) e non
     ancora riletta da una persona di madrelingua. Non provati: cavo Game Link, finali, hardware reale.
     Segnala pure errori e frasi strane!
   - In giapponese restano alcune immagini (come le buste) e i titoli di coda.
+
+NOVITÀ RISPETTO ALLA PRIMA VERSIONE (15 dicembre 2026)
+  I salvataggi continuano a funzionare.
+  - I nomi lunghi delle carte non perdono più lettere nella lista delle buste, nella barra in basso durante il
+    duello e sulla carta grande. Tutti i nomi sono centrati sulla carta grande.
+  - Tradotti i nomi delle zone nei duelli, il suggerimento START nei mazzi dei rivali e i titoli delle schermate
+    delle carte evoluzione e dell'errore di collegamento.
+  - I messaggi di duello e i suggerimenti dei tasti vanno a capo nel punto giusto; i messaggi con un numero sono
+    corretti anche quando il numero è 1.
+  - Tolti i resti di scritte giapponesi dalle schede di Stato e Scelta mazzo. Corretti alcuni testi delle carte.
 
 Progetto amatoriale senza scopo di lucro, non affiliato a Takara Tomy, Shogakukan o Wizards of the Coast.
 Per favore, non condividere ROM, nemmeno quelle già modificate.
