@@ -4,13 +4,15 @@ Fan translation of the first Japanese Game Boy Advance Duel Masters game (Takara
 repository holds the translated script and the tools that build the English ROM and the patch. It contains no ROM;
 everything game-specific is read from your own copy of the Japanese ROM during the build.
 
-Just want to play? Use [`release/`](release): apply `Duel Masters 1 (English).bps` to your Japanese ROM
-(`release/README.txt` has the checksums and the details). If your ROM is trimmed to 4 MB (CRC32 `0D32851A`), use
+Just want to play? **[Download the English patch](https://github.com/kinshi-eden/duel-masters-1-english/releases/latest/download/Duel.Masters.1.English.zip)** (zip), unpack it and apply
+`Duel Masters 1 (English).bps` to your Japanese ROM (the README in the zip has the checksums and the details). If your ROM is trimmed to 4 MB (CRC32 `0D32851A`), use
 `Duel Masters 1 (English) (4 MB ROM).bps` instead; it makes the same English ROM. Still in Japanese: the booster pack
 pictures, the logo pattern in the backgrounds and the staff roll of the ending.
 
-**Italiano:** there is also an Italian version in [`release/italian/`](release/italian): apply `Duel Masters 1 (Italian).bps` to the same Japanese ROM
-(instructions in Italian: `release/italian/LEGGIMI.txt`).
+**Italiano:** there is also an Italian version: [download the Italian patch](https://github.com/kinshi-eden/duel-masters-1-english/releases/latest/download/Duel.Masters.1.Italian.zip)
+(zip) and apply `Duel Masters 1 (Italian).bps` to the same Japanese ROM (instructions in Italian: `LEGGIMI.txt` in the zip).
+
+All versions and what changed: [Releases](https://github.com/kinshi-eden/duel-masters-1-english/releases). The same files, with screenshots, are in [`release/`](release).
 
 Related: [Duel Masters 2](https://github.com/kinshi-eden/duel-masters-2-english), [Duel Masters 3](https://github.com/kinshi-eden/duel-masters-3-english).
 
